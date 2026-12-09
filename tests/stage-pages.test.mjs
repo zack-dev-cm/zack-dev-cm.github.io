@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import test from 'node:test';
+import { PDFParse } from 'pdf-parse';
 import { stagePages, verifyStagedPages } from '../scripts/stage-pages.mjs';
 
 const repo = new URL('../', import.meta.url);
@@ -95,6 +96,16 @@ test('staging contains actual canonical PDF/HTML, matching aliases and canonical
   for (const extension of ['pdf', 'html']) {
     const actual = await fs.readFile(path.join(options.outputDir, 'resume', `${resumeName}.${extension}`));
     assert.deepEqual(actual, await fs.readFile(new URL(`public/resume/${resumeName}.${extension}`, repo)));
+  }
+  const html = await fs.readFile(path.join(options.outputDir, 'resume', `${resumeName}.html`), 'utf8');
+  assert.match(html, /<h2>Experience<\/h2>[\s\S]*<h2>Selected engineering work<\/h2>/);
+  const parser = new PDFParse({ data: await fs.readFile(path.join(options.outputDir, 'resume', `${resumeName}.pdf`)) });
+  try {
+    const resume = await parser.getText();
+    assert.equal(resume.total, 1);
+    assert.match(resume.text, /EXPERIENCE[\s\S]*Carb Manager[\s\S]*Center of Financial Technologies[\s\S]*SELECTED ENGINEERING WORK/);
+  } finally {
+    await parser.destroy();
   }
   await fs.access(path.join(options.outputDir, '.nojekyll'));
 });

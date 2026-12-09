@@ -7,32 +7,31 @@
   "website": "https://zack-dev-cm.github.io/",
   "github": "https://github.com/zack-dev-cm",
   "linkedin": "https://www.linkedin.com/in/zakhar-pashkin-a524a6163/",
-  "summary": "I build computer vision models and integrate them with mobile apps and inference APIs. At Carb Manager I worked on food recognition and nutrition-label OCR, and at CFT I developed models for financial-document recognition. My public work includes an ONNX OCR service case study, a recorded model-profiling example and a merged DICOM pixel fix.",
+  "summary": "7+ years building detection, segmentation and OCR models for mobile apps and cloud services.",
   "experience": [
     {
       "company": "Riverstart",
       "role": "Senior ML Engineer",
-      "context": "R&D ML | Remote",
+      "context": "Document AI R&D",
       "dates": "Jul 2026 - Present",
       "bullets": [
-        "Develop a document AI system for legal and finance teams that extracts facts and links them to the original passages."
+        "Develop document extraction and reconciliation for legal and finance teams. Link facts to source passages for specialist review and evaluate local models and hybrid retrieval on versioned test cases."
       ],
       "links": [
         {
-          "label": "Document AI R&D case study",
+          "label": "Case study",
           "url": "https://zack-dev-cm.github.io/projects/document-ai/"
         }
       ]
     },
     {
-      "company": "Dermaself · Agnitra · Multimodal Video Search",
+      "company": "Independent CV projects",
       "role": "ML / Computer Vision Engineer",
-      "context": "Remote",
       "dates": "Jun 2024 - Jun 2026",
       "bullets": [
-        "Developed pore and wrinkle segmentation for Dermaself's mobile app and API. Fixed model-asset and runtime differences and verified matching wrinkle masks on regression inputs.",
-        "Designed a video retrieval pipeline that ranks timestamped clips using keyframes, speech transcripts and on-screen text.",
-        "Built profiling tools in the Agnitra Python SDK and CLI to inspect model layers, tensor shapes and operator events."
+        "Built Dermaself's pore and wrinkle segmentation for guided selfie capture. Integrated PyTorch and OpenMMLab models into its Flutter app and API using ONNX.",
+        "Restored matching wrinkle masks on regression images across cloud and GPU deployments by resolving differences in model assets and runtime behavior.",
+        "Set up ClearML tracking of data, metrics and model artifacts for release reviews."
       ],
       "links": [
         {
@@ -40,95 +39,75 @@
           "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/"
         },
         {
-          "label": "Video retrieval R&D",
-          "url": "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/"
-        },
-        {
-          "label": "Agnitra on PyPI",
-          "url": "https://pypi.org/project/agnitra/0.2.4/"
+          "label": "ClearML setup",
+          "url": "https://zack-dev-cm.github.io/projects/clearml-experiment-tracking-for-dermaself/"
         }
       ]
     },
     {
-      "company": "Wombat Apps LLC / Carb Manager",
+      "company": "Carb Manager (Wombat Apps)",
       "role": "Senior Computer Vision Engineer",
-      "context": "Remote",
       "dates": "Jun 2022 - Jun 2024",
       "bullets": [
-        "Developed food-recognition and nutrition-label OCR for cloud and mobile use. Combined detection, OCR and table parsing to extract structured nutrition data from label photos.",
-        "Prepared data, evaluated models and integrated them with mobile and backend engineers."
+        "Developed food recognition for meal-photo logging. Worked with iOS, Android and backend engineers to export models, profile inference and integrate APIs.",
+        "Built a pipeline that turned nutrition-label photos into structured nutrient values using detection, OCR and table parsing."
       ],
       "links": [
         {
-          "label": "Carb Manager food logging documentation",
-          "url": "https://help.carbmanager.com/docs/en/log-one-or-more-foods"
+          "label": "Photo logging feature",
+          "url": "https://apps.apple.com/gb/app/carb-manager-keto-diet-app/id410089731"
         }
       ]
     },
     {
       "company": "Center of Financial Technologies (CFT)",
       "role": "Computer Vision Engineer",
-      "context": "Financial technology",
       "dates": "Jun 2019 - Jun 2022",
       "bullets": [
-        "Developed detection, segmentation and OCR models for financial-document recognition. Set up active learning and assisted annotation for training data.",
-        "Optimized meter-recognition models for mobile use and mentored engineers on data quality and evaluation."
+        "Built financial-document detection, segmentation and OCR models in PyTorch and OpenMMLab. Set up active learning and assisted annotation for training data.",
+        "Quantized and profiled mobile meter-reading models. Mentored engineers on model evaluation.",
+        "Co-maintained SHIFT Lab's Python OCR package and documented the team's 33,122-crop Cyrillic dataset."
       ],
       "links": [
         {
-          "label": "SHIFT Lab team dataset",
-          "url": "https://github.com/ZackPashkin/Cyrillic-Handwriting-Dataset"
+          "label": "SHIFT Lab dataset",
+          "url": "https://zackpashkin.github.io/Cyrillic-Handwriting-Dataset/"
+        },
+        {
+          "label": "OCR package",
+          "url": "https://pypi.org/project/shiftlab-ocr/0.3.1/"
         }
-      ]
-    },
-    {
-      "company": "School of AI",
-      "role": "Machine Learning Specialist & Project Mentor",
-      "context": "Part-time community program",
-      "dates": "Oct 2018 - Oct 2019",
-      "bullets": [
-        "Mentored applied machine learning and computer vision projects."
       ]
     }
   ],
   "projects": [
     {
-      "name": "Fast OCR",
-      "status": "Implementation case study",
-      "url": "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/",
-      "text": "Built a CPU inference API using ONNX Runtime and FastAPI. Line and word segmentation feed CRNN recognition. The API returns text and bounding boxes."
+      "name": "pydicom #2380",
+      "status": "Merged upstream",
+      "url": "https://github.com/pydicom/pydicom/pull/2380",
+      "text": "Normalized big-endian words before frame slicing to prevent silent changes to packed 1-bit DICOM pixels during compression. Verified byte-exact output in 20 round-trip tests, including five that failed before the fix."
     },
     {
-      "name": "pydicom #2380",
-      "status": "Merged upstream contribution",
-      "url": "https://github.com/pydicom/pydicom/pull/2380",
-      "text": "Fixed a byte-order bug for packed one-bit DICOM pixel data in big-endian OW before compression. Added regression cases for both byte orders and frames that end within a byte or word."
+      "name": "Fast OCR",
+      "status": "CPU serving case study",
+      "url": "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/",
+      "text": "Built a Dockerized CPU OCR service with FastAPI and ONNX Runtime. Combined line and word segmentation with CRNN recognition to return text and line and word bounding boxes in JSON."
     },
     {
       "name": "Agnitra v0.2.4",
-      "status": "Recorded CPU profile",
-      "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json",
-      "text": "The saved run of the released package shows layer types, input and output tensor shapes, and operator events on a small PyTorch model."
-    },
-    {
-      "name": "YOLOv3 + EfficientNet",
-      "status": "Public prototype",
-      "url": "https://github.com/ZackPashkin/YOLOv3-EfficientNet-EffYolo/commit/4198c17c",
-      "text": "Adapted a YOLOv3 detector to use an EfficientNet backbone. The linked change shows the model implementation."
+      "status": "Published profiling SDK",
+      "url": "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
+      "text": "Built PyTorch profiling for Agnitra's Python SDK and CLI. Published a reproducible CPU profile with layer types, tensor shapes and operator events."
     }
   ],
   "skills": [
     {
       "label": "Computer vision",
-      "text": "Python, PyTorch, OpenMMLab, OpenCV, YOLO, OCR, segmentation"
+      "text": "Python, PyTorch, OpenMMLab, OpenCV, detection, segmentation, OCR"
     },
     {
       "label": "Inference & evaluation",
-      "text": "ONNX Runtime, FastAPI, Docker, ClearML, mobile model evaluation"
-    },
-    {
-      "label": "Document AI & retrieval",
-      "text": "Document extraction with source references, dense and sparse retrieval"
+      "text": "ONNX Runtime, FastAPI, Docker, ClearML, mobile model export and profiling"
     }
   ],
   "education": "Siberian Federal University | 2007-2012",
