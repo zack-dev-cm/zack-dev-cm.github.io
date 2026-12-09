@@ -1,46 +1,46 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zakhar Pashkin - Senior ML Engineer Resume</title><meta name="description" content="Senior ML Engineer resume: computer vision, document AI, agentic systems, Carb Manager, CFT, Dermaself and Agnitra.">
-<link rel="canonical" href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.html", "dateModified": "2026-10-11", "mainEntity": {"@type": "Person", "name": "Zakhar Pashkin", "jobTitle": "Senior ML Engineer", "url": "https://zack-dev-cm.github.io/", "sameAs": ["https://github.com/zack-dev-cm", "https://www.linkedin.com/in/zakhar-pashkin-a524a6163/"], "worksFor": {"@type": "Organization", "name": "Riverstart"}}}</script>
+<title>Zakhar Pashkin - Senior ML Engineer Resume</title><meta name="description" content="Senior ML Engineer resume: computer vision, OCR and model serving, with work at Carb Manager, CFT and Dermaself, and published profiling and DICOM contributions.">
+<link rel="canonical" href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.html"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.html", "dateModified": "2026-12-09", "mainEntity": {"@type": "Person", "name": "Zakhar Pashkin", "jobTitle": "Senior ML Engineer", "url": "https://zack-dev-cm.github.io/", "sameAs": ["https://github.com/zack-dev-cm", "https://www.linkedin.com/in/zakhar-pashkin-a524a6163/"], "worksFor": {"@type": "Organization", "name": "Riverstart"}}}</script>
 <style>body{margin:0;background:#edf1f4;color:#243444;font:16px/1.55 Arial,sans-serif}main{max-width:850px;margin:36px auto;padding:48px;background:white}h1{font-size:32px;margin:0;color:#142436}h2{font-size:17px;color:#186078;margin-top:28px}h3{font-size:17px;margin:18px 0 2px}p{margin:7px 0}a{color:#186078;text-underline-offset:3px}li{margin-bottom:8px}.meta{color:#526273;font-size:14px}.actions{display:flex;gap:20px;flex-wrap:wrap;margin:20px 0;padding-bottom:20px;border-bottom:1px solid #cbd4dd}a:focus-visible{outline:3px solid #186078;outline-offset:4px}@media(max-width:640px){main{margin:0;padding:26px 22px}h1{font-size:28px}}@media print{body{background:white}main{margin:0;padding:0}.actions{display:none}h2,h3{break-after:avoid}li{break-inside:avoid}}</style></head><body><main>
-<h1>Zakhar Pashkin</h1><p><strong>Senior ML Engineer | Computer Vision, Document AI &amp; Agentic Systems</strong></p>
+<h1>Zakhar Pashkin</h1><p><strong>Senior ML Engineer | Computer Vision, OCR &amp; Model Serving</strong></p>
 <p class="meta">Yerevan, Armenia | <a href="mailto:kaisenaiko@gmail.com">kaisenaiko@gmail.com</a></p>
 <nav class="actions" aria-label="Resume links"><a href="/resume/zakhar-pashkin-senior-ml-engineer.pdf">Download PDF</a><a href="/">Portfolio</a><a href="https://github.com/zack-dev-cm">GitHub</a><a href="https://www.linkedin.com/in/zakhar-pashkin-a524a6163/">LinkedIn</a></nav>
-<p>Senior ML Engineer with 8+ years developing computer vision and applied ML from research through deployment. Shipped food-recognition and OCR workflows at Carb Manager and built financial-document recognition at CFT. Delivered skin-analysis models, multimodal retrieval and a published model-profiling SDK. Currently developing document AI and 3D geometry workflows.</p><h2>Experience</h2>
+<p>I build computer vision models and integrate them with mobile apps and inference APIs. At Carb Manager I worked on food recognition and nutrition-label OCR, and at CFT I developed models for financial-document recognition. My public work includes an ONNX OCR service case study, a recorded model-profiling example and a merged DICOM pixel fix.</p><h2>Selected projects</h2>
+<section><h3><a href="https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/">Fast OCR</a></h3><p class="meta">Implementation case study</p><p>Built a CPU inference API using ONNX Runtime and FastAPI. Line and word segmentation feed CRNN recognition. The API returns text and bounding boxes.</p></section>
+<section><h3><a href="https://github.com/pydicom/pydicom/pull/2380">pydicom #2380</a></h3><p class="meta">Merged upstream contribution</p><p>Fixed a byte-order bug for packed one-bit DICOM pixel data in big-endian OW before compression. Added regression cases for both byte orders and frames that end within a byte or word.</p></section>
+<section><h3><a href="https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json">Agnitra v0.2.4</a></h3><p class="meta">Recorded CPU profile</p><p>The saved run of the released package shows layer types, input and output tensor shapes, and operator events on a small PyTorch model.</p></section>
+<section><h3><a href="https://github.com/ZackPashkin/YOLOv3-EfficientNet-EffYolo/commit/4198c17c">YOLOv3 + EfficientNet</a></h3><p class="meta">Public prototype</p><p>Adapted a YOLOv3 detector to use an EfficientNet backbone. The linked change shows the model implementation.</p></section>
+<h2>Experience</h2>
 <section><h3>Senior ML Engineer</h3><p class="meta">Riverstart | Jul 2026 - Present | R&amp;D ML | Remote</p><ul>
-<li>Develop and evaluate an on-premises document assistant for specialist case review, separating deterministic checks from model explanations. Build construction-plan analysis with structured quantities; link both workflows to source pages.</li>
-<li>Research computer vision for engineering-drawing interpretation and 3D geometry analysis.</li>
+<li>Develop a document AI system for legal and finance teams that extracts facts and links them to the original passages.</li>
 </ul>
+<p class="meta"><a href="https://zack-dev-cm.github.io/projects/document-ai/">Document AI R&amp;D case study</a></p>
 </section>
 <section><h3>ML / Computer Vision Engineer</h3><p class="meta">Dermaself · Agnitra · Multimodal Video Search | Jun 2024 - Jun 2026 | Remote</p><ul>
-<li>Developed Dermaself&#x27;s skin-analysis pipeline from guided capture and facial regions through pore/wrinkle segmentation and mobile/API integration. Restored matching wrinkle outputs across cloud and GPU runtimes in regression checks.</li>
-<li>Developed multimodal video search combining speech, on-screen text and visual signals. Delivered Qdrant hybrid retrieval with BM25 and dense embeddings, supported by evaluation and runtime profiling.</li>
-<li>Built Agnitra, a Python SDK and CLI for model profiling and inference optimization, with runtime telemetry, model graph representations and benchmark workflows. Published the package on PyPI.</li>
+<li>Developed pore and wrinkle segmentation for Dermaself&#x27;s mobile app and API. Fixed model-asset and runtime differences and verified matching wrinkle masks on regression inputs.</li>
+<li>Designed a video retrieval pipeline that ranks timestamped clips using keyframes, speech transcripts and on-screen text.</li>
+<li>Built profiling tools in the Agnitra Python SDK and CLI to inspect model layers, tensor shapes and operator events.</li>
 </ul>
-<p class="meta"><a href="https://pypi.org/project/agnitra/">Agnitra on PyPI</a> · <a href="https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/">Video search</a> · <a href="https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/">Dermaself</a></p>
+<p class="meta"><a href="https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/">Dermaself case study</a> · <a href="https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/">Video retrieval R&amp;D</a> · <a href="https://pypi.org/project/agnitra/0.2.4/">Agnitra on PyPI</a></p>
 </section>
 <section><h3>Senior Computer Vision Engineer</h3><p class="meta">Wombat Apps LLC / Carb Manager | Jun 2022 - Jun 2024 | Remote</p><ul>
-<li>Shipped food-recognition and nutrition-label workflows across cloud, iOS and Android for Carb Manager, a nutrition product serving millions of customers.</li>
-<li>Combined detection, OCR and table parsing to turn nutrition-label images into structured nutrition data. Owned data preparation, model evaluation, API integration, mobile export and runtime profiling with mobile, backend and product teams.</li>
+<li>Developed food-recognition and nutrition-label OCR for cloud and mobile use. Combined detection, OCR and table parsing to extract structured nutrition data from label photos.</li>
+<li>Prepared data, evaluated models and integrated them with mobile and backend engineers.</li>
 </ul>
+<p class="meta"><a href="https://help.carbmanager.com/docs/en/log-one-or-more-foods">Carb Manager food logging documentation</a></p>
 </section>
 <section><h3>Computer Vision Engineer</h3><p class="meta">Center of Financial Technologies (CFT) | Jun 2019 - Jun 2022 | Financial technology</p><ul>
-<li>Built core detection, segmentation and OCR models for CFT&#x27;s financial-document recognition platform using PyTorch and OpenMMLab. Developed active-learning and assisted-annotation workflows to reduce manual labeling.</li>
-<li>Optimized meter-recognition models for mobile use through architecture changes, quantization and runtime profiling. Mentored engineers on data quality and evaluation.</li>
+<li>Developed detection, segmentation and OCR models for financial-document recognition. Set up active learning and assisted annotation for training data.</li>
+<li>Optimized meter-recognition models for mobile use and mentored engineers on data quality and evaluation.</li>
 </ul>
+<p class="meta"><a href="https://github.com/ZackPashkin/Cyrillic-Handwriting-Dataset">SHIFT Lab team dataset</a></p>
 </section>
 <section><h3>Machine Learning Specialist &amp; Project Mentor</h3><p class="meta">School of AI | Oct 2018 - Oct 2019 | Part-time community program</p><ul>
-<li>Built ML learning software, coordinated remote contributors and mentored applied CV projects from dataset definition through evaluation and working demos.</li>
+<li>Mentored applied machine learning and computer vision projects.</li>
 </ul>
 </section>
-<h2>Selected projects &amp; research</h2>
-<section><h3><a href="https://github.com/neuralinkcorp/datarepo">Neuralink datarepo</a></h3><p class="meta">Independent open-source contributions | 7 merged PRs</p><p>Contributed merged fixes for query row identity, Parquet partition pruning, null filtering, generated Python literals, credential refresh and wheel compatibility.</p></section>
-<section><h3><a href="https://github.com/Unidata/netcdf4-python/pull/1499">Unidata netCDF4</a></h3><p class="meta">Independent open-source contribution | 1 merged PR</p><p>Preserved array dimensions and scalar-axis behavior for empty orthogonal indexing, with regression coverage for scientific-data selections.</p></section>
-<section><h3><a href="https://zack-dev-cm.github.io/projects/inquest-project-binder-rag-qa/">InQuest</a></h3><p class="meta">Project-aware document agents</p><p>Built document agents with project-specific source routing and output storage using OpenAI Agents SDK and MCP. Added evaluation scenarios for retrieval selection and saving behavior.</p></section>
-<section><h3><a href="https://t.me/calorio_yf_bot">Calorio</a></h3><p class="meta">Maintained service</p><p>Built and maintain a Telegram AI nutrition service for meal logging from photos, voice and text, with a food diary and nutrition-goal tracking.</p></section>
-<section><h3><a href="https://zack-dev-cm.github.io/projects/ligninqc-reproducible-scientific-research-workflows/">LigninQC</a></h3><p class="meta">Released research tooling | v1.0.0</p><p>Released an offline Python package reanalysing two published chemistry cases, with attributed source tables, explicit assumptions and reproducible reports. The package checks selected published data; it does not independently validate the experiments.</p></section>
-<section><h3><a href="https://github.com/zack-dev-cm/vehicle-lab">Vehicle Lab</a></h3><p class="meta">Open-source engineering notebook</p><p>Built a Python and Three.js notebook for CAD inspection, design revisions and recorded simulation.</p></section>
 <h2>Technical expertise</h2>
-<p><strong>Computer vision:</strong> Python, PyTorch, OpenMMLab (MMEngine, MMCV, MMDetection, MMSegmentation, MMOCR), OpenCV, YOLO, OCR, segmentation, CLIP/VLMs, ONNX Runtime, Core ML</p>
-<p><strong>LLMs &amp; agents:</strong> LangGraph, LangChain, OpenAI Agents SDK, MCP, Pydantic, LlamaIndex, RAG, Qwen/vLLM, Qdrant, Neo4j, pgvector, tool calling, evaluation and human review</p>
-<p><strong>ML systems:</strong> FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS/GCP, Cloud Run, GitLab CI/CD, GitHub Actions, MLflow/ClearML, Prometheus/Grafana</p>
+<p><strong>Computer vision:</strong> Python, PyTorch, OpenMMLab, OpenCV, YOLO, OCR, segmentation</p>
+<p><strong>Inference &amp; evaluation:</strong> ONNX Runtime, FastAPI, Docker, ClearML, mobile model evaluation</p>
+<p><strong>Document AI &amp; retrieval:</strong> Document extraction with source references, dense and sparse retrieval</p>
 <h2>Education</h2><p>Siberian Federal University | Computer Science &amp; Microelectronic Engineering | 2007-2012</p></main></body></html>

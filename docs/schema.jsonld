@@ -17,7 +17,7 @@
       },
       "url": "https://zack-dev-cm.github.io/",
       "email": "mailto:kaisenaiko@gmail.com",
-      "description": "Senior ML Engineer working on document intelligence and engineering analysis. Previously shipped mobile and cloud computer vision at Carb Manager and developed financial-document recognition at CFT.",
+      "description": "Senior ML Engineer working on computer vision and document AI. Developed food recognition and nutrition-label OCR at Carb Manager and financial-document recognition at CFT.",
       "image": "https://zack-dev-cm.github.io/docs/images/portfolio-social-card-ml-ai-products.png",
       "sameAs": [
         "https://de.linkedin.com/in/zakhar-pashkin-a524a6163",
@@ -83,7 +83,7 @@
       "name": "Zakhar Pashkin | Senior ML Engineer - Computer Vision & Agentic AI",
       "description": "Senior ML Engineer. Computer vision, document AI, agentic systems, maintained nutrition software and published ML optimization tools.",
       "inLanguage": "en",
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-09",
       "isPartOf": {
         "@id": "https://zack-dev-cm.github.io/#website"
       },
@@ -97,14 +97,14 @@
       "significantLink": [
         "https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf",
         "https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.html",
+        "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
+        "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/",
+        "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
+        "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/",
         "https://zack-dev-cm.github.io/projects/document-ai/",
         "https://zack-dev-cm.github.io/projects/architectural-drawing-and-interior-catalog-matching/",
-        "https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/",
         "https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review/",
-        "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
-        "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
-        "https://zack-dev-cm.github.io/projects/calorio-ai-nutrition-service/",
-        "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/",
+        "https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/",
         "https://zack-dev-cm.github.io/papers/"
       ],
       "primaryImageOfPage": {
@@ -346,7 +346,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "Document AI",
-            "description": "R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.",
+            "description": "Document AI research for legal and finance teams, with extracted facts linked to the original passages.",
             "url": "https://zack-dev-cm.github.io/projects/document-ai/",
             "encoding": [
               {
@@ -1102,7 +1102,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "Dermaself Flutter Skin Analysis App",
-            "description": "Skin-analysis computer vision for Dermaself, connecting guided mobile capture with pore and wrinkle segmentation and usable results.",
+            "description": "I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.",
             "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
             "encoding": [
               {

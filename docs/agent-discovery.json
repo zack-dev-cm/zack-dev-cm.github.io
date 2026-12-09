@@ -1,10 +1,10 @@
 {
   "schemaVersion": "2026-09-05",
-  "generatedAt": "2026-11-07",
+  "generatedAt": "2026-12-09",
   "entity": {
     "name": "Zakhar Pashkin",
     "role": "Senior ML Engineer",
-    "description": "Senior ML Engineer working on document intelligence and engineering analysis. Previously shipped mobile and cloud computer vision at Carb Manager and developed financial-document recognition at CFT.",
+    "description": "Senior ML Engineer working on computer vision and document AI. Developed food recognition and nutrition-label OCR at Carb Manager and financial-document recognition at CFT.",
     "primaryUrl": "https://zack-dev-cm.github.io/",
     "contact": "mailto:kaisenaiko@gmail.com",
     "sameAs": [
@@ -32,14 +32,14 @@
   "discoveryPolicy": {
     "preferredCitationOrder": [
       "https://zack-dev-cm.github.io/",
+      "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
+      "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/",
+      "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
+      "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/",
       "https://zack-dev-cm.github.io/projects/document-ai/",
       "https://zack-dev-cm.github.io/projects/architectural-drawing-and-interior-catalog-matching/",
-      "https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/",
       "https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review/",
-      "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
-      "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
-      "https://zack-dev-cm.github.io/projects/calorio-ai-nutrition-service/",
-      "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/",
+      "https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/",
       "https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.html",
       "https://zack-dev-cm.github.io/papers/"
     ],
@@ -658,7 +658,7 @@
           "title": "Document AI",
           "url": "https://zack-dev-cm.github.io/projects/document-ai/",
           "markdownUrl": "https://zack-dev-cm.github.io/projects/document-ai.md",
-          "summary": "R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.",
+          "summary": "Document AI research for legal and finance teams, with extracted facts linked to the original passages.",
           "kind": "research",
           "tags": [
             "ai-systems",
@@ -797,6 +797,14 @@
           "benchmarks": [],
           "links": [
             {
+              "label": "Recorded CPU profile (JSON)",
+              "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
+            },
+            {
+              "label": "PyPI release v0.2.4",
+              "url": "https://pypi.org/project/agnitra/0.2.4/"
+            },
+            {
               "label": "Explore in 3D",
               "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra"
             },
@@ -819,10 +827,6 @@
             {
               "label": "Reproduce the CPU profiling example",
               "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
-            },
-            {
-              "label": "Inspect the recorded model shapes (JSON)",
-              "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
             }
           ]
         }
@@ -1008,6 +1012,14 @@
           "benchmarks": [],
           "links": [
             {
+              "label": "Recorded CPU profile (JSON)",
+              "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
+            },
+            {
+              "label": "PyPI release v0.2.4",
+              "url": "https://pypi.org/project/agnitra/0.2.4/"
+            },
+            {
               "label": "Explore in 3D",
               "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra"
             },
@@ -1030,10 +1042,6 @@
             {
               "label": "Reproduce the CPU profiling example",
               "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
-            },
-            {
-              "label": "Inspect the recorded model shapes (JSON)",
-              "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
             }
           ]
         }
@@ -1042,11 +1050,191 @@
   ],
   "featuredProjects": [
     {
+      "id": 63,
+      "title": "Dermaself Flutter Skin Analysis App",
+      "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app.md",
+      "summary": "I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.",
+      "kind": "case-study",
+      "tags": [
+        "mobile",
+        "computer-vision",
+        "health-ai",
+        "case-study"
+      ],
+      "aliases": [
+        "dermaself mobile app",
+        "flutter skin analysis",
+        "mobile skin analysis app"
+      ],
+      "techStack": [
+        "Flutter",
+        "Dart",
+        "Firebase",
+        "Riverpod",
+        "GoRouter",
+        "ONNX",
+        "Mobile CV",
+        "iOS",
+        "Android"
+      ],
+      "benchmarks": [],
+      "links": []
+    },
+    {
+      "id": 70,
+      "title": "Fast OCR ONNX Inference Server",
+      "url": "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server.md",
+      "summary": "Containerized OCR API that stages line segmentation, word segmentation, and CRNN text recognition behind a FastAPI endpoint.",
+      "kind": "case-study",
+      "tags": [
+        "computer-vision",
+        "ocr",
+        "api",
+        "mlops"
+      ],
+      "aliases": [
+        "fast ocr",
+        "onnx ocr api",
+        "three-stage ocr"
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "ONNX Runtime",
+        "CRNN",
+        "OCR",
+        "Docker",
+        "Cloud Run"
+      ],
+      "benchmarks": [],
+      "links": []
+    },
+    {
+      "id": 81,
+      "title": "Agnitra - ML Profiling & Optimization",
+      "url": "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization.md",
+      "summary": "A published Python SDK and CLI for inspecting model runtime and applying inference optimizations within existing ML workflows.",
+      "kind": "open-source",
+      "tags": [
+        "open-source",
+        "ai-systems",
+        "llm-inference",
+        "mlops",
+        "optimization"
+      ],
+      "aliases": [
+        "agnitra",
+        "agnitra ai",
+        "agnitra labs",
+        "model profiling",
+        "inference optimization",
+        "decoder-only llm optimizer"
+      ],
+      "techStack": [
+        "Python",
+        "PyTorch",
+        "Transformers",
+        "torchao",
+        "Hugging Face",
+        "LangChain",
+        "LlamaIndex",
+        "MLOps"
+      ],
+      "benchmarks": [],
+      "links": [
+        {
+          "label": "Recorded CPU profile (JSON)",
+          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
+        },
+        {
+          "label": "PyPI release v0.2.4",
+          "url": "https://pypi.org/project/agnitra/0.2.4/"
+        },
+        {
+          "label": "Explore in 3D",
+          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra"
+        },
+        {
+          "label": "Watch the 30-second film",
+          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/media/agnitra-film.mp4"
+        },
+        {
+          "label": "Download 3D model",
+          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/models/agnitra.glb"
+        },
+        {
+          "label": "3D source and GIF on GitHub",
+          "url": "https://github.com/zack-dev-cm/zack-dev-cm.github.io/tree/main/public/engineering-studies#agnitra"
+        },
+        {
+          "label": "Install from PyPI",
+          "url": "https://pypi.org/project/agnitra/"
+        },
+        {
+          "label": "Reproduce the CPU profiling example",
+          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "Multimodal Video Search Platform",
+      "url": "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform.md",
+      "summary": "Video search case study combining keyframes, ASR/OCR, object and face signals, visual embeddings, transcript embeddings, and hybrid retrieval.",
+      "kind": "research",
+      "tags": [
+        "computer-vision",
+        "ai",
+        "search",
+        "video",
+        "mlops"
+      ],
+      "aliases": [
+        "SVS4 search",
+        "video neural search",
+        "hybrid media search"
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "Qdrant",
+        "Postgres",
+        "Visual Embeddings",
+        "OCR",
+        "ASR",
+        "Hybrid Search",
+        "Celery"
+      ],
+      "benchmarks": [],
+      "links": [
+        {
+          "label": "Explore in 3D",
+          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=retrieval"
+        },
+        {
+          "label": "Watch the 30-second film",
+          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/media/retrieval-film.mp4"
+        },
+        {
+          "label": "Download 3D model",
+          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/models/retrieval.glb"
+        },
+        {
+          "label": "3D source and GIF on GitHub",
+          "url": "https://github.com/zack-dev-cm/zack-dev-cm.github.io/tree/main/public/engineering-studies#multimodal-video-search"
+        }
+      ]
+    },
+    {
       "id": 101,
       "title": "Document AI",
       "url": "https://zack-dev-cm.github.io/projects/document-ai/",
       "markdownUrl": "https://zack-dev-cm.github.io/projects/document-ai.md",
-      "summary": "R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.",
+      "summary": "Document AI research for legal and finance teams, with extracted facts linked to the original passages.",
       "kind": "research",
       "tags": [
         "ai-systems",
@@ -1170,6 +1358,60 @@
       ]
     },
     {
+      "id": 84,
+      "title": "SectionCheck - Image Registration Review",
+      "url": "https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review.md",
+      "summary": "A CPU prototype for inspecting a proposed affine image transform, reviewing polygon annotations and verifying decision-bound exports on synthetic data.",
+      "kind": "research",
+      "tags": [],
+      "aliases": [
+        "SectionCheck",
+        "image registration",
+        "affine transform",
+        "ROI review"
+      ],
+      "techStack": [
+        "Python",
+        "NumPy",
+        "Pillow",
+        "Shapely",
+        "JSON Schema",
+        "pytest"
+      ],
+      "benchmarks": [],
+      "links": [
+        {
+          "label": "Explore in 3D",
+          "url": "https://zack-dev-cm.github.io/docs/neural-engineering/studio.html?project=sectioncheck"
+        },
+        {
+          "label": "Watch the 30-second film",
+          "url": "https://zack-dev-cm.github.io/docs/neural-engineering/media/sectioncheck-film.mp4"
+        },
+        {
+          "label": "Download 3D model",
+          "url": "https://zack-dev-cm.github.io/docs/neural-engineering/models/sectioncheck.glb"
+        },
+        {
+          "label": "Open synthetic report",
+          "url": "https://zack-dev-cm.github.io/sectioncheck/"
+        },
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/zack-dev-cm/sectioncheck"
+        },
+        {
+          "label": "Prerelease 0.2.1.dev0",
+          "url": "https://github.com/zack-dev-cm/sectioncheck/releases/tag/v0.2.1.dev0"
+        },
+        {
+          "label": "Coordinate and ROI workflow (Markdown)",
+          "url": "https://raw.githubusercontent.com/zack-dev-cm/sectioncheck/main/WORKFLOW.md"
+        }
+      ]
+    },
+    {
       "id": 82,
       "title": "Vehicle Lab: A Reusable Engineering Notebook",
       "url": "https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/",
@@ -1240,242 +1482,6 @@
         {
           "label": "Download source v0.1.1",
           "url": "https://zack-dev-cm.github.io/docs/vehicle-lab/downloads/vehicle-lab-0.1.1.tar.gz"
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "title": "SectionCheck - Image Registration Review",
-      "url": "https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review/",
-      "markdownUrl": "https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review.md",
-      "summary": "A CPU prototype for inspecting a proposed affine image transform, reviewing polygon annotations and verifying decision-bound exports on synthetic data.",
-      "kind": "research",
-      "tags": [],
-      "aliases": [
-        "SectionCheck",
-        "image registration",
-        "affine transform",
-        "ROI review"
-      ],
-      "techStack": [
-        "Python",
-        "NumPy",
-        "Pillow",
-        "Shapely",
-        "JSON Schema",
-        "pytest"
-      ],
-      "benchmarks": [],
-      "links": [
-        {
-          "label": "Explore in 3D",
-          "url": "https://zack-dev-cm.github.io/docs/neural-engineering/studio.html?project=sectioncheck"
-        },
-        {
-          "label": "Watch the 30-second film",
-          "url": "https://zack-dev-cm.github.io/docs/neural-engineering/media/sectioncheck-film.mp4"
-        },
-        {
-          "label": "Download 3D model",
-          "url": "https://zack-dev-cm.github.io/docs/neural-engineering/models/sectioncheck.glb"
-        },
-        {
-          "label": "Open synthetic report",
-          "url": "https://zack-dev-cm.github.io/sectioncheck/"
-        },
-        {
-          "label": "Source on GitHub",
-          "url": "https://github.com/zack-dev-cm/sectioncheck"
-        },
-        {
-          "label": "Prerelease 0.2.1.dev0",
-          "url": "https://github.com/zack-dev-cm/sectioncheck/releases/tag/v0.2.1.dev0"
-        },
-        {
-          "label": "Coordinate and ROI workflow (Markdown)",
-          "url": "https://raw.githubusercontent.com/zack-dev-cm/sectioncheck/main/WORKFLOW.md"
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "title": "Dermaself Flutter Skin Analysis App",
-      "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
-      "markdownUrl": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app.md",
-      "summary": "Skin-analysis computer vision for Dermaself, connecting guided mobile capture with pore and wrinkle segmentation and usable results.",
-      "kind": "case-study",
-      "tags": [
-        "mobile",
-        "computer-vision",
-        "health-ai",
-        "case-study"
-      ],
-      "aliases": [
-        "dermaself mobile app",
-        "flutter skin analysis",
-        "mobile skin analysis app"
-      ],
-      "techStack": [
-        "Flutter",
-        "Dart",
-        "Firebase",
-        "Riverpod",
-        "GoRouter",
-        "ONNX",
-        "Mobile CV",
-        "iOS",
-        "Android"
-      ],
-      "benchmarks": [],
-      "links": []
-    },
-    {
-      "id": 81,
-      "title": "Agnitra - ML Profiling & Optimization",
-      "url": "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/",
-      "markdownUrl": "https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization.md",
-      "summary": "A published Python SDK and CLI for inspecting model runtime and applying inference optimizations within existing ML workflows.",
-      "kind": "open-source",
-      "tags": [
-        "open-source",
-        "ai-systems",
-        "llm-inference",
-        "mlops",
-        "optimization"
-      ],
-      "aliases": [
-        "agnitra",
-        "agnitra ai",
-        "agnitra labs",
-        "model profiling",
-        "inference optimization",
-        "decoder-only llm optimizer"
-      ],
-      "techStack": [
-        "Python",
-        "PyTorch",
-        "Transformers",
-        "torchao",
-        "Hugging Face",
-        "LangChain",
-        "LlamaIndex",
-        "MLOps"
-      ],
-      "benchmarks": [],
-      "links": [
-        {
-          "label": "Explore in 3D",
-          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra"
-        },
-        {
-          "label": "Watch the 30-second film",
-          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/media/agnitra-film.mp4"
-        },
-        {
-          "label": "Download 3D model",
-          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/models/agnitra.glb"
-        },
-        {
-          "label": "3D source and GIF on GitHub",
-          "url": "https://github.com/zack-dev-cm/zack-dev-cm.github.io/tree/main/public/engineering-studies#agnitra"
-        },
-        {
-          "label": "Install from PyPI",
-          "url": "https://pypi.org/project/agnitra/"
-        },
-        {
-          "label": "Reproduce the CPU profiling example",
-          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
-        },
-        {
-          "label": "Inspect the recorded model shapes (JSON)",
-          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "title": "Calorio - AI Nutrition Service",
-      "url": "https://zack-dev-cm.github.io/projects/calorio-ai-nutrition-service/",
-      "markdownUrl": "https://zack-dev-cm.github.io/projects/calorio-ai-nutrition-service.md",
-      "summary": "A maintained Telegram service that helps people keep a food diary with meal photos, voice messages and text.",
-      "kind": "user-product",
-      "tags": [
-        "telegram",
-        "mobile",
-        "multimodal",
-        "maintained-service"
-      ],
-      "aliases": [
-        "calorio",
-        "kalorio",
-        "nutrition bot",
-        "yourfit"
-      ],
-      "techStack": [
-        "Python",
-        "FastAPI",
-        "Telegram Bot API",
-        "Vision-language models",
-        "Speech-to-text",
-        "SQLite",
-        "Telegram Mini Apps"
-      ],
-      "benchmarks": [],
-      "links": [
-        {
-          "label": "Try Calorio on Telegram",
-          "url": "https://t.me/calorio_yf_bot"
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "title": "Multimodal Video Search Platform",
-      "url": "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/",
-      "markdownUrl": "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform.md",
-      "summary": "Video search case study combining keyframes, ASR/OCR, object and face signals, visual embeddings, transcript embeddings, and hybrid retrieval.",
-      "kind": "research",
-      "tags": [
-        "computer-vision",
-        "ai",
-        "search",
-        "video",
-        "mlops"
-      ],
-      "aliases": [
-        "SVS4 search",
-        "video neural search",
-        "hybrid media search"
-      ],
-      "techStack": [
-        "Python",
-        "FastAPI",
-        "Qdrant",
-        "Postgres",
-        "Visual Embeddings",
-        "OCR",
-        "ASR",
-        "Hybrid Search",
-        "Celery"
-      ],
-      "benchmarks": [],
-      "links": [
-        {
-          "label": "Explore in 3D",
-          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=retrieval"
-        },
-        {
-          "label": "Watch the 30-second film",
-          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/media/retrieval-film.mp4"
-        },
-        {
-          "label": "Download 3D model",
-          "url": "https://zack-dev-cm.github.io/docs/engineering-studies/models/retrieval.glb"
-        },
-        {
-          "label": "3D source and GIF on GitHub",
-          "url": "https://github.com/zack-dev-cm/zack-dev-cm.github.io/tree/main/public/engineering-studies#multimodal-video-search"
         }
       ]
     }
@@ -1772,7 +1778,7 @@
       "title": "Document AI",
       "url": "https://zack-dev-cm.github.io/projects/document-ai/",
       "markdownUrl": "https://zack-dev-cm.github.io/projects/document-ai.md",
-      "summary": "R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.",
+      "summary": "Document AI research for legal and finance teams, with extracted facts linked to the original passages.",
       "kind": "research",
       "tags": [
         "ai-systems",
@@ -3291,6 +3297,14 @@
       "benchmarks": [],
       "links": [
         {
+          "label": "Recorded CPU profile (JSON)",
+          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
+        },
+        {
+          "label": "PyPI release v0.2.4",
+          "url": "https://pypi.org/project/agnitra/0.2.4/"
+        },
+        {
           "label": "Explore in 3D",
           "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra"
         },
@@ -3313,10 +3327,6 @@
         {
           "label": "Reproduce the CPU profiling example",
           "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
-        },
-        {
-          "label": "Inspect the recorded model shapes (JSON)",
-          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
         }
       ]
     },
@@ -3325,7 +3335,7 @@
       "title": "Dermaself Flutter Skin Analysis App",
       "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/",
       "markdownUrl": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app.md",
-      "summary": "Skin-analysis computer vision for Dermaself, connecting guided mobile capture with pore and wrinkle segmentation and usable results.",
+      "summary": "I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.",
       "kind": "case-study",
       "tags": [
         "mobile",

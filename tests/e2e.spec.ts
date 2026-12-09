@@ -1,6 +1,7 @@
 import { test, expect, type Locator, type Page } from '@playwright/test';
 import { createHash } from 'node:crypto';
 import { CHROME_EXTENSION_STATS, CLAWHUB_DOWNLOAD_STATS, OPEN_SOURCE_CONTRIBUTIONS, OPEN_SOURCE_PROJECTS } from '../constants';
+import featuredProjects from '../data/selected-projects.json' with { type: 'json' };
 
 test('private reviews, agent notes and validation downloads are not served', async ({ request }) => {
   for (const route of ['/docs/oss-validation/', '/docs/oss-validation/status.json',
@@ -296,7 +297,7 @@ test('SEO and answer-engine signals stay focused above the fold', async ({ page 
   const discovery = await discoveryResponse.json();
   expect(discovery.entity.name).toBe('Zakhar Pashkin');
   expect(discovery.entity.role).toBe('Senior ML Engineer');
-  expect(discovery.featuredProjects.map((project: { id: number }) => project.id)).toEqual([101, 77, 82, 84, 63, 81, 11, 72]);
+  expect(discovery.featuredProjects.map((project: { id: number }) => project.id)).toEqual(featuredProjects);
   for (const project of discovery.featuredProjects) {
     expect(project.url).toMatch(/^https:\/\/zack-dev-cm\.github\.io\/projects\/[^/]+\/$/);
     expect(projectLocs).toContain(project.url);
@@ -352,6 +353,8 @@ test('homepage renders core sections and project discovery controls', async ({ p
   await expect(page.getByRole('heading', { name: 'Computer vision, document AI and delivery' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Recent work & releases' })).toBeVisible();
   await expect(page.locator('#featured .featured-card')).toHaveCount(8);
+  await expect(page.locator('#featured .featured-card h3').first()).toHaveText('Dermaself · Skin analysis');
+  await expect(page.locator('#featured .featured-card h3').nth(1)).toHaveText('Fast OCR · ONNX inference');
   await expect(page.locator('#experience')).toContainText('Riverstart');
   await expect(page.locator('#experience')).toContainText('Wombat Apps / Carb Manager');
   await expect(page.locator('#project-archive')).not.toHaveAttribute('open', '');
@@ -488,7 +491,7 @@ test('homepage renders core sections and project discovery controls', async ({ p
   }
 
   const latestSection = page.locator('#latest');
-  await expect(page.locator('#featured')).toContainText('Calorio · AI nutrition assistant');
+  expect(agentDiscovery.allProjects.some((project: { id: number }) => project.id === 11)).toBe(true);
   await expect(page.locator('#featured')).toContainText('Agnitra · Model profiling & optimization');
   await expect(page.locator('#featured')).not.toContainText('ClawHub Downloads Tracker');
   await expect(latestSection.locator('.latest-card')).toHaveCount(3);

@@ -1,6 +1,6 @@
 # Zakhar Pashkin - Portfolio Context
 
-Senior ML Engineer working on document intelligence and engineering analysis. Previously shipped mobile and cloud computer vision at Carb Manager and developed financial-document recognition at CFT.
+Senior ML Engineer working on computer vision and document AI. Developed food recognition and nutrition-label OCR at Carb Manager and financial-document recognition at CFT.
 
 Role: Senior ML Engineer
 Portfolio: https://zack-dev-cm.github.io/
@@ -12,14 +12,14 @@ Contact: mailto:kaisenaiko@gmail.com
 - **Inference and delivery:** Profiling, model packaging, evaluation and deployment across cloud and mobile. Examples: [Agnitra - ML Profiling & Optimization](https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/), [CV Repro Lab Skills](https://zack-dev-cm.github.io/projects/cv-repro-lab-skills/).
 
 ## Selected projects
-- [Document AI](https://zack-dev-cm.github.io/projects/document-ai/): R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.
-- [Architectural Drawing and Interior Catalog Matching](https://zack-dev-cm.github.io/projects/architectural-drawing-and-interior-catalog-matching/): Explore drawing-to-catalog matching, dimension checks and a furnished-room fit in an eight-stage 3D guide. Three recorded source sets show the workflow; live generation is currently paused.
-- [Vehicle Lab: A Reusable Engineering Notebook](https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/): Built and released an engineering notebook connecting CAD inspection, digital prototyping, revision decisions and recorded simulation, with a reusable Python CLI and interactive 3D viewer.
-- [SectionCheck - Image Registration Review](https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review/): A CPU prototype for inspecting a proposed affine image transform, reviewing polygon annotations and verifying decision-bound exports on synthetic data.
-- [Dermaself Flutter Skin Analysis App](https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/): Skin-analysis computer vision for Dermaself, connecting guided mobile capture with pore and wrinkle segmentation and usable results.
+- [Dermaself Flutter Skin Analysis App](https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/): I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.
+- [Fast OCR ONNX Inference Server](https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/): Containerized OCR API that stages line segmentation, word segmentation, and CRNN text recognition behind a FastAPI endpoint.
 - [Agnitra - ML Profiling & Optimization](https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/): A published Python SDK and CLI for inspecting model runtime and applying inference optimizations within existing ML workflows.
-- [Calorio - AI Nutrition Service](https://zack-dev-cm.github.io/projects/calorio-ai-nutrition-service/): A maintained Telegram service that helps people keep a food diary with meal photos, voice messages and text.
 - [Multimodal Video Search Platform](https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/): Video search case study combining keyframes, ASR/OCR, object and face signals, visual embeddings, transcript embeddings, and hybrid retrieval.
+- [Document AI](https://zack-dev-cm.github.io/projects/document-ai/): Document AI research for legal and finance teams, with extracted facts linked to the original passages.
+- [Architectural Drawing and Interior Catalog Matching](https://zack-dev-cm.github.io/projects/architectural-drawing-and-interior-catalog-matching/): Explore drawing-to-catalog matching, dimension checks and a furnished-room fit in an eight-stage 3D guide. Three recorded source sets show the workflow; live generation is currently paused.
+- [SectionCheck - Image Registration Review](https://zack-dev-cm.github.io/projects/sectioncheck-image-registration-review/): A CPU prototype for inspecting a proposed affine image transform, reviewing polygon annotations and verifying decision-bound exports on synthetic data.
+- [Vehicle Lab: A Reusable Engineering Notebook](https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/): Built and released an engineering notebook connecting CAD inspection, digital prototyping, revision decisions and recorded simulation, with a reusable Python CLI and interactive 3D viewer.
 
 ## Further reading
 - [Resume PDF](https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf): Current resume.

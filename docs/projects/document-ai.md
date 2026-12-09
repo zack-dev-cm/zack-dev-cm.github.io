@@ -1,9 +1,9 @@
 # Document AI
 
-> R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.
+> Document AI research for legal and finance teams, with extracted facts linked to the original passages.
 
 ## Summary
-I develop a document assistant for specialist review workflows. The R&D work evaluates local language models, hybrid retrieval and agent orchestration for document collections. My scope includes extraction contracts, retrieval design, deterministic reconciliation, evaluation and deployment controls. Results retain source citations and pass through expert review; the work is an R&D system with staged validation.
+I develop a system that extracts facts from documents for legal and finance teams and links them to the original passages. In R&D, I evaluate local language models and hybrid retrieval, define the extraction output, and implement rules for reconciling records. I use staged checks to evaluate the results.
 
 ## Engineering decisions
 Document extraction produces structured facts and source references for deterministic reconciliation and a specialist review packet. A separate retrieval path supplies reference passages for grounded answers. These paths have different contracts and evaluations; the diagram keeps them separate.

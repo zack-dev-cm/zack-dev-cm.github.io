@@ -4,7 +4,7 @@
     "src": "favicon.svg"
   },
   "index.html": {
-    "file": "assets/index-DDpH9T6o.js",
+    "file": "assets/index-BHd3qk8Q.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -16,7 +16,7 @@
     ]
   },
   "index.tsx": {
-    "file": "assets/index-BNKRkXvH.js",
+    "file": "assets/index-CvDHtuTb.js",
     "name": "index",
     "src": "index.tsx",
     "isDynamicEntry": true,

@@ -401,7 +401,7 @@
           "url": "https://github.com/tad-damo/GuidedSAM-Plume/pull/2",
           "number": 2,
           "title": "Add ImageFolder export for the released dataset",
-          "status": "open",
+          "status": "closed",
           "mergedAt": null
         }
       ]
@@ -435,7 +435,7 @@
           "url": "https://github.com/PennyWieser/Thermobar/pull/57",
           "number": 57,
           "title": "Restore calculated outputs from olivine-liquid matching",
-          "status": "open",
+          "status": "closed",
           "mergedAt": null
         }
       ]

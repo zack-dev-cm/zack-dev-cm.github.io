@@ -11,6 +11,7 @@ const __dirname = path.dirname(__filename);
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const CONTRIBUTION_DATA = JSON.parse(await fs.readFile(path.join(ROOT_DIR, 'data/open-source-contributions.json'), 'utf8'));
+const FEATURED_PROJECT_IDS = JSON.parse(await fs.readFile(path.join(ROOT_DIR, 'data/selected-projects.json'), 'utf8'));
 const CONSTANTS_PATH = path.resolve(ROOT_DIR, 'constants.ts');
 const PORTFOLIO_UPDATES_PATH = path.resolve(ROOT_DIR, 'public', 'portfolio-updates.json');
 const OUTPUT_DIR = path.resolve(ROOT_DIR, 'projects');
@@ -41,7 +42,7 @@ const PROJECT_SOCIAL_IMAGE_URL_BASE = `${SITE_BASE}/docs/images/project-social`;
 const PROJECT_SOCIAL_IMAGE_WIDTH = 1200;
 const PROJECT_SOCIAL_IMAGE_HEIGHT = 630;
 const AUTHOR_DESCRIPTION =
-  'Senior ML Engineer working on document intelligence and engineering analysis. Previously shipped mobile and cloud computer vision at Carb Manager and developed financial-document recognition at CFT.';
+  'Senior ML Engineer working on computer vision and document AI. Developed food recognition and nutrition-label OCR at Carb Manager and financial-document recognition at CFT.';
 const PORTFOLIO_TAGLINE =
   'Computer vision and document AI software, from model development to deployment.';
 const PRIMARY_STACK_LINE =
@@ -1748,23 +1749,10 @@ const main = async () => {
     }
   }
 
-  const topProjectTitles = [
-    'Document AI',
-    'Architectural Drawing and Interior Catalog Matching',
-    'Vehicle Lab: A Reusable Engineering Notebook',
-    'SectionCheck - Image Registration Review',
-    'Dermaself Flutter Skin Analysis App',
-    'Agnitra - ML Profiling & Optimization',
-    'Calorio - AI Nutrition Service',
-    'Multimodal Video Search Platform'
-  ].map(toAscii);
-
-  const topProjects = topProjectTitles.map((title) =>
-    projectEntries.find((project) => toAscii(project.title) === title)
+  const topProjects = FEATURED_PROJECT_IDS.map((id) =>
+    projectEntries.find((project) => project.id === id)
   );
-  const missing = topProjects
-    .map((project, index) => (project ? null : topProjectTitles[index]))
-    .filter(Boolean);
+  const missing = FEATURED_PROJECT_IDS.filter((_, index) => !topProjects[index]);
   if (missing.length) {
     throw new Error(`Missing top project entries: ${missing.join(', ')}`);
   }

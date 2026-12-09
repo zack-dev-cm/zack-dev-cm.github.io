@@ -197,7 +197,7 @@ export const OPEN_SOURCE_CONTRIBUTIONS: OpenSourceContribution[] = [
 
 export const KEY_HIGHLIGHTS: string[] = [
   "Senior ML Engineer developing document AI and engineering-analysis systems.",
-  "Shipped mobile and cloud computer vision at Carb Manager and built core document-recognition models at CFT.",
+  "Developed food recognition and nutrition-label OCR at Carb Manager and document recognition models at CFT.",
   "Build and maintain an AI nutrition service and publish model profiling and optimization tooling."
 ];
 
@@ -1581,8 +1581,8 @@ export const PROJECTS: Project[] = [
       capabilities: ["document ai","research","evaluation","information extraction","document recognition","retrieval augmented generation","agent workflows","deterministic validation"],
       evidence: "implementation"
     },
-    "description": "R&D for source-linked specialist review: document extraction, deterministic checks and retrieval over reference material.",
-    "longDescription": "I develop a document assistant for specialist review workflows. The R&D work evaluates local language models, hybrid retrieval and agent orchestration for document collections. My scope includes extraction contracts, retrieval design, deterministic reconciliation, evaluation and deployment controls. Results retain source citations and pass through expert review; the work is an R&D system with staged validation.",
+    "description": "Document AI research for legal and finance teams, with extracted facts linked to the original passages.",
+    "longDescription": "I develop a system that extracts facts from documents for legal and finance teams and links them to the original passages. In R&D, I evaluate local language models and hybrid retrieval, define the extraction output, and implement rules for reconciling records. I use staged checks to evaluate the results.",
     "keyFeatures": [
       "Hybrid retrieval over document and relationship indexes",
       "Structured extraction and deterministic reconciliation",
@@ -3263,7 +3263,7 @@ Operations Layer (Console, Alerts, Runbooks)`
       evidence: "implementation"
     },
     aliases: ["dermaself mobile app", "flutter skin analysis", "mobile skin analysis app"],
-    description: "Skin-analysis computer vision for Dermaself, connecting guided mobile capture with pore and wrinkle segmentation and usable results.",
+    description: "I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.",
     longDescription: "I developed Dermaself's cosmetic skin-analysis computer vision, spanning guided capture, facial regions, pore and wrinkle segmentation, model evaluation and mobile/API integration. The work joined PyTorch and OpenMMLab model development with ONNX and Flutter delivery. I resolved model-asset and runtime differences across cloud and GPU deployments, restoring matching segmentation outputs in regression comparisons. Capture quality, runtime behavior and reproducible evaluation guided candidate release decisions.",
     projectKind: "case-study",
     surfaceTags: ["mobile", "computer-vision", "health-ai", "case-study"],
@@ -3370,6 +3370,14 @@ Operations Layer (Console, Alerts, Runbooks)`
       "MLOps"
     ],
     "links": [
+      {
+        "text": "Recorded CPU profile (JSON)",
+        "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
+      },
+      {
+        "text": "PyPI release v0.2.4",
+        "url": "https://pypi.org/project/agnitra/0.2.4/"
+      },
       { "text": "Explore in 3D", "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra" },
       { "text": "Watch the 30-second film", "url": "https://zack-dev-cm.github.io/docs/engineering-studies/media/agnitra-film.mp4" },
       { "text": "Download 3D model", "url": "https://zack-dev-cm.github.io/docs/engineering-studies/models/agnitra.glb" },
@@ -3381,10 +3389,6 @@ Operations Layer (Console, Alerts, Runbooks)`
       {
         "text": "Reproduce the CPU profiling example",
         "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
-      },
-      {
-        "text": "Inspect the recorded model shapes (JSON)",
-        "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
       }
     ],
     "images": [

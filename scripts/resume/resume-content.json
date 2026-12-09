@@ -1,13 +1,13 @@
 {
   "name": "Zakhar Pashkin",
   "title": "Senior ML Engineer",
-  "specialisms": "Computer Vision, Document AI & Agentic Systems",
+  "specialisms": "Computer Vision, OCR & Model Serving",
   "location": "Yerevan, Armenia",
   "email": "kaisenaiko@gmail.com",
   "website": "https://zack-dev-cm.github.io/",
   "github": "https://github.com/zack-dev-cm",
   "linkedin": "https://www.linkedin.com/in/zakhar-pashkin-a524a6163/",
-  "summary": "Senior ML Engineer with 8+ years developing computer vision and applied ML from research through deployment. Shipped food-recognition and OCR workflows at Carb Manager and built financial-document recognition at CFT. Delivered skin-analysis models, multimodal retrieval and a published model-profiling SDK. Currently developing document AI and 3D geometry workflows.",
+  "summary": "I build computer vision models and integrate them with mobile apps and inference APIs. At Carb Manager I worked on food recognition and nutrition-label OCR, and at CFT I developed models for financial-document recognition. My public work includes an ONNX OCR service case study, a recorded model-profiling example and a merged DICOM pixel fix.",
   "experience": [
     {
       "company": "Riverstart",
@@ -15,8 +15,13 @@
       "context": "R&D ML | Remote",
       "dates": "Jul 2026 - Present",
       "bullets": [
-        "Develop and evaluate an on-premises document assistant for specialist case review, separating deterministic checks from model explanations. Build construction-plan analysis with structured quantities; link both workflows to source pages.",
-        "Research computer vision for engineering-drawing interpretation and 3D geometry analysis."
+        "Develop a document AI system for legal and finance teams that extracts facts and links them to the original passages."
+      ],
+      "links": [
+        {
+          "label": "Document AI R&D case study",
+          "url": "https://zack-dev-cm.github.io/projects/document-ai/"
+        }
       ]
     },
     {
@@ -25,22 +30,22 @@
       "context": "Remote",
       "dates": "Jun 2024 - Jun 2026",
       "bullets": [
-        "Developed Dermaself's skin-analysis pipeline from guided capture and facial regions through pore/wrinkle segmentation and mobile/API integration. Restored matching wrinkle outputs across cloud and GPU runtimes in regression checks.",
-        "Developed multimodal video search combining speech, on-screen text and visual signals. Delivered Qdrant hybrid retrieval with BM25 and dense embeddings, supported by evaluation and runtime profiling.",
-        "Built Agnitra, a Python SDK and CLI for model profiling and inference optimization, with runtime telemetry, model graph representations and benchmark workflows. Published the package on PyPI."
+        "Developed pore and wrinkle segmentation for Dermaself's mobile app and API. Fixed model-asset and runtime differences and verified matching wrinkle masks on regression inputs.",
+        "Designed a video retrieval pipeline that ranks timestamped clips using keyframes, speech transcripts and on-screen text.",
+        "Built profiling tools in the Agnitra Python SDK and CLI to inspect model layers, tensor shapes and operator events."
       ],
       "links": [
         {
-          "label": "Agnitra on PyPI",
-          "url": "https://pypi.org/project/agnitra/"
+          "label": "Dermaself case study",
+          "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/"
         },
         {
-          "label": "Video search",
+          "label": "Video retrieval R&D",
           "url": "https://zack-dev-cm.github.io/projects/multimodal-video-search-platform/"
         },
         {
-          "label": "Dermaself",
-          "url": "https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/"
+          "label": "Agnitra on PyPI",
+          "url": "https://pypi.org/project/agnitra/0.2.4/"
         }
       ]
     },
@@ -50,8 +55,14 @@
       "context": "Remote",
       "dates": "Jun 2022 - Jun 2024",
       "bullets": [
-        "Shipped food-recognition and nutrition-label workflows across cloud, iOS and Android for Carb Manager, a nutrition product serving millions of customers.",
-        "Combined detection, OCR and table parsing to turn nutrition-label images into structured nutrition data. Owned data preparation, model evaluation, API integration, mobile export and runtime profiling with mobile, backend and product teams."
+        "Developed food-recognition and nutrition-label OCR for cloud and mobile use. Combined detection, OCR and table parsing to extract structured nutrition data from label photos.",
+        "Prepared data, evaluated models and integrated them with mobile and backend engineers."
+      ],
+      "links": [
+        {
+          "label": "Carb Manager food logging documentation",
+          "url": "https://help.carbmanager.com/docs/en/log-one-or-more-foods"
+        }
       ]
     },
     {
@@ -60,8 +71,14 @@
       "context": "Financial technology",
       "dates": "Jun 2019 - Jun 2022",
       "bullets": [
-        "Built core detection, segmentation and OCR models for CFT's financial-document recognition platform using PyTorch and OpenMMLab. Developed active-learning and assisted-annotation workflows to reduce manual labeling.",
-        "Optimized meter-recognition models for mobile use through architecture changes, quantization and runtime profiling. Mentored engineers on data quality and evaluation."
+        "Developed detection, segmentation and OCR models for financial-document recognition. Set up active learning and assisted annotation for training data.",
+        "Optimized meter-recognition models for mobile use and mentored engineers on data quality and evaluation."
+      ],
+      "links": [
+        {
+          "label": "SHIFT Lab team dataset",
+          "url": "https://github.com/ZackPashkin/Cyrillic-Handwriting-Dataset"
+        }
       ]
     },
     {
@@ -70,62 +87,50 @@
       "context": "Part-time community program",
       "dates": "Oct 2018 - Oct 2019",
       "bullets": [
-        "Built ML learning software, coordinated remote contributors and mentored applied CV projects from dataset definition through evaluation and working demos."
+        "Mentored applied machine learning and computer vision projects."
       ]
     }
   ],
   "projects": [
     {
-      "name": "Neuralink datarepo",
-      "status": "Independent open-source contributions | 7 merged PRs",
-      "url": "https://github.com/neuralinkcorp/datarepo",
-      "text": "Contributed merged fixes for query row identity, Parquet partition pruning, null filtering, generated Python literals, credential refresh and wheel compatibility."
+      "name": "Fast OCR",
+      "status": "Implementation case study",
+      "url": "https://zack-dev-cm.github.io/projects/fast-ocr-onnx-inference-server/",
+      "text": "Built a CPU inference API using ONNX Runtime and FastAPI. Line and word segmentation feed CRNN recognition. The API returns text and bounding boxes."
     },
     {
-      "name": "Unidata netCDF4",
-      "status": "Independent open-source contribution | 1 merged PR",
-      "url": "https://github.com/Unidata/netcdf4-python/pull/1499",
-      "text": "Preserved array dimensions and scalar-axis behavior for empty orthogonal indexing, with regression coverage for scientific-data selections."
+      "name": "pydicom #2380",
+      "status": "Merged upstream contribution",
+      "url": "https://github.com/pydicom/pydicom/pull/2380",
+      "text": "Fixed a byte-order bug for packed one-bit DICOM pixel data in big-endian OW before compression. Added regression cases for both byte orders and frames that end within a byte or word."
     },
     {
-      "name": "InQuest",
-      "status": "Project-aware document agents",
-      "url": "https://zack-dev-cm.github.io/projects/inquest-project-binder-rag-qa/",
-      "text": "Built document agents with project-specific source routing and output storage using OpenAI Agents SDK and MCP. Added evaluation scenarios for retrieval selection and saving behavior."
+      "name": "Agnitra v0.2.4",
+      "status": "Recorded CPU profile",
+      "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json",
+      "text": "The saved run of the released package shows layer types, input and output tensor shapes, and operator events on a small PyTorch model."
     },
     {
-      "name": "Calorio",
-      "status": "Maintained service",
-      "url": "https://t.me/calorio_yf_bot",
-      "text": "Built and maintain a Telegram AI nutrition service for meal logging from photos, voice and text, with a food diary and nutrition-goal tracking."
-    },
-    {
-      "name": "LigninQC",
-      "status": "Released research tooling | v1.0.0",
-      "url": "https://zack-dev-cm.github.io/projects/ligninqc-reproducible-scientific-research-workflows/",
-      "text": "Released an offline Python package reanalysing two published chemistry cases, with attributed source tables, explicit assumptions and reproducible reports. The package checks selected published data; it does not independently validate the experiments."
-    },
-    {
-      "name": "Vehicle Lab",
-      "status": "Open-source engineering notebook",
-      "url": "https://github.com/zack-dev-cm/vehicle-lab",
-      "text": "Built a Python and Three.js notebook for CAD inspection, design revisions and recorded simulation."
+      "name": "YOLOv3 + EfficientNet",
+      "status": "Public prototype",
+      "url": "https://github.com/ZackPashkin/YOLOv3-EfficientNet-EffYolo/commit/4198c17c",
+      "text": "Adapted a YOLOv3 detector to use an EfficientNet backbone. The linked change shows the model implementation."
     }
   ],
   "skills": [
     {
       "label": "Computer vision",
-      "text": "Python, PyTorch, OpenMMLab (MMEngine, MMCV, MMDetection, MMSegmentation, MMOCR), OpenCV, YOLO, OCR, segmentation, CLIP/VLMs, ONNX Runtime, Core ML"
+      "text": "Python, PyTorch, OpenMMLab, OpenCV, YOLO, OCR, segmentation"
     },
     {
-      "label": "LLMs & agents",
-      "text": "LangGraph, LangChain, OpenAI Agents SDK, MCP, Pydantic, LlamaIndex, RAG, Qwen/vLLM, Qdrant, Neo4j, pgvector, tool calling, evaluation and human review"
+      "label": "Inference & evaluation",
+      "text": "ONNX Runtime, FastAPI, Docker, ClearML, mobile model evaluation"
     },
     {
-      "label": "ML systems",
-      "text": "FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS/GCP, Cloud Run, GitLab CI/CD, GitHub Actions, MLflow/ClearML, Prometheus/Grafana"
+      "label": "Document AI & retrieval",
+      "text": "Document extraction with source references, dense and sparse retrieval"
     }
   ],
   "education": "Siberian Federal University | Computer Science & Microelectronic Engineering | 2007-2012",
-  "updated": "2026-10-11"
+  "updated": "2026-12-09"
 }

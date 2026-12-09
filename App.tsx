@@ -23,8 +23,8 @@ import { DEFAULT_PROJECT_IMAGE, resolveAssetUrl } from './utils/assets';
 import { slugify, getProjectCanonicalSlug, getProjectRouteSlugs, selectReviewedFeedProjects, mergeProjects } from './utils/project-catalog.mjs';
 import { searchProjects, getProjectSearchText, normalizeSearchValue, extractSearchTerms } from './utils/project-search.mjs';
 import type { ChromeExtensionStat, Project, PortfolioUpdates, LatestUpdate } from './types';
+import FEATURED_PROJECT_IDS from './data/selected-projects.json';
 
-const FEATURED_PROJECT_IDS = [101, 77, 82, 84, 63, 81, 11, 72] as const;
 const FEATURED_PROJECT_INDEX: Map<number, number> = new Map(FEATURED_PROJECT_IDS.map((id, index) => [id, index]));
 const ENABLE_VERCEL_ANALYTICS = import.meta.env.VITE_ENABLE_VERCEL_ANALYTICS === 'true';
 const MERGED_CONTRIBUTIONS = OPEN_SOURCE_PROJECTS.filter(isMaintainerMerged);
@@ -52,15 +52,21 @@ const FEATURED_PROJECT_CONTEXT: Record<number, {
   101: {
     label: 'Applied ML · R&D',
     title: 'Document AI',
-    summary: 'R&D for source-linked specialist review: document extraction, deterministic checks and retrieval experiments.',
+    summary: 'I’m developing document extraction for legal and finance teams so they can trace extracted facts to the passages they came from.',
   },
   63: {
     label: 'Mobile computer vision',
     title: 'Dermaself · Skin analysis',
-    summary: 'A guided capture-to-analysis mobile workflow, connecting vision models, API integration, and model evaluation.',
+    summary: 'I built pore and wrinkle segmentation for the mobile app and API. After fixing model-asset and runtime differences, I verified matching wrinkle masks on regression inputs.',
     previewVideo: resolveAssetUrl('images/dermaself-workflow-preview.mp4'),
     previewPoster: resolveAssetUrl('images/dermaself-workflow-poster.png'),
     figureLabel: 'Illustrated workflow · synthetic face',
+  },
+  70: {
+    label: 'OCR · CPU inference',
+    title: 'Fast OCR · ONNX inference',
+    summary: 'I built a FastAPI service that runs line segmentation, word segmentation and CRNN recognition on CPU. It returns text and bounding boxes as JSON.',
+    figureLabel: 'OCR serving architecture',
   },
   82: {
     label: 'Open-source engineering · v0.1.1',
@@ -73,20 +79,15 @@ const FEATURED_PROJECT_CONTEXT: Record<number, {
   81: {
     label: 'Python package · PyPI',
     title: 'Agnitra · Model profiling & optimization',
-    summary: 'A Python SDK and CLI for model profiling, with a separate decoder-LLM optimization path. Inspect a recorded run from the PyPI release.',
+    summary: 'I built Python and CLI tools to inspect model execution. The recorded CPU example shows layer types, tensor shapes and operator events from the PyPI release.',
     previewVideo: '/docs/engineering-studies/media/agnitra-loop.mp4',
     previewPoster: '/docs/engineering-studies/media/agnitra-poster.jpg',
     figureLabel: '3D explanation · recorded tensor shapes, v0.2.4',
   },
-  11: {
-    label: 'Maintained AI service',
-    title: 'Calorio · AI nutrition assistant',
-    summary: 'An actively maintained Telegram service that helps people record meals and work toward nutrition goals using photos, voice, and text.',
-  },
   72: {
     label: 'Retrieval R&D',
     title: 'Multimodal video search',
-    summary: 'Video retrieval combining speech, on-screen text, and visual embeddings to find relevant clips across complementary signals.',
+    summary: 'I designed hybrid retrieval over keyframes, speech transcripts and on-screen text to return timestamped clips. The public demo illustrates the ranking stages.',
     previewVideo: '/docs/engineering-studies/media/retrieval-loop.mp4',
     previewPoster: '/docs/engineering-studies/media/retrieval-poster.jpg',
     figureLabel: '3D architecture explanation · illustrative inputs',
@@ -94,9 +95,9 @@ const FEATURED_PROJECT_CONTEXT: Record<number, {
 };
 
 const CAREER = [
-  { company: 'Riverstart', role: 'Senior ML Engineer · R&D ML', period: 'Jul 2026 — Present', description: 'Document AI with source-linked specialist review, plus evaluation workflows for CAD and construction-document analysis.', current: true },
-  { company: 'Dermaself · Agnitra · Video Search', role: 'ML / Computer Vision Engineer', period: 'Jun 2024 — Jun 2026', description: 'Developed skin segmentation and mobile/API integration, built a published model-profiling SDK, and delivered multimodal video retrieval with Qdrant.' },
-  { company: 'Wombat Apps / Carb Manager', role: 'Senior Computer Vision Engineer', period: 'Jun 2022 — Jun 2024', description: 'Shipped food recognition and nutrition-label workflows across cloud, iOS and Android, combining detection, OCR and table parsing into structured nutrition data.' },
+  { company: 'Riverstart', role: 'Senior ML Engineer · R&D ML', period: 'Jul 2026 — Present', description: 'Developing document extraction for legal and finance teams, with links to the original passages.', current: true },
+  { company: 'Dermaself · Agnitra · Video Search', role: 'ML / Computer Vision Engineer', period: 'Jun 2024 — Jun 2026', description: 'Developed skin segmentation for the mobile app and API. Built profiling tools in the Agnitra Python SDK and CLI, and designed hybrid retrieval for video.' },
+  { company: 'Wombat Apps / Carb Manager', role: 'Senior Computer Vision Engineer', period: 'Jun 2022 — Jun 2024', description: 'Developed food recognition and nutrition-label OCR for cloud and mobile. Combined detection, OCR and table parsing to extract structured nutrition data from label photos.' },
   { company: 'Center of Financial Technologies', role: 'Computer Vision Engineer', period: 'Jun 2019 — Jun 2022', description: 'Built financial-document recognition models and assisted-annotation workflows, optimized mobile meter recognition, and mentored engineers on data quality and evaluation.' },
 ];
 
@@ -1001,7 +1002,7 @@ const App: React.FC = () => {
               <p className="hero__eyebrow">Computer vision · Document AI · ML software</p>
               <h1 className="hero__title">Zakhar Pashkin<span aria-hidden="true">.</span></h1>
               <p className="hero__role">Senior ML Engineer</p>
-              <p className="hero__lead">I build computer vision and document AI software.<br />Previously shipped mobile and cloud vision at Carb Manager and built document recognition at CFT.</p>
+              <p className="hero__lead">I build computer vision and document AI software.<br />I developed food recognition and label OCR at Carb Manager and document recognition models at CFT.</p>
               <div className="hero__actions">
                 <a href="#featured" className="button button--primary">Selected work <span aria-hidden="true">↓</span></a>
                 <a href={SOCIAL_LINKS.resume} download="zakhar-pashkin-senior-ml-engineer.pdf" className="button button--ghost">

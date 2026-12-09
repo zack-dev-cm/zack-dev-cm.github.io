@@ -47,10 +47,11 @@ https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization.md
 - MLOps
 
 ## Links
+- [Recorded CPU profile (JSON)](https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json)
+- [PyPI release v0.2.4](https://pypi.org/project/agnitra/0.2.4/)
 - [Explore in 3D](https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra)
 - [Watch the 30-second film](https://zack-dev-cm.github.io/docs/engineering-studies/media/agnitra-film.mp4)
 - [Download 3D model](https://zack-dev-cm.github.io/docs/engineering-studies/models/agnitra.glb)
 - [3D source and GIF on GitHub](https://github.com/zack-dev-cm/zack-dev-cm.github.io/tree/main/public/engineering-studies#agnitra)
 - [Install from PyPI](https://pypi.org/project/agnitra/)
 - [Reproduce the CPU profiling example](https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py)
-- [Inspect the recorded model shapes (JSON)](https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json)
