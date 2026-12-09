@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-11-07",
+  "verifiedAt": "2026-12-09",
   "projects": [
     {
       "name": "Neuralink",
@@ -64,7 +64,7 @@
       "project": "netCDF4",
       "logo": "images/contributions/unidata.png",
       "logoSource": "https://github.com/Unidata.png?size=96",
-      "benefit": "Fixed array dimensions when scientific-data selections are empty. Included in the netCDF4 1.7.5 source release.",
+      "benefit": "Preserved array dimensions for empty selections in the netCDF4 1.7.5 source release. Restored IndexError for oversized writes through empty one-dimensional slices.",
       "account": "zack-dev-cm",
       "pullRequests": [
         {
@@ -74,6 +74,64 @@
           "status": "merged",
           "mergedAt": "2026-10-07T16:29:27Z",
           "mergedBy": "jswhit"
+        },
+        {
+          "url": "https://github.com/Unidata/netcdf4-python/pull/1528",
+          "number": 1528,
+          "title": "Restore IndexError for oversized empty slice writes",
+          "status": "merged",
+          "mergedAt": "2026-11-21T19:21:34Z",
+          "mergedBy": "jswhit"
+        }
+      ]
+    },
+    {
+      "name": "AgentMemory",
+      "project": "MCP and memory runtime",
+      "logo": "images/contributions/agentmemory.png",
+      "logoSource": "https://raw.githubusercontent.com/rohitg00/agentmemory/041527b4c6dc5b601656f626b4670152c1dd8e72/assets/icon-400.png",
+      "benefit": "Kept partial results when graph queries hit their response limit, used key counts for MCP status, and fixed vision wrappers, summary recovery, and Compose output.",
+      "account": "zack-dev-cm",
+      "pullRequests": [
+        {
+          "url": "https://github.com/rohitg00/agentmemory/pull/1789",
+          "number": 1789,
+          "title": "perf(mcp): use key counts for the status resource",
+          "status": "merged",
+          "mergedAt": "2026-11-18T04:21:58Z",
+          "mergedBy": "rohitg00"
+        },
+        {
+          "url": "https://github.com/rohitg00/agentmemory/pull/1798",
+          "number": 1798,
+          "title": "fix: preserve optional vision through provider wrappers",
+          "status": "merged",
+          "mergedAt": "2026-11-16T10:40:17Z",
+          "mergedBy": "rohitg00"
+        },
+        {
+          "url": "https://github.com/rohitg00/agentmemory/pull/1770",
+          "number": 1770,
+          "title": "fix(sessions): honor compression opt-in during summary recovery",
+          "status": "merged",
+          "mergedAt": "2026-11-16T10:37:58Z",
+          "mergedBy": "rohitg00"
+        },
+        {
+          "url": "https://github.com/rohitg00/agentmemory/pull/1769",
+          "number": 1769,
+          "title": "fix(cli): avoid duplicating env-file values in Compose YAML",
+          "status": "merged",
+          "mergedAt": "2026-11-16T10:37:32Z",
+          "mergedBy": "rohitg00"
+        },
+        {
+          "url": "https://github.com/rohitg00/agentmemory/pull/1767",
+          "number": 1767,
+          "title": "fix(graph): preserve bounded query results on byte exhaustion",
+          "status": "merged",
+          "mergedAt": "2026-11-16T10:37:00Z",
+          "mergedBy": "rohitg00"
         }
       ]
     },

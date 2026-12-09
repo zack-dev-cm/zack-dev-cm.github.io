@@ -443,10 +443,13 @@ test('homepage renders core sections and project discovery controls', async ({ p
   await expect(contributedSection.locator('.contribution-project').first()).toContainText('Neuralink');
   await expect(contributedSection.locator('.contribution-project').first()).toContainText('6 merged PRs');
   await expect(contributedSection.getByRole('link', { name: 'Read the validation notes' })).toHaveCount(0);
-  await expect(contributedSection.locator('.contribution-featured > li')).toHaveCount(4);
-  await expect(contributedSection.locator('.contribution-featured > li').nth(1)).toContainText('Unidata');
-  await expect(contributedSection.locator('.contribution-featured > li').nth(2)).toContainText('Pixel encoding');
-  await expect(contributedSection.locator('.contribution-featured > li').nth(3)).toContainText('GPlates');
+  const featuredContributions = contributedSection.locator('.contribution-featured > li');
+  await expect(featuredContributions).toHaveCount(4);
+  await expect(featuredContributions.nth(1)).toContainText('Unidata');
+  await expect(featuredContributions.nth(1).locator('a[href="https://github.com/Unidata/netcdf4-python/pull/1528"]')).toBeVisible();
+  await expect(featuredContributions.nth(2)).toContainText('AgentMemory');
+  await expect(featuredContributions.nth(2)).toContainText('5 merged PRs');
+  await expect(featuredContributions.nth(3)).toContainText('Pixel encoding');
   const otherContributions = contributedSection.locator('.contribution-other');
   await expect(contributedSection.getByRole('heading', { name: 'Other contributions', exact: true })).toBeVisible();
   await expect(otherContributions.locator('.contribution-card__status')).toHaveCount(0);
