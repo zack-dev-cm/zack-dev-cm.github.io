@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2026-09-05",
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-15",
   "entity": {
     "name": "Zakhar Pashkin",
     "role": "Senior ML Engineer",
@@ -176,18 +176,28 @@
     "title": "ML Papers, Read for Builders",
     "url": "https://zack-dev-cm.github.io/papers/",
     "dataUrl": "https://zack-dev-cm.github.io/docs/paper-reviews.json",
-    "reviewCount": 21,
-    "updatedAt": "2026-10-29T14:35:04.871Z",
-    "summary": "The ML Papers, Read for Builders feed has 21 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents; Beckmann World Models: Direct Terminal-Map Learning for One-Step Action-Conditioned Prediction.",
+    "reviewCount": 22,
+    "updatedAt": "2026-12-15T03:52:49.446Z",
+    "summary": "The ML Papers, Read for Builders feed has 22 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2; The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents.",
     "latest": [
+      {
+        "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+        "arxivId": "2612.17348",
+        "tags": [
+          "agents",
+          "runtime",
+          "evaluation",
+          "cs.CL"
+        ],
+        "paperUrl": "https://arxiv.org/abs/2612.17348"
+      },
       {
         "title": "The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents",
         "arxivId": "2610.36077",
         "tags": [
           "agents",
           "runtime",
-          "evaluation",
-          "cs.AI"
+          "evaluation"
         ],
         "paperUrl": "https://arxiv.org/abs/2610.36077"
       },
@@ -210,16 +220,6 @@
           "evaluation"
         ],
         "paperUrl": "https://arxiv.org/abs/2610.23921"
-      },
-      {
-        "title": "Evaluating Model Capabilities After Benchmark Saturation",
-        "arxivId": "2610.20667",
-        "tags": [
-          "agents",
-          "runtime",
-          "evaluation"
-        ],
-        "paperUrl": "https://arxiv.org/abs/2610.20667"
       }
     ]
   },
@@ -1488,6 +1488,157 @@
   ],
   "allProjects": [
     {
+      "id": 1495056877,
+      "title": "Qwen3 Tts Russian Reading Lora",
+      "url": "https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora.md",
+      "summary": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.",
+      "kind": "open-source",
+      "tags": [
+        "open-source"
+      ],
+      "aliases": [],
+      "techStack": [
+        "Python",
+        "GitHub",
+        "Open Source"
+      ],
+      "benchmarks": [
+        {
+          "label": "GitHub stars",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "GitHub forks",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "Created",
+          "value": "2026-12-13",
+          "context": "public GitHub repository metadata"
+        },
+        {
+          "label": "Last push",
+          "value": "2026-12-13",
+          "context": "public GitHub repository metadata"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zack-dev-cm/qwen3-tts-russian-reading-lora"
+        }
+      ]
+    },
+    {
+      "id": 1493398449,
+      "title": "Jitter Diner",
+      "url": "https://zack-dev-cm.github.io/projects/jitter-diner/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/jitter-diner.md",
+      "summary": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.",
+      "kind": "open-source",
+      "tags": [
+        "open-source",
+        "arcade-game",
+        "browser-game",
+        "canvas",
+        "html5-game",
+        "indie-game",
+        "javascript",
+        "latency"
+      ],
+      "aliases": [],
+      "techStack": [
+        "JavaScript",
+        "Arcade Game",
+        "Browser Game",
+        "Canvas",
+        "Html5 Game",
+        "Indie Game",
+        "Latency",
+        "Offline"
+      ],
+      "benchmarks": [
+        {
+          "label": "GitHub stars",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "GitHub forks",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "Created",
+          "value": "2026-12-12",
+          "context": "public GitHub repository metadata"
+        },
+        {
+          "label": "Last push",
+          "value": "2026-12-12",
+          "context": "public GitHub repository metadata"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zack-dev-cm/jitter-diner"
+        },
+        {
+          "label": "Public homepage",
+          "url": "https://zack-dev-cm.github.io/jitter-diner/"
+        }
+      ]
+    },
+    {
+      "id": 1110077218,
+      "title": "Olfactory Web",
+      "url": "https://zack-dev-cm.github.io/projects/olfactory-web/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/olfactory-web.md",
+      "summary": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.",
+      "kind": "open-source",
+      "tags": [
+        "open-source"
+      ],
+      "aliases": [],
+      "techStack": [
+        "TypeScript",
+        "GitHub",
+        "Open Source"
+      ],
+      "benchmarks": [
+        {
+          "label": "GitHub stars",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "GitHub forks",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "Created",
+          "value": "2025-12-04",
+          "context": "public GitHub repository metadata"
+        },
+        {
+          "label": "Last push",
+          "value": "2026-11-21",
+          "context": "public GitHub repository metadata"
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zack-dev-cm/olfactory-web"
+        }
+      ]
+    },
+    {
       "id": 15,
       "title": "GitHub Repo Summarizer (Chrome Extension)",
       "url": "https://zack-dev-cm.github.io/projects/github-repo-summarizer-chrome-extension/",
@@ -1546,12 +1697,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "Created",
@@ -2317,13 +2468,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "858",
-          "context": "public ClawHub listing, 2026-10-29 (research-claim-ledger)"
+          "value": "1,038",
+          "context": "public ClawHub listing, 2026-12-15 (research-claim-ledger)"
         },
         {
           "label": "Published versions",
           "value": "1",
-          "context": "public ClawHub listing, 2026-10-29 (research-claim-ledger)"
+          "context": "public ClawHub listing, 2026-12-15 (research-claim-ledger)"
         },
         {
           "label": "Verdict labels",
@@ -2486,13 +2637,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,275",
-          "context": "public ClawHub listing, 2026-10-29 (github-clawhub-launcher)"
+          "value": "1,444",
+          "context": "public ClawHub listing, 2026-12-15 (github-clawhub-launcher)"
         },
         {
           "label": "Published versions",
           "value": "9",
-          "context": "public ClawHub listing, 2026-10-29 (github-clawhub-launcher)"
+          "context": "public ClawHub listing, 2026-12-15 (github-clawhub-launcher)"
         },
         {
           "label": "Public release",
@@ -3168,17 +3319,17 @@
         {
           "label": "Observed publisher listings",
           "value": "10",
-          "context": "public publisher search page, 2026-10-29"
+          "context": "public publisher search page, 2026-12-15"
         },
         {
           "label": "Reported snapshot users",
-          "value": "471",
-          "context": "8 detail pages with visible counts from the observed publisher search, 2026-10-29"
+          "value": "583",
+          "context": "9 detail pages with visible counts from the observed publisher search, 2026-12-15"
         },
         {
           "label": "Average rating",
           "value": "4.40",
-          "context": "5 reported Chrome Web Store ratings, 2026-10-29"
+          "context": "5 reported Chrome Web Store ratings, 2026-12-15"
         },
         {
           "label": "Visible SourcePack products",
@@ -3606,18 +3757,18 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,061",
-          "context": "public ClawHub listing, 2026-10-29 (openclaw-agent-chinese-laoshi)"
+          "value": "1,172",
+          "context": "public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi)"
         },
         {
           "label": "Published versions",
           "value": "7",
-          "context": "public ClawHub listing, 2026-10-29 (openclaw-agent-chinese-laoshi)"
+          "context": "public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi)"
         },
         {
           "label": "ClawHub stars",
           "value": "1",
-          "context": "public ClawHub listing, 2026-10-29 (openclaw-agent-chinese-laoshi)"
+          "context": "public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi)"
         },
         {
           "label": "Clean release",
@@ -3893,13 +4044,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,354",
-          "context": "public ClawHub listing, 2026-10-29 (openclaw-cws-publisher)"
+          "value": "1,519",
+          "context": "public ClawHub listing, 2026-12-15 (openclaw-cws-publisher)"
         },
         {
           "label": "Published versions",
           "value": "14",
-          "context": "public ClawHub listing, 2026-10-29 (openclaw-cws-publisher)"
+          "context": "public ClawHub listing, 2026-12-15 (openclaw-cws-publisher)"
         },
         {
           "label": "Release checks",
@@ -5133,13 +5284,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "2,774 total",
-          "context": "public ClawHub listings, 2026-10-29 (data-science-cv-repro-lab + sota-agent)"
+          "value": "3,210 total",
+          "context": "public ClawHub listings, 2026-12-15 (data-science-cv-repro-lab + sota-agent)"
         },
         {
           "label": "Published versions",
           "value": "24 total",
-          "context": "public ClawHub listings, 2026-10-29 (data-science-cv-repro-lab + sota-agent)"
+          "context": "public ClawHub listings, 2026-12-15 (data-science-cv-repro-lab + sota-agent)"
         },
         {
           "label": "Live packages",
@@ -5284,13 +5435,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,050",
-          "context": "public ClawHub listing, 2026-10-29 (browser-proof)"
+          "value": "1,211",
+          "context": "public ClawHub listing, 2026-12-15 (browser-proof)"
         },
         {
           "label": "Published versions",
           "value": "6",
-          "context": "public ClawHub listing, 2026-10-29 (browser-proof)"
+          "context": "public ClawHub listing, 2026-12-15 (browser-proof)"
         },
         {
           "label": "Public release",
@@ -5347,13 +5498,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,026",
-          "context": "public ClawHub listing, 2026-10-29 (public-surface-review)"
+          "value": "1,148",
+          "context": "public ClawHub listing, 2026-12-15 (public-surface-review)"
         },
         {
           "label": "Published versions",
           "value": "6",
-          "context": "public ClawHub listing, 2026-10-29 (public-surface-review)"
+          "context": "public ClawHub listing, 2026-12-15 (public-surface-review)"
         },
         {
           "label": "Public release",
@@ -5412,13 +5563,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,141",
-          "context": "public ClawHub listing, 2026-10-29 (youtube-creator-ops)"
+          "value": "1,313",
+          "context": "public ClawHub listing, 2026-12-15 (youtube-creator-ops)"
         },
         {
           "label": "Published versions",
           "value": "13",
-          "context": "public ClawHub listing, 2026-10-29 (youtube-creator-ops)"
+          "context": "public ClawHub listing, 2026-12-15 (youtube-creator-ops)"
         },
         {
           "label": "Public release",
@@ -5476,13 +5627,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,069",
-          "context": "public ClawHub listing, 2026-10-29 (artifact-redactor)"
+          "value": "1,211",
+          "context": "public ClawHub listing, 2026-12-15 (artifact-redactor)"
         },
         {
           "label": "Published versions",
           "value": "8",
-          "context": "public ClawHub listing, 2026-10-29 (artifact-redactor)"
+          "context": "public ClawHub listing, 2026-12-15 (artifact-redactor)"
         },
         {
           "label": "Public release",
@@ -5540,13 +5691,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,104",
-          "context": "public ClawHub listing, 2026-10-29 (artifact-deck)"
+          "value": "1,265",
+          "context": "public ClawHub listing, 2026-12-15 (artifact-deck)"
         },
         {
           "label": "Published versions",
           "value": "7",
-          "context": "public ClawHub listing, 2026-10-29 (artifact-deck)"
+          "context": "public ClawHub listing, 2026-12-15 (artifact-deck)"
         },
         {
           "label": "Public release",
@@ -5613,23 +5764,23 @@
       "benchmarks": [
         {
           "label": "Tracked ClawHub downloads",
-          "value": "50,630",
-          "context": "public ClawHub owner profile, 2026-10-29 across 53 skills"
+          "value": "59,572",
+          "context": "public ClawHub owner profile, 2026-12-15 across 53 skills"
         },
         {
           "label": "Tracked public skills",
           "value": "53",
-          "context": "53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-10-29"
+          "context": "53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-12-15"
         },
         {
           "label": "CV Repro Lab downloads",
-          "value": "2,774 total",
-          "context": "1,500 data-science-cv-repro-lab + 1,274 sota-agent, 2026-10-29"
+          "value": "3,210 total",
+          "context": "1,761 data-science-cv-repro-lab + 1,449 sota-agent, 2026-12-15"
         },
         {
           "label": "Strongest skill",
-          "value": "3,445 downloads",
-          "context": "gstack-review-stack public listing, 2026-10-29"
+          "value": "3,627 downloads",
+          "context": "gstack-review-stack public listing, 2026-12-15"
         },
         {
           "label": "Report outputs",
@@ -5705,13 +5856,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,082",
-          "context": "public ClawHub listing, 2026-10-29 (hh-openclaw-agent)"
+          "value": "1,257",
+          "context": "public ClawHub listing, 2026-12-15 (hh-openclaw-agent)"
         },
         {
           "label": "Published versions",
           "value": "8",
-          "context": "public ClawHub listing, 2026-10-29 (hh-openclaw-agent)"
+          "context": "public ClawHub listing, 2026-12-15 (hh-openclaw-agent)"
         },
         {
           "label": "Public release",

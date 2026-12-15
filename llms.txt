@@ -4,7 +4,7 @@
 
 Role: Senior ML Engineer
 Portfolio: https://zack-dev-cm.github.io/
-Updated: 2026-12-09
+Updated: 2026-12-15
 
 ## Selected projects
 - [Dermaself Flutter Skin Analysis App](https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/): I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.

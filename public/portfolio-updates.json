@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "lastSyncedAt": "2026-10-29T14:34:59.984Z",
+  "lastSyncedAt": "2026-12-15T03:52:46.432Z",
   "review": {
     "status": "PASS",
-    "checkedAt": "2026-10-29",
-    "syncedAt": "2026-10-29T14:34:59.984Z",
+    "checkedAt": "2026-12-15",
+    "syncedAt": "2026-12-15T03:52:46.432Z",
     "gateVersion": 2,
     "gates": [
       "public-github-api-only",
@@ -28,6 +28,97 @@
   },
   "latestUpdates": [
     {
+      "title": "Qwen3 Tts Russian Reading Lora",
+      "description": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.",
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/zack-dev-cm/qwen3-tts-russian-reading-lora"
+        }
+      ],
+      "repoFullName": "zack-dev-cm/qwen3-tts-russian-reading-lora",
+      "repoId": 1495056877,
+      "createdAt": "2026-12-13T15:12:56Z",
+      "review": {
+        "status": "PASS",
+        "checkedAt": "2026-12-15",
+        "gateVersion": 2,
+        "gates": [
+          "public-github-api-only",
+          "private-repo-default-off",
+          "safe-public-links-only",
+          "readme-code-blocks-stripped",
+          "leak-pattern-scan",
+          "instruction-bleed-scan",
+          "clawhub-stat-crosslink",
+          "clawpatch-review-ready"
+        ]
+      },
+      "projectId": 1495056877
+    },
+    {
+      "title": "Jitter Diner",
+      "description": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.",
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/zack-dev-cm/jitter-diner"
+        },
+        {
+          "text": "Public homepage",
+          "url": "https://zack-dev-cm.github.io/jitter-diner/"
+        }
+      ],
+      "repoFullName": "zack-dev-cm/jitter-diner",
+      "repoId": 1493398449,
+      "createdAt": "2026-12-12T04:10:12Z",
+      "review": {
+        "status": "PASS",
+        "checkedAt": "2026-12-15",
+        "gateVersion": 2,
+        "gates": [
+          "public-github-api-only",
+          "private-repo-default-off",
+          "safe-public-links-only",
+          "readme-code-blocks-stripped",
+          "leak-pattern-scan",
+          "instruction-bleed-scan",
+          "clawhub-stat-crosslink",
+          "clawpatch-review-ready"
+        ]
+      },
+      "projectId": 1493398449
+    },
+    {
+      "title": "Olfactory Web",
+      "description": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.",
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/zack-dev-cm/olfactory-web"
+        }
+      ],
+      "repoFullName": "zack-dev-cm/olfactory-web",
+      "repoId": 1110077218,
+      "createdAt": "2026-11-21T04:06:05Z",
+      "review": {
+        "status": "PASS",
+        "checkedAt": "2026-12-15",
+        "gateVersion": 2,
+        "gates": [
+          "public-github-api-only",
+          "private-repo-default-off",
+          "safe-public-links-only",
+          "readme-code-blocks-stripped",
+          "leak-pattern-scan",
+          "instruction-bleed-scan",
+          "clawhub-stat-crosslink",
+          "clawpatch-review-ready"
+        ]
+      },
+      "projectId": 1110077218
+    },
+    {
       "title": "GitHub Repo Sum Chrome Plugin",
       "description": "github-repo-sum-chrome-plugin",
       "links": [
@@ -45,7 +136,7 @@
       "createdAt": "2026-10-10T14:06:18Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -78,7 +169,7 @@
       "createdAt": "2026-10-10T13:27:20Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -107,7 +198,7 @@
       "createdAt": "2026-10-10T06:00:31Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -121,105 +212,14 @@
         ]
       },
       "projectId": 995792187
-    },
-    {
-      "title": "Camera Kit Scanner Reproducer",
-      "description": "Minimal React Native reproduction for Camera Kit issue 811 with native ownership regressions.",
-      "links": [
-        {
-          "text": "GitHub",
-          "url": "https://github.com/zack-dev-cm/camera-kit-scanner-reproducer"
-        }
-      ],
-      "repoFullName": "zack-dev-cm/camera-kit-scanner-reproducer",
-      "repoId": 1370350349,
-      "createdAt": "2026-09-14T18:07:03Z",
-      "review": {
-        "status": "PASS",
-        "checkedAt": "2026-10-29",
-        "gateVersion": 2,
-        "gates": [
-          "public-github-api-only",
-          "private-repo-default-off",
-          "safe-public-links-only",
-          "readme-code-blocks-stripped",
-          "leak-pattern-scan",
-          "instruction-bleed-scan",
-          "clawhub-stat-crosslink",
-          "clawpatch-review-ready"
-        ]
-      },
-      "projectId": 1370350349
-    },
-    {
-      "title": "Sectioncheck",
-      "description": "Independent synthetic CPU prototype for affine transform review, explicit ROI decisions and verified local export. Research usefulness unvalidated.",
-      "links": [
-        {
-          "text": "GitHub",
-          "url": "https://github.com/zack-dev-cm/sectioncheck"
-        }
-      ],
-      "repoFullName": "zack-dev-cm/sectioncheck",
-      "repoId": 1360954516,
-      "createdAt": "2026-09-08T08:22:40Z",
-      "review": {
-        "status": "PASS",
-        "checkedAt": "2026-10-29",
-        "gateVersion": 2,
-        "gates": [
-          "public-github-api-only",
-          "private-repo-default-off",
-          "safe-public-links-only",
-          "readme-code-blocks-stripped",
-          "leak-pattern-scan",
-          "instruction-bleed-scan",
-          "clawhub-stat-crosslink",
-          "clawpatch-review-ready"
-        ]
-      },
-      "projectId": 1360954516
-    },
-    {
-      "title": "Vehicle Lab",
-      "description": "A reusable engineering notebook for 3D inspection, revision decisions, and recorded simulation references.",
-      "links": [
-        {
-          "text": "GitHub",
-          "url": "https://github.com/zack-dev-cm/vehicle-lab"
-        },
-        {
-          "text": "Public homepage",
-          "url": "https://zack-dev-cm.github.io/docs/vehicle-lab/"
-        }
-      ],
-      "repoFullName": "zack-dev-cm/vehicle-lab",
-      "repoId": 1359484305,
-      "createdAt": "2026-09-08T03:47:52Z",
-      "review": {
-        "status": "PASS",
-        "checkedAt": "2026-10-29",
-        "gateVersion": 2,
-        "gates": [
-          "public-github-api-only",
-          "private-repo-default-off",
-          "safe-public-links-only",
-          "readme-code-blocks-stripped",
-          "leak-pattern-scan",
-          "instruction-bleed-scan",
-          "clawhub-stat-crosslink",
-          "clawpatch-review-ready"
-        ]
-      },
-      "projectId": 1359484305
     }
   ],
   "projects": [
     {
-      "id": 894416036,
-      "title": "GitHub Repo Sum Chrome Plugin",
-      "description": "github-repo-sum-chrome-plugin",
-      "longDescription": "github-repo-sum-chrome-plugin This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-10-29.",
+      "id": 1495056877,
+      "title": "Qwen3 Tts Russian Reading Lora",
+      "description": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.",
+      "longDescription": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source"
@@ -227,7 +227,270 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-10-29",
+        "Public GitHub API snapshot captured on 2026-12-15",
+        "Python code surface is visible in repository metadata"
+      ],
+      "techStack": [
+        "Python",
+        "GitHub",
+        "Open Source"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/zack-dev-cm/qwen3-tts-russian-reading-lora"
+        }
+      ],
+      "images": [
+        {
+          "url": "images/project-placeholder.svg",
+          "alt": "Qwen3 Tts Russian Reading Lora preview"
+        }
+      ],
+      "thumbnail": "images/project-placeholder.svg",
+      "benchmarks": [
+        {
+          "label": "GitHub stars",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "GitHub forks",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "Created",
+          "value": "2026-12-13",
+          "context": "public GitHub repository metadata"
+        },
+        {
+          "label": "Last push",
+          "value": "2026-12-13",
+          "context": "public GitHub repository metadata"
+        }
+      ],
+      "canonicalLinks": {
+        "github": "https://github.com/zack-dev-cm/qwen3-tts-russian-reading-lora"
+      },
+      "repoFullName": "zack-dev-cm/qwen3-tts-russian-reading-lora",
+      "repoId": 1495056877,
+      "createdAt": "2026-12-13T15:12:56Z",
+      "review": {
+        "status": "PASS",
+        "checkedAt": "2026-12-15",
+        "gateVersion": 2,
+        "gates": [
+          "public-github-api-only",
+          "private-repo-default-off",
+          "safe-public-links-only",
+          "readme-code-blocks-stripped",
+          "leak-pattern-scan",
+          "instruction-bleed-scan",
+          "clawhub-stat-crosslink",
+          "clawpatch-review-ready"
+        ]
+      },
+      "legacySlugs": [
+        "zack-dev-cm-qwen3-tts-russian-reading-lora"
+      ],
+      "aliases": []
+    },
+    {
+      "id": 1493398449,
+      "title": "Jitter Diner",
+      "description": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.",
+      "longDescription": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "projectKind": "open-source",
+      "surfaceTags": [
+        "open-source",
+        "arcade-game",
+        "browser-game",
+        "canvas",
+        "html5-game",
+        "indie-game",
+        "javascript",
+        "latency"
+      ],
+      "mobileReady": false,
+      "keyFeatures": [
+        "Public GitHub repository with README-backed source references",
+        "Public GitHub API snapshot captured on 2026-12-15",
+        "JavaScript code surface is visible in repository metadata",
+        "Repository topics include Arcade Game, Browser Game, Canvas, Html5 Game",
+        "Public homepage or listing is linked from repository metadata"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Arcade Game",
+        "Browser Game",
+        "Canvas",
+        "Html5 Game",
+        "Indie Game",
+        "Latency",
+        "Offline"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/zack-dev-cm/jitter-diner"
+        },
+        {
+          "text": "Public homepage",
+          "url": "https://zack-dev-cm.github.io/jitter-diner/"
+        }
+      ],
+      "images": [
+        {
+          "url": "images/project-placeholder.svg",
+          "alt": "Jitter Diner preview"
+        }
+      ],
+      "thumbnail": "images/project-placeholder.svg",
+      "benchmarks": [
+        {
+          "label": "GitHub stars",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "GitHub forks",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "Created",
+          "value": "2026-12-12",
+          "context": "public GitHub repository metadata"
+        },
+        {
+          "label": "Last push",
+          "value": "2026-12-12",
+          "context": "public GitHub repository metadata"
+        }
+      ],
+      "canonicalLinks": {
+        "github": "https://github.com/zack-dev-cm/jitter-diner",
+        "website": "https://zack-dev-cm.github.io/jitter-diner/"
+      },
+      "repoFullName": "zack-dev-cm/jitter-diner",
+      "repoId": 1493398449,
+      "createdAt": "2026-12-12T04:10:12Z",
+      "review": {
+        "status": "PASS",
+        "checkedAt": "2026-12-15",
+        "gateVersion": 2,
+        "gates": [
+          "public-github-api-only",
+          "private-repo-default-off",
+          "safe-public-links-only",
+          "readme-code-blocks-stripped",
+          "leak-pattern-scan",
+          "instruction-bleed-scan",
+          "clawhub-stat-crosslink",
+          "clawpatch-review-ready"
+        ]
+      },
+      "legacySlugs": [
+        "zack-dev-cm-jitter-diner"
+      ],
+      "aliases": []
+    },
+    {
+      "id": 1110077218,
+      "title": "Olfactory Web",
+      "description": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.",
+      "longDescription": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "projectKind": "open-source",
+      "surfaceTags": [
+        "open-source"
+      ],
+      "mobileReady": false,
+      "keyFeatures": [
+        "Public GitHub repository with README-backed source references",
+        "Public GitHub API snapshot captured on 2026-12-15",
+        "TypeScript code surface is visible in repository metadata",
+        "OpenClaw, ClawHub, or Codex workflow scope is explicit in the public source"
+      ],
+      "techStack": [
+        "TypeScript",
+        "GitHub",
+        "Open Source"
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/zack-dev-cm/olfactory-web"
+        }
+      ],
+      "images": [
+        {
+          "url": "images/project-placeholder.svg",
+          "alt": "Olfactory Web preview"
+        }
+      ],
+      "thumbnail": "images/project-placeholder.svg",
+      "benchmarks": [
+        {
+          "label": "GitHub stars",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "GitHub forks",
+          "value": "0",
+          "context": "public GitHub API snapshot, 2026-12-15"
+        },
+        {
+          "label": "Created",
+          "value": "2025-12-04",
+          "context": "public GitHub repository metadata"
+        },
+        {
+          "label": "Last push",
+          "value": "2026-11-21",
+          "context": "public GitHub repository metadata"
+        }
+      ],
+      "canonicalLinks": {
+        "github": "https://github.com/zack-dev-cm/olfactory-web"
+      },
+      "repoFullName": "zack-dev-cm/olfactory-web",
+      "repoId": 1110077218,
+      "createdAt": "2026-11-21T04:06:05Z",
+      "review": {
+        "status": "PASS",
+        "checkedAt": "2026-12-15",
+        "gateVersion": 2,
+        "gates": [
+          "public-github-api-only",
+          "private-repo-default-off",
+          "safe-public-links-only",
+          "readme-code-blocks-stripped",
+          "leak-pattern-scan",
+          "instruction-bleed-scan",
+          "clawhub-stat-crosslink",
+          "clawpatch-review-ready"
+        ]
+      },
+      "legacySlugs": [
+        "zack-dev-cm-olfactory-web"
+      ],
+      "aliases": []
+    },
+    {
+      "id": 894416036,
+      "title": "GitHub Repo Sum Chrome Plugin",
+      "description": "github-repo-sum-chrome-plugin",
+      "longDescription": "github-repo-sum-chrome-plugin This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "projectKind": "open-source",
+      "surfaceTags": [
+        "open-source"
+      ],
+      "mobileReady": false,
+      "keyFeatures": [
+        "Public GitHub repository with README-backed source references",
+        "Public GitHub API snapshot captured on 2026-12-15",
         "JavaScript code surface is visible in repository metadata",
         "Public homepage or listing is linked from repository metadata"
       ],
@@ -257,12 +520,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "Created",
@@ -284,7 +547,7 @@
       "createdAt": "2026-10-10T14:06:18Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -306,7 +569,7 @@
       "id": 1232823211,
       "title": "Trusted ClawHub Install Gate",
       "description": "Local-first install gate for ClawHub and OpenClaw skills.",
-      "longDescription": "Local-first install gate for ClawHub and OpenClaw skills. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps, and matched ClawHub public listing data checked on 2026-10-29.",
+      "longDescription": "Local-first install gate for ClawHub and OpenClaw skills. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps, and matched ClawHub public listing data checked on 2026-12-15.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source",
@@ -317,7 +580,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-10-29",
+        "Public GitHub API snapshot captured on 2026-12-15",
         "Python code surface is visible in repository metadata",
         "Repository topics include ClawHub, OpenClaw, Security",
         "Public homepage or listing is linked from repository metadata",
@@ -352,12 +615,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "Created",
@@ -371,13 +634,13 @@
         },
         {
           "label": "ClawHub downloads",
-          "value": "800",
-          "context": "public ClawHub listing, 2026-10-29"
+          "value": "957",
+          "context": "public ClawHub listing, 2026-12-15"
         },
         {
           "label": "ClawHub versions",
           "value": "3",
-          "context": "public ClawHub listing, 2026-10-29"
+          "context": "public ClawHub listing, 2026-12-15"
         }
       ],
       "canonicalLinks": {
@@ -389,7 +652,7 @@
       "createdAt": "2026-10-10T13:27:20Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -411,7 +674,7 @@
       "id": 995792187,
       "title": "Mcp Server",
       "description": "A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground.",
-      "longDescription": "A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-10-29.",
+      "longDescription": "A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source"
@@ -419,7 +682,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-10-29",
+        "Public GitHub API snapshot captured on 2026-12-15",
         "Python code surface is visible in repository metadata"
       ],
       "techStack": [
@@ -444,12 +707,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-10-29"
+          "context": "public GitHub API snapshot, 2026-12-15"
         },
         {
           "label": "Created",
@@ -470,7 +733,7 @@
       "createdAt": "2026-10-10T06:00:31Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -913,7 +1176,7 @@
       "sourceId": "clearml-experiment-tracking-for-dermaself",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "portfolio-static-source-backed",
@@ -2037,6 +2300,14 @@
       ],
       "links": [
         {
+          "text": "Recorded CPU profile (JSON)",
+          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
+        },
+        {
+          "text": "PyPI release v0.2.4",
+          "url": "https://pypi.org/project/agnitra/0.2.4/"
+        },
+        {
           "text": "Explore in 3D",
           "url": "https://zack-dev-cm.github.io/docs/engineering-studies/studio.html?project=agnitra"
         },
@@ -2059,10 +2330,6 @@
         {
           "text": "Reproduce the CPU profiling example",
           "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/reproduce.py"
-        },
-        {
-          "text": "Inspect the recorded model shapes (JSON)",
-          "url": "https://zack-dev-cm.github.io/docs/artifacts/agnitra-cpu-profile/shape-report.json"
         }
       ],
       "images": [
@@ -2110,7 +2377,7 @@
       "sourceId": "agnitra-ai-inference-optimizer",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-10-29",
+        "checkedAt": "2026-12-15",
         "gateVersion": 2,
         "gates": [
           "portfolio-static-source-backed",

@@ -126,7 +126,7 @@
             "name": "Zakhar Pashkin | Senior ML Engineer - Computer Vision & Agentic AI",
             "description": "Senior ML Engineer. Computer vision, document AI, agentic systems, maintained nutrition software and published ML optimization tools.",
             "inLanguage": "en",
-            "dateModified": "2026-12-09",
+            "dateModified": "2026-12-15",
             "isPartOf": {
               "@id": "https://zack-dev-cm.github.io/#website"
             },
@@ -176,19 +176,26 @@
             "@id": "https://zack-dev-cm.github.io/papers/#webpage",
             "url": "https://zack-dev-cm.github.io/papers/",
             "name": "ML Papers, Read for Builders",
-            "description": "The ML Papers, Read for Builders feed has 21 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents; Beckmann World Models: Direct Terminal-Map Learning for One-Step Action-Conditioned Prediction.",
+            "description": "The ML Papers, Read for Builders feed has 22 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2; The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents.",
             "inLanguage": "en",
-            "dateModified": "2026-10-29T14:35:04.871Z",
+            "dateModified": "2026-12-15T03:52:49.446Z",
             "isPartOf": {
               "@id": "https://zack-dev-cm.github.io/#website"
             },
             "about": [
               {
                 "@type": "ScholarlyArticle",
+                "name": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+                "url": "https://arxiv.org/abs/2612.17348",
+                "identifier": "2612.17348",
+                "keywords": "agents, runtime, evaluation, cs.CL"
+              },
+              {
+                "@type": "ScholarlyArticle",
                 "name": "The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents",
                 "url": "https://arxiv.org/abs/2610.36077",
                 "identifier": "2610.36077",
-                "keywords": "agents, runtime, evaluation, cs.AI"
+                "keywords": "agents, runtime, evaluation"
               },
               {
                 "@type": "ScholarlyArticle",
@@ -203,13 +210,6 @@
                 "url": "https://arxiv.org/abs/2610.23921",
                 "identifier": "2610.23921",
                 "keywords": "agents, runtime, evaluation"
-              },
-              {
-                "@type": "ScholarlyArticle",
-                "name": "Evaluating Model Capabilities After Benchmark Saturation",
-                "url": "https://arxiv.org/abs/2610.20667",
-                "identifier": "2610.20667",
-                "keywords": "agents, runtime, evaluation"
               }
             ],
             "isAccessibleForFree": true
@@ -219,11 +219,92 @@
             "@id": "https://zack-dev-cm.github.io/#project-list",
             "name": "Projects",
             "itemListOrder": "https://schema.org/ItemListOrderAscending",
-            "numberOfItems": 99,
+            "numberOfItems": 102,
             "itemListElement": [
               {
                 "@type": "ListItem",
                 "position": 1,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Qwen3 Tts Russian Reading Lora",
+                  "description": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.",
+                  "url": "https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora/",
+                  "encoding": [
+                    {
+                      "@type": "MediaObject",
+                      "contentUrl": "https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora.md",
+                      "encodingFormat": "text/markdown"
+                    }
+                  ],
+                  "author": {
+                    "@id": "https://zack-dev-cm.github.io/#zakhar-pashkin"
+                  },
+                  "creator": {
+                    "@id": "https://zack-dev-cm.github.io/#zakhar-pashkin"
+                  },
+                  "genre": "open-source",
+                  "keywords": "open-source, Python, GitHub, Open Source",
+                  "dateCreated": "2026-12-13T15:12:56Z",
+                  "isAccessibleForFree": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Jitter Diner",
+                  "description": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.",
+                  "url": "https://zack-dev-cm.github.io/projects/jitter-diner/",
+                  "encoding": [
+                    {
+                      "@type": "MediaObject",
+                      "contentUrl": "https://zack-dev-cm.github.io/projects/jitter-diner.md",
+                      "encodingFormat": "text/markdown"
+                    }
+                  ],
+                  "author": {
+                    "@id": "https://zack-dev-cm.github.io/#zakhar-pashkin"
+                  },
+                  "creator": {
+                    "@id": "https://zack-dev-cm.github.io/#zakhar-pashkin"
+                  },
+                  "genre": "open-source",
+                  "keywords": "open-source, arcade-game, browser-game, canvas, html5-game, indie-game, javascript, latency, JavaScript, Arcade Game, Browser Game, Canvas, Html5 Game, Indie Game, Latency, Offline",
+                  "dateCreated": "2026-12-12T04:10:12Z",
+                  "isAccessibleForFree": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Olfactory Web",
+                  "description": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.",
+                  "url": "https://zack-dev-cm.github.io/projects/olfactory-web/",
+                  "encoding": [
+                    {
+                      "@type": "MediaObject",
+                      "contentUrl": "https://zack-dev-cm.github.io/projects/olfactory-web.md",
+                      "encodingFormat": "text/markdown"
+                    }
+                  ],
+                  "author": {
+                    "@id": "https://zack-dev-cm.github.io/#zakhar-pashkin"
+                  },
+                  "creator": {
+                    "@id": "https://zack-dev-cm.github.io/#zakhar-pashkin"
+                  },
+                  "genre": "open-source",
+                  "keywords": "open-source, TypeScript, GitHub, Open Source",
+                  "dateCreated": "2026-11-21T04:06:05Z",
+                  "isAccessibleForFree": true
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "GitHub Repo Summarizer (Chrome Extension)",
@@ -250,7 +331,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 2,
+                "position": 5,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Mcp Server",
@@ -277,7 +358,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 3,
+                "position": 6,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Camera Kit Scanner Reproducer",
@@ -304,7 +385,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 4,
+                "position": 7,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "SectionCheck - Image Registration Review",
@@ -331,7 +412,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 5,
+                "position": 8,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "AAC Search Visibility Diagnostic",
@@ -358,7 +439,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 6,
+                "position": 9,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Vehicle Lab: A Reusable Engineering Notebook",
@@ -385,7 +466,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 7,
+                "position": 10,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Document AI",
@@ -412,7 +493,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 8,
+                "position": 11,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Engineering Drawing & CAD Analysis",
@@ -439,7 +520,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 9,
+                "position": 12,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Construction Document Intelligence",
@@ -466,7 +547,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 10,
+                "position": 13,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "LigninQC - Reproducible Scientific Research Workflows",
@@ -493,7 +574,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 11,
+                "position": 14,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "ClearML Experiment Tracking for Dermaself",
@@ -520,7 +601,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 12,
+                "position": 15,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Unitree G1 Colab Ik",
@@ -547,7 +628,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 13,
+                "position": 16,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Jaw and Face-Type Classifier for Aesthetic Review",
@@ -574,7 +655,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 14,
+                "position": 17,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Architectural Drawing and Interior Catalog Matching",
@@ -601,7 +682,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 15,
+                "position": 18,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "InQuest Project Binder RAG QA",
@@ -628,7 +709,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 16,
+                "position": 19,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "ComfyUI and Colab Generative Prototype Lab",
@@ -655,7 +736,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 17,
+                "position": 20,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Research Claim Ledger",
@@ -682,7 +763,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 18,
+                "position": 21,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Tutorial To Skill Free Pack",
@@ -709,7 +790,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 19,
+                "position": 22,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Open Feed Recsys Lab",
@@ -736,7 +817,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 20,
+                "position": 23,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "GitHub + ClawHub Launcher",
@@ -763,7 +844,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 21,
+                "position": 24,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "ClawHub Published Skills",
@@ -790,7 +871,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 22,
+                "position": 25,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Interactive Doc Mapper",
@@ -817,7 +898,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 23,
+                "position": 26,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Codex ClawHub Skill Pack",
@@ -844,7 +925,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 24,
+                "position": 27,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Affiliate Video Skill Pack",
@@ -871,7 +952,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 25,
+                "position": 28,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Agentic Video Production Receipt",
@@ -898,7 +979,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 26,
+                "position": 29,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Agentic Video Production Skill",
@@ -925,7 +1006,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 27,
+                "position": 30,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Fast OCR ONNX Inference Server",
@@ -952,7 +1033,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 28,
+                "position": 31,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Full-Face Wrinkle and Skin Texture Segmentation Lab",
@@ -979,7 +1060,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 29,
+                "position": 32,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Multimodal Video Search Platform",
@@ -1006,7 +1087,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 30,
+                "position": 33,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Public CV and Deep Learning GitHub Archive",
@@ -1033,7 +1114,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 31,
+                "position": 34,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Colab CV/DL Prototype Archive",
@@ -1060,7 +1141,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 32,
+                "position": 35,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "SourcePack Chrome Extension Wave",
@@ -1087,7 +1168,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 33,
+                "position": 36,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Trusted ClawHub Install Gate",
@@ -1114,7 +1195,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 34,
+                "position": 37,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Agnitra - ML Profiling & Optimization",
@@ -1141,7 +1222,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 35,
+                "position": 38,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Dermaself Flutter Skin Analysis App",
@@ -1168,7 +1249,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 36,
+                "position": 39,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Telegram Mini App Security Auditor",
@@ -1195,7 +1276,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 37,
+                "position": 40,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Agentic Codex Dev Skill",
@@ -1222,7 +1303,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 38,
+                "position": 41,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Session Rescue",
@@ -1249,7 +1330,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 39,
+                "position": 42,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Random Coffee Best Fit Outreach",
@@ -1276,7 +1357,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 40,
+                "position": 43,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "OpenClaw Chinese Laoshi Ops",
@@ -1303,7 +1384,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 41,
+                "position": 44,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "LocalArchive",
@@ -1330,7 +1411,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 42,
+                "position": 45,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Chrome Extension Studio Plugin",
@@ -1357,7 +1438,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 43,
+                "position": 46,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Google Drive File Provider Repair Toolkit",
@@ -1384,7 +1465,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 44,
+                "position": 47,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "LocalLens Private AI Summaries",
@@ -1411,7 +1492,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 45,
+                "position": 48,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "OpenClaw CWS Publisher",
@@ -1438,7 +1519,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 46,
+                "position": 49,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "CollectionsAI ChatGPT App",
@@ -1465,7 +1546,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 47,
+                "position": 50,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Senior Conservator OpenClaw Agent",
@@ -1492,7 +1573,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 48,
+                "position": 51,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Android Remote Control with VLM AI Agents",
@@ -1518,7 +1599,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 49,
+                "position": 52,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Control VLM-LLM Agent Silently With Your Breath",
@@ -1544,7 +1625,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 50,
+                "position": 53,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "meshmcp - Offline P2P Chat for Local LLMs",
@@ -1570,7 +1651,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 51,
+                "position": 54,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Promo & Reflinks Generator",
@@ -1596,7 +1677,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 52,
+                "position": 55,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Create, Chat & AR Experience with AI-Character (Text2Room)",
@@ -1622,7 +1703,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 53,
+                "position": 56,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Label and Inpaint Anything in a Room Interior",
@@ -1648,7 +1729,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 54,
+                "position": 57,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Smart Drive for Smart City: Predict Optimal Speed",
@@ -1674,7 +1755,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 55,
+                "position": 58,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Estimate Golf Ball Trajectory",
@@ -1700,7 +1781,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 56,
+                "position": 59,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Pixel-Wise Segmentation of Spare Parts",
@@ -1726,7 +1807,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 57,
+                "position": 60,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Food Recognition App",
@@ -1752,7 +1833,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 58,
+                "position": 61,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Calorio - AI Nutrition Service",
@@ -1778,7 +1859,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 59,
+                "position": 62,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Python Library: AutoToloka",
@@ -1804,7 +1885,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 60,
+                "position": 63,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Python Library: shiftlab-ocr",
@@ -1830,7 +1911,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 61,
+                "position": 64,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Face Antispoofing & Multi-Modal Vision-Language Models",
@@ -1856,7 +1937,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 62,
+                "position": 65,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "ChatGPT/Deepseek/AIStudio Navigator",
@@ -1882,7 +1963,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 63,
+                "position": 66,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Task Zavod - Micro-Task Marketplace",
@@ -1908,7 +1989,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 64,
+                "position": 67,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Trending Prompts Feed",
@@ -1934,7 +2015,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 65,
+                "position": 68,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "YouTube Trendwatch",
@@ -1960,7 +2041,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 66,
+                "position": 69,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Video + Music Generation Pipeline",
@@ -1986,7 +2067,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 67,
+                "position": 70,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "LastAdjust - Universal Media Tuner",
@@ -2012,7 +2093,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 68,
+                "position": 71,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "LocaBoost AI - Local SEO Auditor",
@@ -2038,7 +2119,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 69,
+                "position": 72,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Aetheria - Ideas-to-Media Engine (alpha)",
@@ -2064,7 +2145,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 70,
+                "position": 73,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Insight Glitch - A Novella",
@@ -2090,7 +2171,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 71,
+                "position": 74,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "ChronoScribe (beta)",
@@ -2116,7 +2197,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 72,
+                "position": 75,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "MCP-Server - Base Multitool",
@@ -2142,7 +2223,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 73,
+                "position": 76,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Tool-Calls Demo - Material Chat Playground",
@@ -2168,7 +2249,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 74,
+                "position": 77,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "ZackAutoStack Automation Stack",
@@ -2194,7 +2275,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 75,
+                "position": 78,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "URL -> Markdown Worker (RapidAPI + Cloudflare)",
@@ -2220,7 +2301,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 76,
+                "position": 79,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Olfactory Ultrasound Coach (Web + Telegram Mini App)",
@@ -2246,7 +2327,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 77,
+                "position": 80,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "seogeo - SEO/GEO Bridge for Telegram Mini Apps",
@@ -2272,7 +2353,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 78,
+                "position": 81,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Blacksock - Telegram Liquidity & Index Vaults",
@@ -2298,7 +2379,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 79,
+                "position": 82,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Beauty Visual Inbox - Telegram Mini App",
@@ -2324,7 +2405,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 80,
+                "position": 83,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Dalshe - Circular Clothing Pickup Mini App",
@@ -2350,7 +2431,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 81,
+                "position": 84,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "DoctorAI - Dermatology Triage Mini App",
@@ -2376,7 +2457,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 82,
+                "position": 85,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Probes - AI Magazine Mini App",
@@ -2402,7 +2483,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 83,
+                "position": 86,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Turbo Tots Garage (motion + touch PWA)",
@@ -2428,7 +2509,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 84,
+                "position": 87,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Project Steer - Bio-Print Creator Studio",
@@ -2454,7 +2535,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 85,
+                "position": 88,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Noel - Noetic Mirror",
@@ -2480,7 +2561,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 86,
+                "position": 89,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "GeoFix - AI Visibility Memorizer Mini App",
@@ -2506,7 +2587,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 87,
+                "position": 90,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Pores & Wrinkles Detection Service",
@@ -2532,7 +2613,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 88,
+                "position": 91,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "OpenClaw Workstream - Telegram Mini App QA & Launch Validation",
@@ -2558,7 +2639,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 89,
+                "position": 92,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "CV Repro Lab Skills",
@@ -2584,7 +2665,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 90,
+                "position": 93,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "OpenClaw Sales Manager Automation for a Multi-Clinic Chain",
@@ -2610,7 +2691,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 91,
+                "position": 94,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "AntiRot - Research Artifact Linter",
@@ -2636,7 +2717,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 92,
+                "position": 95,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Browser QA Report Pack",
@@ -2662,7 +2743,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 93,
+                "position": 96,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Publish Guard",
@@ -2688,7 +2769,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 94,
+                "position": 97,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "OpenClaw YouTube Publisher",
@@ -2714,7 +2795,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 95,
+                "position": 98,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Artifact Redactor",
@@ -2740,7 +2821,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 96,
+                "position": 99,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Artifact Deck",
@@ -2766,7 +2847,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 97,
+                "position": 100,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "GitHub + ClawHub Downloads Tracker",
@@ -2792,7 +2873,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 98,
+                "position": 101,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "Toybox Mini - Telegram Mini App",
@@ -2818,7 +2899,7 @@
               },
               {
                 "@type": "ListItem",
-                "position": 99,
+                "position": 102,
                 "item": {
                   "@type": "CreativeWork",
                   "name": "HH OpenClaw Agent",
@@ -3012,7 +3093,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
-    <script type="module" crossorigin src="/docs/assets/index-3hjITJwN.js"></script>
+    <script type="module" crossorigin src="/docs/assets/index-HnEBMZ7a.js"></script>
   </head>
   <body>
     <div id="root">
@@ -3127,6 +3208,9 @@
   <section id="projects" class="crawlable-shell__section">
     <h2>Project archive</h2>
     <ul class="crawlable-shell__link-list">
+      <li><a href="https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora/">Qwen3 Tts Russian Reading Lora</a>: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.</li>
+      <li><a href="https://zack-dev-cm.github.io/projects/jitter-diner/">Jitter Diner</a>: Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.</li>
+      <li><a href="https://zack-dev-cm.github.io/projects/olfactory-web/">Olfactory Web</a>: Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.</li>
       <li><a href="https://zack-dev-cm.github.io/projects/github-repo-summarizer-chrome-extension/">GitHub Repo Summarizer (Chrome Extension)</a>: Privacy-first Chrome extension that summarizes repo structure locally.</li>
       <li><a href="https://zack-dev-cm.github.io/projects/mcp-server/">Mcp Server</a>: A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground.</li>
       <li><a href="https://zack-dev-cm.github.io/projects/camera-kit-scanner-reproducer/">Camera Kit Scanner Reproducer</a>: Minimal React Native reproduction for Camera Kit issue 811 with native ownership regressions.</li>
