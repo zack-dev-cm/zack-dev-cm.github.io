@@ -26,8 +26,8 @@ https://zack-dev-cm.github.io/projects/artifact-deck.md
 - Release Engineering
 
 ## Benchmarks & Analytics
-- ClawHub downloads: 1,265 (public ClawHub listing, 2026-12-15 (artifact-deck))
-- Published versions: 7 (public ClawHub listing, 2026-12-15 (artifact-deck))
+- ClawHub downloads: 1,267 (public ClawHub listing, 2026-12-16 (artifact-deck))
+- Published versions: 7 (public ClawHub listing, 2026-12-16 (artifact-deck))
 - Public release: v1.0.3 (GitHub + ClawHub)
 - Bundled scripts: 4 (init, check, build, render)
 - Primary output: PPTX (deterministic local deck build)

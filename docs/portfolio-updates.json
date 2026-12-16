@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "lastSyncedAt": "2026-12-15T03:52:46.432Z",
+  "lastSyncedAt": "2026-12-16T03:02:07.212Z",
   "review": {
     "status": "PASS",
-    "checkedAt": "2026-12-15",
-    "syncedAt": "2026-12-15T03:52:46.432Z",
+    "checkedAt": "2026-12-16",
+    "syncedAt": "2026-12-16T03:02:07.212Z",
     "gateVersion": 2,
     "gates": [
       "public-github-api-only",
@@ -41,7 +41,7 @@
       "createdAt": "2026-12-13T15:12:56Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -74,7 +74,7 @@
       "createdAt": "2026-12-12T04:10:12Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -103,7 +103,7 @@
       "createdAt": "2026-11-21T04:06:05Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -136,7 +136,7 @@
       "createdAt": "2026-10-10T14:06:18Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -169,7 +169,7 @@
       "createdAt": "2026-10-10T13:27:20Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -198,7 +198,7 @@
       "createdAt": "2026-10-10T06:00:31Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -219,7 +219,7 @@
       "id": 1495056877,
       "title": "Qwen3 Tts Russian Reading Lora",
       "description": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.",
-      "longDescription": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "longDescription": "A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source"
@@ -227,7 +227,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-12-15",
+        "Public GitHub API snapshot captured on 2026-12-16",
         "Python code surface is visible in repository metadata"
       ],
       "techStack": [
@@ -252,12 +252,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -278,7 +278,7 @@
       "createdAt": "2026-12-13T15:12:56Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -300,7 +300,7 @@
       "id": 1493398449,
       "title": "Jitter Diner",
       "description": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.",
-      "longDescription": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "longDescription": "Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source",
@@ -315,7 +315,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-12-15",
+        "Public GitHub API snapshot captured on 2026-12-16",
         "JavaScript code surface is visible in repository metadata",
         "Repository topics include Arcade Game, Browser Game, Canvas, Html5 Game",
         "Public homepage or listing is linked from repository metadata"
@@ -351,12 +351,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -378,7 +378,7 @@
       "createdAt": "2026-12-12T04:10:12Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -400,7 +400,7 @@
       "id": 1110077218,
       "title": "Olfactory Web",
       "description": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.",
-      "longDescription": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "longDescription": "Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source"
@@ -408,7 +408,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-12-15",
+        "Public GitHub API snapshot captured on 2026-12-16",
         "TypeScript code surface is visible in repository metadata",
         "OpenClaw, ClawHub, or Codex workflow scope is explicit in the public source"
       ],
@@ -434,12 +434,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -460,7 +460,7 @@
       "createdAt": "2026-11-21T04:06:05Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -482,7 +482,7 @@
       "id": 894416036,
       "title": "GitHub Repo Sum Chrome Plugin",
       "description": "github-repo-sum-chrome-plugin",
-      "longDescription": "github-repo-sum-chrome-plugin This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "longDescription": "github-repo-sum-chrome-plugin This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source"
@@ -490,7 +490,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-12-15",
+        "Public GitHub API snapshot captured on 2026-12-16",
         "JavaScript code surface is visible in repository metadata",
         "Public homepage or listing is linked from repository metadata"
       ],
@@ -520,12 +520,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -547,7 +547,7 @@
       "createdAt": "2026-10-10T14:06:18Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -569,7 +569,7 @@
       "id": 1232823211,
       "title": "Trusted ClawHub Install Gate",
       "description": "Local-first install gate for ClawHub and OpenClaw skills.",
-      "longDescription": "Local-first install gate for ClawHub and OpenClaw skills. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps, and matched ClawHub public listing data checked on 2026-12-15.",
+      "longDescription": "Local-first install gate for ClawHub and OpenClaw skills. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps, and matched ClawHub public listing data checked on 2026-12-16.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source",
@@ -580,7 +580,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-12-15",
+        "Public GitHub API snapshot captured on 2026-12-16",
         "Python code surface is visible in repository metadata",
         "Repository topics include ClawHub, OpenClaw, Security",
         "Public homepage or listing is linked from repository metadata",
@@ -615,12 +615,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -634,13 +634,13 @@
         },
         {
           "label": "ClawHub downloads",
-          "value": "957",
-          "context": "public ClawHub listing, 2026-12-15"
+          "value": "961",
+          "context": "public ClawHub listing, 2026-12-16"
         },
         {
           "label": "ClawHub versions",
           "value": "3",
-          "context": "public ClawHub listing, 2026-12-15"
+          "context": "public ClawHub listing, 2026-12-16"
         }
       ],
       "canonicalLinks": {
@@ -652,7 +652,7 @@
       "createdAt": "2026-10-10T13:27:20Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -674,7 +674,7 @@
       "id": 995792187,
       "title": "Mcp Server",
       "description": "A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground.",
-      "longDescription": "A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.",
+      "longDescription": "A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.",
       "projectKind": "open-source",
       "surfaceTags": [
         "open-source"
@@ -682,7 +682,7 @@
       "mobileReady": false,
       "keyFeatures": [
         "Public GitHub repository with README-backed source references",
-        "Public GitHub API snapshot captured on 2026-12-15",
+        "Public GitHub API snapshot captured on 2026-12-16",
         "Python code surface is visible in repository metadata"
       ],
       "techStack": [
@@ -707,12 +707,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -733,7 +733,7 @@
       "createdAt": "2026-10-10T06:00:31Z",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "public-github-api-only",
@@ -1176,7 +1176,7 @@
       "sourceId": "clearml-experiment-tracking-for-dermaself",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "portfolio-static-source-backed",
@@ -2377,7 +2377,7 @@
       "sourceId": "agnitra-ai-inference-optimizer",
       "review": {
         "status": "PASS",
-        "checkedAt": "2026-12-15",
+        "checkedAt": "2026-12-16",
         "gateVersion": 2,
         "gates": [
           "portfolio-static-source-backed",

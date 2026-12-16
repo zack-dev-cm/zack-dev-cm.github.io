@@ -13,11 +13,11 @@ Topics: Machine Learning, Computer Vision, Document AI, OCR, Segmentation, Objec
 - **Inference and delivery:** Profiling, model packaging, evaluation and deployment across cloud and mobile. Examples: [Agnitra - ML Profiling & Optimization](https://zack-dev-cm.github.io/projects/agnitra-ml-profiling-optimization/), [CV Repro Lab Skills](https://zack-dev-cm.github.io/projects/cv-repro-lab-skills/).
 
 ## Research Review Feed
-The ML Papers, Read for Builders feed has 22 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2; The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents. Human page: https://zack-dev-cm.github.io/papers/. Machine feed: https://zack-dev-cm.github.io/docs/paper-reviews.json.
-- The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2. arXiv: 2612.17348. Tags: agents, runtime, evaluation, cs.CL. Source: https://arxiv.org/abs/2612.17348
+The ML Papers, Read for Builders feed has 23 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration; The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2. Human page: https://zack-dev-cm.github.io/papers/. Machine feed: https://zack-dev-cm.github.io/docs/paper-reviews.json.
+- AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration. arXiv: 2612.19124. Tags: agents, runtime, evaluation, cs.CV. Source: https://arxiv.org/abs/2612.19124
+- The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2. arXiv: 2612.17348. Tags: agents, runtime, evaluation. Source: https://arxiv.org/abs/2612.17348
 - The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents. arXiv: 2610.36077. Tags: agents, runtime, evaluation. Source: https://arxiv.org/abs/2610.36077
 - Beckmann World Models: Direct Terminal-Map Learning for One-Step Action-Conditioned Prediction. arXiv: 2610.26903. Tags: agents, runtime, evaluation. Source: https://arxiv.org/abs/2610.26903
-- Doing Less with More: A First-Principles Exploration of the Suitability of Agentic Computing over Alternative Architectural Choices. arXiv: 2610.23921. Tags: agents, runtime, evaluation. Source: https://arxiv.org/abs/2610.23921
 
 ## Selected projects
 - [Dermaself Flutter Skin Analysis App](https://zack-dev-cm.github.io/projects/dermaself-flutter-skin-analysis-app/): I built pore and wrinkle segmentation for Dermaself's mobile app and API, then verified matching wrinkle masks on regression inputs after correcting runtime differences.
@@ -32,20 +32,20 @@ The ML Papers, Read for Builders feed has 22 automated abstract triage notes wit
 ## Projects (Full Details)
 ### Qwen3 Tts Russian Reading Lora
 Summary: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.
-Details: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.
+Details: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.
 Project URL: https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora/
 Markdown URL: https://zack-dev-cm.github.io/projects/qwen3-tts-russian-reading-lora.md
 Key Features:
 - Public GitHub repository with README-backed source references
-- Public GitHub API snapshot captured on 2026-12-15
+- Public GitHub API snapshot captured on 2026-12-16
 - Python code surface is visible in repository metadata
 Tech Stack:
 - Python
 - GitHub
 - Open Source
 Benchmarks & Analytics:
-- GitHub stars: 0 (public GitHub API snapshot, 2026-12-15)
-- GitHub forks: 0 (public GitHub API snapshot, 2026-12-15)
+- GitHub stars: 0 (public GitHub API snapshot, 2026-12-16)
+- GitHub forks: 0 (public GitHub API snapshot, 2026-12-16)
 - Created: 2026-12-13 (public GitHub repository metadata)
 - Last push: 2026-12-13 (public GitHub repository metadata)
 Links:
@@ -53,12 +53,12 @@ Links:
 
 ### Jitter Diner
 Summary: Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file.
-Details: Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.
+Details: Can your Wi-Fi deliver soup? Skate over latency spikes, save the bowl and share a 10-second replay. One offline HTML file. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.
 Project URL: https://zack-dev-cm.github.io/projects/jitter-diner/
 Markdown URL: https://zack-dev-cm.github.io/projects/jitter-diner.md
 Key Features:
 - Public GitHub repository with README-backed source references
-- Public GitHub API snapshot captured on 2026-12-15
+- Public GitHub API snapshot captured on 2026-12-16
 - JavaScript code surface is visible in repository metadata
 - Repository topics include Arcade Game, Browser Game, Canvas, Html5 Game
 - Public homepage or listing is linked from repository metadata
@@ -72,8 +72,8 @@ Tech Stack:
 - Latency
 - Offline
 Benchmarks & Analytics:
-- GitHub stars: 0 (public GitHub API snapshot, 2026-12-15)
-- GitHub forks: 0 (public GitHub API snapshot, 2026-12-15)
+- GitHub stars: 0 (public GitHub API snapshot, 2026-12-16)
+- GitHub forks: 0 (public GitHub API snapshot, 2026-12-16)
 - Created: 2026-12-12 (public GitHub repository metadata)
 - Last push: 2026-12-12 (public GitHub repository metadata)
 Links:
@@ -82,12 +82,12 @@ Links:
 
 ### Olfactory Web
 Summary: Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device.
-Details: Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.
+Details: Codex Device is a separate local console for tracked Codex runs, a USB scent dock, and optional recording-only EEG. It runs in simulation with npm run build and npm run device. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.
 Project URL: https://zack-dev-cm.github.io/projects/olfactory-web/
 Markdown URL: https://zack-dev-cm.github.io/projects/olfactory-web.md
 Key Features:
 - Public GitHub repository with README-backed source references
-- Public GitHub API snapshot captured on 2026-12-15
+- Public GitHub API snapshot captured on 2026-12-16
 - TypeScript code surface is visible in repository metadata
 - OpenClaw, ClawHub, or Codex workflow scope is explicit in the public source
 Tech Stack:
@@ -95,8 +95,8 @@ Tech Stack:
 - GitHub
 - Open Source
 Benchmarks & Analytics:
-- GitHub stars: 0 (public GitHub API snapshot, 2026-12-15)
-- GitHub forks: 0 (public GitHub API snapshot, 2026-12-15)
+- GitHub stars: 0 (public GitHub API snapshot, 2026-12-16)
+- GitHub forks: 0 (public GitHub API snapshot, 2026-12-16)
 - Created: 2025-12-04 (public GitHub repository metadata)
 - Last push: 2026-11-21 (public GitHub repository metadata)
 Links:
@@ -122,20 +122,20 @@ Links:
 
 ### Mcp Server
 Summary: A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground.
-Details: A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-15.
+Details: A minimal reference implementation of the Model Context Protocol (MCP) with a few mock tools and an optional Gradio playground. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.
 Project URL: https://zack-dev-cm.github.io/projects/mcp-server/
 Markdown URL: https://zack-dev-cm.github.io/projects/mcp-server.md
 Key Features:
 - Public GitHub repository with README-backed source references
-- Public GitHub API snapshot captured on 2026-12-15
+- Public GitHub API snapshot captured on 2026-12-16
 - Python code surface is visible in repository metadata
 Tech Stack:
 - Python
 - GitHub
 - Open Source
 Benchmarks & Analytics:
-- GitHub stars: 0 (public GitHub API snapshot, 2026-12-15)
-- GitHub forks: 0 (public GitHub API snapshot, 2026-12-15)
+- GitHub stars: 0 (public GitHub API snapshot, 2026-12-16)
+- GitHub forks: 0 (public GitHub API snapshot, 2026-12-16)
 - Created: 2025-06-04 (public GitHub repository metadata)
 - Last push: 2026-10-10 (public GitHub repository metadata)
 Links:
@@ -506,8 +506,8 @@ Tech Stack:
 - Markdown
 - Release Engineering
 Benchmarks & Analytics:
-- ClawHub downloads: 1,038 (public ClawHub listing, 2026-12-15 (research-claim-ledger))
-- Published versions: 1 (public ClawHub listing, 2026-12-15 (research-claim-ledger))
+- ClawHub downloads: 1,045 (public ClawHub listing, 2026-12-16 (research-claim-ledger))
+- Published versions: 1 (public ClawHub listing, 2026-12-16 (research-claim-ledger))
 - Verdict labels: 9 (supported, weakly-supported, overclaimed, wrong-source, missing-locator, stale-source, inaccessible, unsupported, needs-human-review)
 - Release posture: instruction-only (SKILL.md and agent config first release; scripts deferred until example ledgers validate the workflow)
 Links:
@@ -586,8 +586,8 @@ Tech Stack:
 - Release Engineering
 - OpenClaw Skills
 Benchmarks & Analytics:
-- ClawHub downloads: 1,444 (public ClawHub listing, 2026-12-15 (github-clawhub-launcher))
-- Published versions: 9 (public ClawHub listing, 2026-12-15 (github-clawhub-launcher))
+- ClawHub downloads: 1,448 (public ClawHub listing, 2026-12-16 (github-clawhub-launcher))
+- Published versions: 9 (public ClawHub listing, 2026-12-16 (github-clawhub-launcher))
 - Public release: v1.0.7 (GitHub release, 2026-05-14)
 - Bundled scripts: 4 (manifest, check, notes, commands)
 - Publish surfaces: 2 (GitHub repo + ClawHub package)
@@ -900,9 +900,9 @@ Tech Stack:
 - Playwright
 - Chrome Web Store
 Benchmarks & Analytics:
-- Observed publisher listings: 10 (public publisher search page, 2026-12-15)
-- Reported snapshot users: 583 (9 detail pages with visible counts from the observed publisher search, 2026-12-15)
-- Average rating: 4.40 (5 reported Chrome Web Store ratings, 2026-12-15)
+- Observed publisher listings: 10 (public publisher search page, 2026-12-16)
+- Reported snapshot users: 504 (8 detail pages with visible counts from the observed publisher search, 2026-12-16)
+- Average rating: 4.40 (5 reported Chrome Web Store ratings, 2026-12-16)
 - Visible SourcePack products: 4 (Web2CSV, Video2Source, SourcePack Hub, ChatArchive in public publisher results, 2026-06-15)
 Links:
 - SourcePack product pages: https://sourcepack-tools.pages.dev/
@@ -1104,9 +1104,9 @@ Tech Stack:
 - Markdown
 - Release Engineering
 Benchmarks & Analytics:
-- ClawHub downloads: 1,172 (public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi))
-- Published versions: 7 (public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi))
-- ClawHub stars: 1 (public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi))
+- ClawHub downloads: 1,176 (public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi))
+- Published versions: 7 (public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi))
+- ClawHub stars: 1 (public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi))
 - Clean release: 1.0.9 (public README release marker)
 - Public posture: sanitized (lesson operations without private student data)
 Links:
@@ -1231,8 +1231,8 @@ Tech Stack:
 - Release Engineering
 - Security Review
 Benchmarks & Analytics:
-- ClawHub downloads: 1,519 (public ClawHub listing, 2026-12-15 (openclaw-cws-publisher))
-- Published versions: 14 (public ClawHub listing, 2026-12-15 (openclaw-cws-publisher))
+- ClawHub downloads: 1,523 (public ClawHub listing, 2026-12-16 (openclaw-cws-publisher))
+- Published versions: 14 (public ClawHub listing, 2026-12-16 (openclaw-cws-publisher))
 - Release checks: 7 (ZIP, listing, leaks, E2E, design, Chrome Stable, competitors)
 Links:
 - View on GitHub: https://github.com/zack-dev-cm/openclaw-cws-publisher
@@ -2046,8 +2046,8 @@ Tech Stack:
 - MLOps
 - Release Engineering
 Benchmarks & Analytics:
-- ClawHub downloads: 3,210 total (public ClawHub listings, 2026-12-15 (data-science-cv-repro-lab + sota-agent))
-- Published versions: 24 total (public ClawHub listings, 2026-12-15 (data-science-cv-repro-lab + sota-agent))
+- ClawHub downloads: 3,220 total (public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent))
+- Published versions: 24 total (public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent))
 - Live packages: 2 (data-science-cv-repro-lab + sota-agent)
 - Execution surfaces: 3 (semantic, runtime, and product-surface promotion gates)
 - Structured helpers: 29 scripts (manifests, scorecards, summaries, and claim-review tools)
@@ -2122,8 +2122,8 @@ Tech Stack:
 - OpenClaw Skills
 - Release Engineering
 Benchmarks & Analytics:
-- ClawHub downloads: 1,211 (public ClawHub listing, 2026-12-15 (browser-proof))
-- Published versions: 6 (public ClawHub listing, 2026-12-15 (browser-proof))
+- ClawHub downloads: 1,215 (public ClawHub listing, 2026-12-16 (browser-proof))
+- Published versions: 6 (public ClawHub listing, 2026-12-16 (browser-proof))
 - Public release: v1.0.2 (GitHub + ClawHub)
 - Bundled scripts: 4 (init, append, check, render)
 - Artifact fields: 5 (screenshot, dom, console, network, video)
@@ -2150,8 +2150,8 @@ Tech Stack:
 - OpenClaw Skills
 - GitHub
 Benchmarks & Analytics:
-- ClawHub downloads: 1,148 (public ClawHub listing, 2026-12-15 (public-surface-review))
-- Published versions: 6 (public ClawHub listing, 2026-12-15 (public-surface-review))
+- ClawHub downloads: 1,150 (public ClawHub listing, 2026-12-16 (public-surface-review))
+- Published versions: 6 (public ClawHub listing, 2026-12-16 (public-surface-review))
 - Public release: v1.0.2 (GitHub + ClawHub)
 - Bundled scripts: 4 (leaks, surface, copy score, report)
 - Audit outputs: 4 (2 scans, 1 score, 1 markdown audit)
@@ -2181,8 +2181,8 @@ Tech Stack:
 - Suno
 - GitHub Actions
 Benchmarks & Analytics:
-- ClawHub downloads: 1,313 (public ClawHub listing, 2026-12-15 (youtube-creator-ops))
-- Published versions: 13 (public ClawHub listing, 2026-12-15 (youtube-creator-ops))
+- ClawHub downloads: 1,318 (public ClawHub listing, 2026-12-16 (youtube-creator-ops))
+- Published versions: 13 (public ClawHub listing, 2026-12-16 (youtube-creator-ops))
 - Public release: v1.1.3 (GitHub + ClawHub)
 - Platform: YouTube Studio (browser-based publish flow)
 - Modes: dry_run + live (same manifest, different publish intent)
@@ -2211,8 +2211,8 @@ Tech Stack:
 - OpenClaw Skills
 - Release Engineering
 Benchmarks & Analytics:
-- ClawHub downloads: 1,211 (public ClawHub listing, 2026-12-15 (artifact-redactor))
-- Published versions: 8 (public ClawHub listing, 2026-12-15 (artifact-redactor))
+- ClawHub downloads: 1,213 (public ClawHub listing, 2026-12-16 (artifact-redactor))
+- Published versions: 8 (public ClawHub listing, 2026-12-16 (artifact-redactor))
 - Public release: v1.0.5 (GitHub + ClawHub)
 - Bundled scripts: 4 (scan, redact, check, report)
 - Pattern families: 6 (restricted URL, path, secret, email, phone, public-url query cleanup)
@@ -2241,8 +2241,8 @@ Tech Stack:
 - PPTX
 - Release Engineering
 Benchmarks & Analytics:
-- ClawHub downloads: 1,265 (public ClawHub listing, 2026-12-15 (artifact-deck))
-- Published versions: 7 (public ClawHub listing, 2026-12-15 (artifact-deck))
+- ClawHub downloads: 1,267 (public ClawHub listing, 2026-12-16 (artifact-deck))
+- Published versions: 7 (public ClawHub listing, 2026-12-16 (artifact-deck))
 - Public release: v1.0.3 (GitHub + ClawHub)
 - Bundled scripts: 4 (init, check, build, render)
 - Primary output: PPTX (deterministic local deck build)
@@ -2271,10 +2271,10 @@ Tech Stack:
 - Markdown Reports
 - Open-source Analytics
 Benchmarks & Analytics:
-- Tracked ClawHub downloads: 59,572 (public ClawHub owner profile, 2026-12-15 across 53 skills)
-- Tracked public skills: 53 (53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-12-15)
-- CV Repro Lab downloads: 3,210 total (1,761 data-science-cv-repro-lab + 1,449 sota-agent, 2026-12-15)
-- Strongest skill: 3,627 downloads (gstack-review-stack public listing, 2026-12-15)
+- Tracked ClawHub downloads: 59,819 (public ClawHub owner profile, 2026-12-16 across 53 skills)
+- Tracked public skills: 53 (53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-12-16)
+- CV Repro Lab downloads: 3,220 total (1,767 data-science-cv-repro-lab + 1,453 sota-agent, 2026-12-16)
+- Strongest skill: 3,632 downloads (gstack-review-stack public listing, 2026-12-16)
 - Report outputs: 3 (text, JSON, Markdown)
 - Projection horizon: 30 days (pace and peer-conversion upside scenarios)
 Links:
@@ -2315,8 +2315,8 @@ Tech Stack:
 - Python
 - OpenClaw Skills
 Benchmarks & Analytics:
-- ClawHub downloads: 1,257 (public ClawHub listing, 2026-12-15 (hh-openclaw-agent))
-- Published versions: 8 (public ClawHub listing, 2026-12-15 (hh-openclaw-agent))
+- ClawHub downloads: 1,263 (public ClawHub listing, 2026-12-16 (hh-openclaw-agent))
+- Published versions: 8 (public ClawHub listing, 2026-12-16 (hh-openclaw-agent))
 - Public release: v1.0.5 (GitHub + ClawHub)
 - Public posture: name-only (portfolio copy intentionally keeps only the skill name)
 Links:

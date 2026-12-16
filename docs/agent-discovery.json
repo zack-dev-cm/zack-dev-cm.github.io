@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2026-09-05",
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "entity": {
     "name": "Zakhar Pashkin",
     "role": "Senior ML Engineer",
@@ -176,18 +176,28 @@
     "title": "ML Papers, Read for Builders",
     "url": "https://zack-dev-cm.github.io/papers/",
     "dataUrl": "https://zack-dev-cm.github.io/docs/paper-reviews.json",
-    "reviewCount": 22,
-    "updatedAt": "2026-12-15T03:52:49.446Z",
-    "summary": "The ML Papers, Read for Builders feed has 22 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2; The Trinity:Capability-Driven Recursive Self-Improvement for Multimodal Agents.",
+    "reviewCount": 23,
+    "updatedAt": "2026-12-16T03:02:12.796Z",
+    "summary": "The ML Papers, Read for Builders feed has 23 automated abstract triage notes with suggested evaluation checks and primary-source links. Latest reviews include AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration; The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2.",
     "latest": [
+      {
+        "title": "AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration",
+        "arxivId": "2612.19124",
+        "tags": [
+          "agents",
+          "runtime",
+          "evaluation",
+          "cs.CV"
+        ],
+        "paperUrl": "https://arxiv.org/abs/2612.19124"
+      },
       {
         "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
         "arxivId": "2612.17348",
         "tags": [
           "agents",
           "runtime",
-          "evaluation",
-          "cs.CL"
+          "evaluation"
         ],
         "paperUrl": "https://arxiv.org/abs/2612.17348"
       },
@@ -210,16 +220,6 @@
           "evaluation"
         ],
         "paperUrl": "https://arxiv.org/abs/2610.26903"
-      },
-      {
-        "title": "Doing Less with More: A First-Principles Exploration of the Suitability of Agentic Computing over Alternative Architectural Choices",
-        "arxivId": "2610.23921",
-        "tags": [
-          "agents",
-          "runtime",
-          "evaluation"
-        ],
-        "paperUrl": "https://arxiv.org/abs/2610.23921"
       }
     ]
   },
@@ -1507,12 +1507,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -1564,12 +1564,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -1613,12 +1613,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -1697,12 +1697,12 @@
         {
           "label": "GitHub stars",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "GitHub forks",
           "value": "0",
-          "context": "public GitHub API snapshot, 2026-12-15"
+          "context": "public GitHub API snapshot, 2026-12-16"
         },
         {
           "label": "Created",
@@ -2468,13 +2468,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,038",
-          "context": "public ClawHub listing, 2026-12-15 (research-claim-ledger)"
+          "value": "1,045",
+          "context": "public ClawHub listing, 2026-12-16 (research-claim-ledger)"
         },
         {
           "label": "Published versions",
           "value": "1",
-          "context": "public ClawHub listing, 2026-12-15 (research-claim-ledger)"
+          "context": "public ClawHub listing, 2026-12-16 (research-claim-ledger)"
         },
         {
           "label": "Verdict labels",
@@ -2637,13 +2637,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,444",
-          "context": "public ClawHub listing, 2026-12-15 (github-clawhub-launcher)"
+          "value": "1,448",
+          "context": "public ClawHub listing, 2026-12-16 (github-clawhub-launcher)"
         },
         {
           "label": "Published versions",
           "value": "9",
-          "context": "public ClawHub listing, 2026-12-15 (github-clawhub-launcher)"
+          "context": "public ClawHub listing, 2026-12-16 (github-clawhub-launcher)"
         },
         {
           "label": "Public release",
@@ -3319,17 +3319,17 @@
         {
           "label": "Observed publisher listings",
           "value": "10",
-          "context": "public publisher search page, 2026-12-15"
+          "context": "public publisher search page, 2026-12-16"
         },
         {
           "label": "Reported snapshot users",
-          "value": "583",
-          "context": "9 detail pages with visible counts from the observed publisher search, 2026-12-15"
+          "value": "504",
+          "context": "8 detail pages with visible counts from the observed publisher search, 2026-12-16"
         },
         {
           "label": "Average rating",
           "value": "4.40",
-          "context": "5 reported Chrome Web Store ratings, 2026-12-15"
+          "context": "5 reported Chrome Web Store ratings, 2026-12-16"
         },
         {
           "label": "Visible SourcePack products",
@@ -3757,18 +3757,18 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,172",
-          "context": "public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi)"
+          "value": "1,176",
+          "context": "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)"
         },
         {
           "label": "Published versions",
           "value": "7",
-          "context": "public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi)"
+          "context": "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)"
         },
         {
           "label": "ClawHub stars",
           "value": "1",
-          "context": "public ClawHub listing, 2026-12-15 (openclaw-agent-chinese-laoshi)"
+          "context": "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)"
         },
         {
           "label": "Clean release",
@@ -4044,13 +4044,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,519",
-          "context": "public ClawHub listing, 2026-12-15 (openclaw-cws-publisher)"
+          "value": "1,523",
+          "context": "public ClawHub listing, 2026-12-16 (openclaw-cws-publisher)"
         },
         {
           "label": "Published versions",
           "value": "14",
-          "context": "public ClawHub listing, 2026-12-15 (openclaw-cws-publisher)"
+          "context": "public ClawHub listing, 2026-12-16 (openclaw-cws-publisher)"
         },
         {
           "label": "Release checks",
@@ -5284,13 +5284,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "3,210 total",
-          "context": "public ClawHub listings, 2026-12-15 (data-science-cv-repro-lab + sota-agent)"
+          "value": "3,220 total",
+          "context": "public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent)"
         },
         {
           "label": "Published versions",
           "value": "24 total",
-          "context": "public ClawHub listings, 2026-12-15 (data-science-cv-repro-lab + sota-agent)"
+          "context": "public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent)"
         },
         {
           "label": "Live packages",
@@ -5435,13 +5435,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,211",
-          "context": "public ClawHub listing, 2026-12-15 (browser-proof)"
+          "value": "1,215",
+          "context": "public ClawHub listing, 2026-12-16 (browser-proof)"
         },
         {
           "label": "Published versions",
           "value": "6",
-          "context": "public ClawHub listing, 2026-12-15 (browser-proof)"
+          "context": "public ClawHub listing, 2026-12-16 (browser-proof)"
         },
         {
           "label": "Public release",
@@ -5498,13 +5498,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,148",
-          "context": "public ClawHub listing, 2026-12-15 (public-surface-review)"
+          "value": "1,150",
+          "context": "public ClawHub listing, 2026-12-16 (public-surface-review)"
         },
         {
           "label": "Published versions",
           "value": "6",
-          "context": "public ClawHub listing, 2026-12-15 (public-surface-review)"
+          "context": "public ClawHub listing, 2026-12-16 (public-surface-review)"
         },
         {
           "label": "Public release",
@@ -5563,13 +5563,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,313",
-          "context": "public ClawHub listing, 2026-12-15 (youtube-creator-ops)"
+          "value": "1,318",
+          "context": "public ClawHub listing, 2026-12-16 (youtube-creator-ops)"
         },
         {
           "label": "Published versions",
           "value": "13",
-          "context": "public ClawHub listing, 2026-12-15 (youtube-creator-ops)"
+          "context": "public ClawHub listing, 2026-12-16 (youtube-creator-ops)"
         },
         {
           "label": "Public release",
@@ -5627,13 +5627,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,211",
-          "context": "public ClawHub listing, 2026-12-15 (artifact-redactor)"
+          "value": "1,213",
+          "context": "public ClawHub listing, 2026-12-16 (artifact-redactor)"
         },
         {
           "label": "Published versions",
           "value": "8",
-          "context": "public ClawHub listing, 2026-12-15 (artifact-redactor)"
+          "context": "public ClawHub listing, 2026-12-16 (artifact-redactor)"
         },
         {
           "label": "Public release",
@@ -5691,13 +5691,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,265",
-          "context": "public ClawHub listing, 2026-12-15 (artifact-deck)"
+          "value": "1,267",
+          "context": "public ClawHub listing, 2026-12-16 (artifact-deck)"
         },
         {
           "label": "Published versions",
           "value": "7",
-          "context": "public ClawHub listing, 2026-12-15 (artifact-deck)"
+          "context": "public ClawHub listing, 2026-12-16 (artifact-deck)"
         },
         {
           "label": "Public release",
@@ -5764,23 +5764,23 @@
       "benchmarks": [
         {
           "label": "Tracked ClawHub downloads",
-          "value": "59,572",
-          "context": "public ClawHub owner profile, 2026-12-15 across 53 skills"
+          "value": "59,819",
+          "context": "public ClawHub owner profile, 2026-12-16 across 53 skills"
         },
         {
           "label": "Tracked public skills",
           "value": "53",
-          "context": "53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-12-15"
+          "context": "53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-12-16"
         },
         {
           "label": "CV Repro Lab downloads",
-          "value": "3,210 total",
-          "context": "1,761 data-science-cv-repro-lab + 1,449 sota-agent, 2026-12-15"
+          "value": "3,220 total",
+          "context": "1,767 data-science-cv-repro-lab + 1,453 sota-agent, 2026-12-16"
         },
         {
           "label": "Strongest skill",
-          "value": "3,627 downloads",
-          "context": "gstack-review-stack public listing, 2026-12-15"
+          "value": "3,632 downloads",
+          "context": "gstack-review-stack public listing, 2026-12-16"
         },
         {
           "label": "Report outputs",
@@ -5856,13 +5856,13 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,257",
-          "context": "public ClawHub listing, 2026-12-15 (hh-openclaw-agent)"
+          "value": "1,263",
+          "context": "public ClawHub listing, 2026-12-16 (hh-openclaw-agent)"
         },
         {
           "label": "Published versions",
           "value": "8",
-          "context": "public ClawHub listing, 2026-12-15 (hh-openclaw-agent)"
+          "context": "public ClawHub listing, 2026-12-16 (hh-openclaw-agent)"
         },
         {
           "label": "Public release",
