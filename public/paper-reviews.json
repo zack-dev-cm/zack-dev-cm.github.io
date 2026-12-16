@@ -67,11 +67,10 @@
       "tags": [
         "agents",
         "runtime",
-        "evaluation",
-        "cs.CV"
+        "evaluation"
       ],
       "selectionScore": 226,
-      "selectionReason": "Selected from primary ML research feeds because it has a recent source link, a concrete technical claim, and a verification question builders can test.",
+      "selectionReason": "Selected because the paper has a primary source link and a clear implementation question for agents, CV, retrieval, reasoning, or ML systems.",
       "editorVerdict": "For engineers building agent runtimes, compare the declared task, baseline and failure cases before deciding whether AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration informs an implementation choice.",
       "whatItClaims": "Shiwen Wang, Xinzhe Wei, Yuxin Zhang and 4 more report in the abstract: \"Inspired by the human painting process, we introduce AgenticST, a novel agentic framework targeting complex, professional-grade scenarios that recasts style…\"",
       "technicalHinge": "Which inputs, intermediate outputs and task-specific comparisons would let you test the abstract's claim about multi-agent?",
@@ -81,14 +80,6 @@
         "Start with the problem sentence: what limitation in current practice does AgenticST: Rethinking Style Transfer with Multi-Agent Collaboration actually attack?",
         "Find the ablation or comparison that isolates multi-agent. If it is missing, treat the result as a hypothesis, not guidance.",
         "Read failure cases before the leaderboard table; the most useful papers make their limits operational."
-      ],
-      "abstractExcerpt": "",
-      "claimAtoms": [
-        "multi-agent",
-        "agent",
-        "agenticst",
-        "rethinking style transfer with multi",
-        "transferring high-level style"
       ],
       "sourceLedger": [
         {

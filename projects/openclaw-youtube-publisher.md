@@ -25,7 +25,7 @@ https://zack-dev-cm.github.io/projects/openclaw-youtube-publisher.md
 - GitHub Actions
 
 ## Benchmarks & Analytics
-- ClawHub downloads: 1,318 (public ClawHub listing, 2026-12-16 (youtube-creator-ops))
+- ClawHub downloads: 1,322 (public ClawHub listing, 2026-12-16 (youtube-creator-ops))
 - Published versions: 13 (public ClawHub listing, 2026-12-16 (youtube-creator-ops))
 - Public release: v1.1.3 (GitHub + ClawHub)
 - Platform: YouTube Studio (browser-based publish flow)

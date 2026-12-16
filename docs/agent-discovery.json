@@ -186,8 +186,7 @@
         "tags": [
           "agents",
           "runtime",
-          "evaluation",
-          "cs.CV"
+          "evaluation"
         ],
         "paperUrl": "https://arxiv.org/abs/2612.19124"
       },
@@ -2468,7 +2467,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,045",
+          "value": "1,048",
           "context": "public ClawHub listing, 2026-12-16 (research-claim-ledger)"
         },
         {
@@ -2637,7 +2636,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,448",
+          "value": "1,451",
           "context": "public ClawHub listing, 2026-12-16 (github-clawhub-launcher)"
         },
         {
@@ -3323,7 +3322,7 @@
         },
         {
           "label": "Reported snapshot users",
-          "value": "504",
+          "value": "502",
           "context": "8 detail pages with visible counts from the observed publisher search, 2026-12-16"
         },
         {
@@ -3757,7 +3756,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,176",
+          "value": "1,177",
           "context": "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)"
         },
         {
@@ -4044,7 +4043,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,523",
+          "value": "1,524",
           "context": "public ClawHub listing, 2026-12-16 (openclaw-cws-publisher)"
         },
         {
@@ -5284,7 +5283,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "3,220 total",
+          "value": "3,228 total",
           "context": "public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent)"
         },
         {
@@ -5435,7 +5434,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,215",
+          "value": "1,216",
           "context": "public ClawHub listing, 2026-12-16 (browser-proof)"
         },
         {
@@ -5498,7 +5497,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,150",
+          "value": "1,153",
           "context": "public ClawHub listing, 2026-12-16 (public-surface-review)"
         },
         {
@@ -5563,7 +5562,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,318",
+          "value": "1,322",
           "context": "public ClawHub listing, 2026-12-16 (youtube-creator-ops)"
         },
         {
@@ -5627,7 +5626,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,213",
+          "value": "1,214",
           "context": "public ClawHub listing, 2026-12-16 (artifact-redactor)"
         },
         {
@@ -5691,7 +5690,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,267",
+          "value": "1,269",
           "context": "public ClawHub listing, 2026-12-16 (artifact-deck)"
         },
         {
@@ -5764,7 +5763,7 @@
       "benchmarks": [
         {
           "label": "Tracked ClawHub downloads",
-          "value": "59,819",
+          "value": "59,949",
           "context": "public ClawHub owner profile, 2026-12-16 across 53 skills"
         },
         {
@@ -5774,12 +5773,12 @@
         },
         {
           "label": "CV Repro Lab downloads",
-          "value": "3,220 total",
-          "context": "1,767 data-science-cv-repro-lab + 1,453 sota-agent, 2026-12-16"
+          "value": "3,228 total",
+          "context": "1,772 data-science-cv-repro-lab + 1,456 sota-agent, 2026-12-16"
         },
         {
           "label": "Strongest skill",
-          "value": "3,632 downloads",
+          "value": "3,634 downloads",
           "context": "gstack-review-stack public listing, 2026-12-16"
         },
         {
@@ -5856,7 +5855,7 @@
       "benchmarks": [
         {
           "label": "ClawHub downloads",
-          "value": "1,263",
+          "value": "1,266",
           "context": "public ClawHub listing, 2026-12-16 (hh-openclaw-agent)"
         },
         {

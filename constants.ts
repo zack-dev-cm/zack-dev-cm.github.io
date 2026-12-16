@@ -223,7 +223,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "gstack-review-stack",
     displayName: "GStack Review Stack",
-    downloads: 3632,
+    downloads: 3634,
     versions: 3,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/gstack-review-stack",
@@ -232,7 +232,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "imagegen",
     displayName: "Image Gen",
-    downloads: 1781,
+    downloads: 1789,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/imagegen",
@@ -241,7 +241,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "data-science-cv-repro-lab",
     displayName: "Data Science CV Repro Reviewer",
-    downloads: 1767,
+    downloads: 1772,
     versions: 12,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/data-science-cv-repro-lab",
@@ -250,7 +250,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "agentic-codex-dev",
     displayName: "Agentic Codex Dev Reviewer",
-    downloads: 1758,
+    downloads: 1766,
     versions: 13,
     stars: 2,
     url: "https://clawhub.ai/zack-dev-cm/agentic-codex-dev",
@@ -259,7 +259,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "openclaw-cws-publisher",
     displayName: "OpenClaw CWS Publisher",
-    downloads: 1523,
+    downloads: 1524,
     versions: 14,
     stars: 3,
     url: "https://clawhub.ai/zack-dev-cm/openclaw-cws-publisher",
@@ -268,7 +268,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "sota-agent",
     displayName: "SOTA Agent",
-    downloads: 1453,
+    downloads: 1456,
     versions: 12,
     stars: 2,
     url: "https://clawhub.ai/zack-dev-cm/sota-agent",
@@ -277,7 +277,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "github-clawhub-launcher",
     displayName: "GitHub ClawHub Release Reviewer",
-    downloads: 1448,
+    downloads: 1451,
     versions: 9,
     stars: 2,
     url: "https://clawhub.ai/zack-dev-cm/github-clawhub-launcher",
@@ -286,7 +286,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "youtube-creator-ops",
     displayName: "OpenClaw YouTube Publisher",
-    downloads: 1318,
+    downloads: 1322,
     versions: 13,
     stars: 2,
     url: "https://clawhub.ai/zack-dev-cm/youtube-creator-ops",
@@ -295,7 +295,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "agentic-video-production-publisher",
     displayName: "Agentic Video Production Reviewer",
-    downloads: 1312,
+    downloads: 1317,
     versions: 4,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/agentic-video-production-publisher",
@@ -304,7 +304,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "doubt-driven-development",
     displayName: "Doubt Driven Development",
-    downloads: 1282,
+    downloads: 1283,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/doubt-driven-development",
@@ -313,7 +313,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "artifact-deck",
     displayName: "Artifact Deck",
-    downloads: 1267,
+    downloads: 1269,
     versions: 7,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/artifact-deck",
@@ -322,7 +322,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "hh-openclaw-agent",
     displayName: "HH OpenClaw Agent",
-    downloads: 1263,
+    downloads: 1266,
     versions: 8,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/hh-openclaw-agent",
@@ -331,7 +331,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "agentmemory-adapter",
     displayName: "AgentMemory Adapter",
-    downloads: 1247,
+    downloads: 1249,
     versions: 4,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/agentmemory-adapter",
@@ -340,7 +340,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "browser-proof",
     displayName: "Browser QA Report Pack",
-    downloads: 1215,
+    downloads: 1216,
     versions: 6,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/browser-proof",
@@ -349,7 +349,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "artifact-redactor",
     displayName: "Artifact Redactor",
-    downloads: 1213,
+    downloads: 1214,
     versions: 8,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/artifact-redactor",
@@ -358,7 +358,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "affiliate-video-campaign-operator",
     displayName: "Affiliate Video Campaign Reviewer",
-    downloads: 1197,
+    downloads: 1201,
     versions: 9,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/affiliate-video-campaign-operator",
@@ -367,7 +367,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "telegram-miniapp-security-auditor",
     displayName: "Telegram Mini App Security Auditor",
-    downloads: 1189,
+    downloads: 1192,
     versions: 4,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/telegram-miniapp-security-auditor",
@@ -376,7 +376,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "design-md-ui-designer",
     displayName: "DESIGN.md UI Designer",
-    downloads: 1183,
+    downloads: 1189,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/design-md-ui-designer",
@@ -385,7 +385,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "openclaw-agent-chinese-laoshi",
     displayName: "OpenClaw Chinese Laoshi Ops",
-    downloads: 1176,
+    downloads: 1177,
     versions: 7,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/openclaw-agent-chinese-laoshi",
@@ -394,7 +394,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "public-surface-review",
     displayName: "Publish Guard",
-    downloads: 1150,
+    downloads: 1153,
     versions: 6,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/public-surface-review",
@@ -403,7 +403,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "hh-openclaw-proposal-submitter",
     displayName: "HH Application Packet Reviewer",
-    downloads: 1119,
+    downloads: 1120,
     versions: 4,
     stars: 1,
     url: "https://clawhub.ai/zack-dev-cm/hh-openclaw-proposal-submitter",
@@ -412,7 +412,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "ai-video-scene-director",
     displayName: "AI Video Scene Director",
-    downloads: 1100,
+    downloads: 1102,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/ai-video-scene-director",
@@ -421,7 +421,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "youtube-openclaw-creator",
     displayName: "YouTube Publish Reviewer",
-    downloads: 1090,
+    downloads: 1092,
     versions: 4,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/youtube-openclaw-creator",
@@ -430,7 +430,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "avito-outreach-manager",
     displayName: "Avito Message QA Reviewer",
-    downloads: 1076,
+    downloads: 1077,
     versions: 4,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/avito-outreach-manager",
@@ -439,7 +439,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "meshmcp-remotescreen",
     displayName: "Screen Support Review Planner",
-    downloads: 1059,
+    downloads: 1061,
     versions: 6,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/meshmcp-remotescreen",
@@ -448,7 +448,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "research-claim-ledger",
     displayName: "Research Claim Ledger",
-    downloads: 1045,
+    downloads: 1048,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/research-claim-ledger",
@@ -457,7 +457,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "affiliate-ugc-test-planner",
     displayName: "Affiliate UGC Test Planner",
-    downloads: 1007,
+    downloads: 1008,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/affiliate-ugc-test-planner",
@@ -466,7 +466,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "skool-growth-teardown-poster",
     displayName: "Skool Growth Teardown Poster",
-    downloads: 1001,
+    downloads: 1003,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skool-growth-teardown-poster",
@@ -475,7 +475,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "random-coffee-best-fit-outreach",
     displayName: "Random Coffee Outreach",
-    downloads: 984,
+    downloads: 986,
     versions: 5,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/random-coffee-best-fit-outreach",
@@ -484,7 +484,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "meshmcp-offline-chat",
     displayName: "Offline Message Test Planner",
-    downloads: 979,
+    downloads: 981,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/meshmcp-offline-chat",
@@ -493,7 +493,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "trusted-clawhub-install-gate",
     displayName: "Trusted ClawHub Install Gate",
-    downloads: 961,
+    downloads: 963,
     versions: 3,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/trusted-clawhub-install-gate",
@@ -502,7 +502,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "open-feed-recsys-lab",
     displayName: "Open Feed Recsys Reviewer",
-    downloads: 958,
+    downloads: 960,
     versions: 5,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/open-feed-recsys-lab",
@@ -511,7 +511,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "spec-plan-build-review",
     displayName: "Spec Plan Build Review",
-    downloads: 956,
+    downloads: 959,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/spec-plan-build-review",
@@ -520,7 +520,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "community-topic-scout",
     displayName: "Community Topic Scout",
-    downloads: 942,
+    downloads: 944,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/community-topic-scout",
@@ -529,7 +529,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "skill-sprint-pack-builder",
     displayName: "Skill Sprint Pack Builder",
-    downloads: 934,
+    downloads: 936,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skill-sprint-pack-builder",
@@ -538,7 +538,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "codex-claude-clawhub-skill-bridge",
     displayName: "Codex Claude ClawHub Skill Bridge",
-    downloads: 930,
+    downloads: 932,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/codex-claude-clawhub-skill-bridge",
@@ -547,7 +547,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "chrome-extension-studio",
     displayName: "Chrome Extension Studio",
-    downloads: 919,
+    downloads: 922,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/chrome-extension-studio",
@@ -556,7 +556,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "interactive-doc-mapper",
     displayName: "Interactive Doc Mapper",
-    downloads: 909,
+    downloads: 911,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/interactive-doc-mapper",
@@ -565,7 +565,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "x-algo-claim-auditor",
     displayName: "X Algo Claim Reviewer",
-    downloads: 908,
+    downloads: 911,
     versions: 3,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/x-algo-claim-auditor",
@@ -574,7 +574,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "skill-install-bridge",
     displayName: "Skill Install Bridge",
-    downloads: 889,
+    downloads: 891,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skill-install-bridge",
@@ -583,70 +583,70 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "skool-member-activation-concierge",
     displayName: "Skool Member Activation Concierge",
-    downloads: 889,
+    downloads: 891,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skool-member-activation-concierge",
     checkedAt: "2026-12-16"
   },
   {
-    slug: "agent-skills-portability-auditor",
-    displayName: "Agent Skills Portability Auditor",
-    downloads: 852,
-    versions: 1,
-    stars: 0,
-    url: "https://clawhub.ai/zack-dev-cm/agent-skills-portability-auditor",
-    checkedAt: "2026-12-16"
-  },
-  {
-    slug: "skool-trust-ladder-builder",
-    displayName: "Skool Trust Ladder Builder",
-    downloads: 852,
-    versions: 1,
-    stars: 0,
-    url: "https://clawhub.ai/zack-dev-cm/skool-trust-ladder-builder",
-    checkedAt: "2026-12-16"
-  },
-  {
     slug: "product-share-trigger-reviewer",
     displayName: "Product Share Trigger Reviewer",
-    downloads: 851,
+    downloads: 854,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/product-share-trigger-reviewer",
     checkedAt: "2026-12-16"
   },
   {
+    slug: "skool-trust-ladder-builder",
+    displayName: "Skool Trust Ladder Builder",
+    downloads: 854,
+    versions: 1,
+    stars: 0,
+    url: "https://clawhub.ai/zack-dev-cm/skool-trust-ladder-builder",
+    checkedAt: "2026-12-16"
+  },
+  {
+    slug: "agent-skills-portability-auditor",
+    displayName: "Agent Skills Portability Auditor",
+    downloads: 853,
+    versions: 1,
+    stars: 0,
+    url: "https://clawhub.ai/zack-dev-cm/agent-skills-portability-auditor",
+    checkedAt: "2026-12-16"
+  },
+  {
     slug: "skool-discovery-page-optimizer",
     displayName: "Skool Discovery Page Optimizer",
-    downloads: 851,
+    downloads: 853,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skool-discovery-page-optimizer",
     checkedAt: "2026-12-16"
   },
   {
-    slug: "tinytroupe-feed-research-lab",
-    displayName: "TinyTroupe Feed Research Lab",
-    downloads: 846,
-    versions: 1,
-    stars: 0,
-    url: "https://clawhub.ai/zack-dev-cm/tinytroupe-feed-research-lab",
-    checkedAt: "2026-12-16"
-  },
-  {
     slug: "stowecraft-artisan-concierge",
     displayName: "StoweCraft Artisan Concierge",
-    downloads: 845,
+    downloads: 847,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/stowecraft-artisan-concierge",
     checkedAt: "2026-12-16"
   },
   {
+    slug: "tinytroupe-feed-research-lab",
+    displayName: "TinyTroupe Feed Research Lab",
+    downloads: 847,
+    versions: 1,
+    stars: 0,
+    url: "https://clawhub.ai/zack-dev-cm/tinytroupe-feed-research-lab",
+    checkedAt: "2026-12-16"
+  },
+  {
     slug: "skool-challenge-launcher",
     displayName: "Skool Challenge Launcher",
-    downloads: 844,
+    downloads: 846,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skool-challenge-launcher",
@@ -655,7 +655,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "proof-card-forge",
     displayName: "Signal Card Forge",
-    downloads: 833,
+    downloads: 835,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/proof-card-forge",
@@ -664,7 +664,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "skill-package-doctor",
     displayName: "Skill Package Doctor",
-    downloads: 831,
+    downloads: 832,
     versions: 2,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/skill-package-doctor",
@@ -673,7 +673,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "using-agent-skills-router",
     displayName: "Using Agent Skills Router",
-    downloads: 808,
+    downloads: 809,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/using-agent-skills-router",
@@ -682,7 +682,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "chrome-extension-maintainer",
     displayName: "Chrome Extension Maintainer",
-    downloads: 733,
+    downloads: 735,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/chrome-extension-maintainer",
@@ -691,7 +691,7 @@ export const CLAWHUB_DOWNLOAD_STATS: ClawHubDownloadStat[] = [
   {
     slug: "unitree-hermes-colab",
     displayName: "Unitree Hermes Colab",
-    downloads: 644,
+    downloads: 646,
     versions: 1,
     stars: 0,
     url: "https://clawhub.ai/zack-dev-cm/unitree-hermes-colab",
@@ -706,13 +706,13 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
   "sourceName": "Chrome Web Store public publisher search and detail pages",
   "sourceUrl": "https://chromewebstore.google.com/search/kaisenaiko?hl=en",
   "totalPublished": 10,
-  "totalUsers": 504,
-  "averageUsersPerExtension": 63,
+  "totalUsers": 502,
+  "averageUsersPerExtension": 62.8,
   "averageRating": 4.4,
   "ratingCount": 5,
   "notes": [
     "The public publisher search showed 10 listings on 2026-12-16; this is the observed search page, not a complete developer-dashboard total. 8 detail pages exposed visible user counts.",
-    "Chrome Web Store detail pages showed 504 explicitly reported users across 8 measured rows, 63.0 reported users per measured row, and 4.40 average rating from 5 reported ratings on 2026-12-16.",
+    "Chrome Web Store detail pages showed 502 explicitly reported users across 8 measured rows, 62.8 reported users per measured row, and 4.40 average rating from 5 reported ratings on 2026-12-16.",
     "Only listings observed in the current publisher search with a visible detail-page count appear in this snapshot. Missing counts and unavailable pages are omitted; cached numbers are not added to current totals. Chrome-Stats links are secondary references."
   ],
   "extensions": [
@@ -720,7 +720,7 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
       "description": "Seamlessly jump, refine, and sync prompts across AI chat tools.",
       "id": "jnoonpeekddinkiecaonhocaflcgbhap",
       "name": "AI Chat Navigator",
-      "users": 133,
+      "users": 129,
       "usersSource": "Chrome Web Store detail page",
       "createdAt": "2025-07-20",
       "permissions": [
@@ -740,7 +740,7 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
       "description": "Applies reversible web-era visual filters and optional Internet Archive shortcuts to the current tab.",
       "id": "dejokbjghdjlhhlddflgolheejdmbgea",
       "name": "Tab Time Machine",
-      "users": 150,
+      "users": 153,
       "usersSource": "Chrome Web Store detail page",
       "createdAt": "2026-05-30",
       "chromeStatsUrl": "https://chrome-stats.com/d/dejokbjghdjlhhlddflgolheejdmbgea",
@@ -802,18 +802,18 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
       "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/web2csv-table-list-extrac/egjcdmlfdnkpgkmffkhfdooacmglnjbc?hl=en",
       "users": 4,
       "usersSource": "Chrome Web Store detail page",
+      "dataIngestedAt": "2026-12-16",
       "rating": 0,
       "version": "0.1.0",
-      "lastUpdated": "2026-05-02",
+      "lastUpdated": "2026-05-03",
       "category": "Tools",
-      "sizeKb": 65.47,
-      "dataIngestedAt": "2026-12-16"
+      "sizeKb": 65.47
     },
     {
       "description": "Summarizes GitHub repository structure and README context for faster code review.",
       "id": "ccikgbjalcbokaalidnfcjhhbhjoljfm",
       "name": "GitHub Repo Summarizer",
-      "users": 202,
+      "users": 201,
       "usersSource": "Chrome Web Store detail page",
       "createdAt": "2025-06-21",
       "permissions": [
@@ -843,7 +843,7 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
       "dataIngestedAt": "2026-12-16",
       "rating": 0,
       "version": "0.1.0",
-      "lastUpdated": "2026-05-02",
+      "lastUpdated": "2026-05-03",
       "category": "Workflow & Planning",
       "sizeKb": 65.36
     }
@@ -960,7 +960,7 @@ export const LATEST_UPDATES: LatestUpdate[] = [
   },
   {
     title: "Marketplace Stats Refresh",
-    description: "Updated the public ClawHub tracker to 59,819 downloads across 53 public skills on 2026-12-16 and refreshed the Chrome Web Store snapshot to 504 visible reported users across 10 observed public listings / 8 displayed rows from 2026-12-16.",
+    description: "Updated the public ClawHub tracker to 59,949 downloads across 53 public skills on 2026-12-16 and refreshed the Chrome Web Store snapshot to 502 visible reported users across 10 observed public listings / 8 displayed rows from 2026-12-16.",
     links: [
       { text: "Open ClawHub tracker", url: "https://zack-dev-cm.github.io/#clawhub" },
       { text: "Open Chrome Web Store tracker", url: "https://zack-dev-cm.github.io/#chrome-stats" }
@@ -2623,7 +2623,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "OpenClaw Skills", "Python", "PyTorch", "Computer Vision", "Google Colab", "Kaggle", "MLOps", "Release Engineering"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "3,220 total", context: "public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent)" },
+      { label: "ClawHub downloads", value: "3,228 total", context: "public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent)" },
       { label: "Published versions", value: "24 total", context: "public ClawHub listings, 2026-12-16 (data-science-cv-repro-lab + sota-agent)" },
       { label: "Live packages", value: "2", context: "data-science-cv-repro-lab + sota-agent" },
       { label: "Execution surfaces", value: "3", context: "semantic, runtime, and product-surface promotion gates" },
@@ -2720,7 +2720,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "GitHub CLI", "Python", "Release Engineering", "OpenClaw Skills"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,448", context: "public ClawHub listing, 2026-12-16 (github-clawhub-launcher)" },
+      { label: "ClawHub downloads", value: "1,451", context: "public ClawHub listing, 2026-12-16 (github-clawhub-launcher)" },
       { label: "Published versions", value: "9", context: "public ClawHub listing, 2026-12-16 (github-clawhub-launcher)" },
       { label: "Public release", value: "v1.0.7", context: "GitHub release, 2026-05-14" },
       { label: "Bundled scripts", value: "4", context: "manifest, check, notes, commands" },
@@ -2751,7 +2751,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "Browser QA", "OpenClaw Skills", "Release Engineering"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,215", context: "public ClawHub listing, 2026-12-16 (browser-proof)" },
+      { label: "ClawHub downloads", value: "1,216", context: "public ClawHub listing, 2026-12-16 (browser-proof)" },
       { label: "Published versions", value: "6", context: "public ClawHub listing, 2026-12-16 (browser-proof)" },
       { label: "Public release", value: "v1.0.2", context: "GitHub + ClawHub" },
       { label: "Bundled scripts", value: "4", context: "init, append, check, render" },
@@ -2781,7 +2781,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "Release Engineering", "OpenClaw Skills", "GitHub"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,150", context: "public ClawHub listing, 2026-12-16 (public-surface-review)" },
+      { label: "ClawHub downloads", value: "1,153", context: "public ClawHub listing, 2026-12-16 (public-surface-review)" },
       { label: "Published versions", value: "6", context: "public ClawHub listing, 2026-12-16 (public-surface-review)" },
       { label: "Public release", value: "v1.0.2", context: "GitHub + ClawHub" },
       { label: "Bundled scripts", value: "4", context: "leaks, surface, copy score, report" },
@@ -2817,7 +2817,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "YouTube Studio", "OpenClaw", "Midjourney", "Suno", "GitHub Actions"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,318", context: "public ClawHub listing, 2026-12-16 (youtube-creator-ops)" },
+      { label: "ClawHub downloads", value: "1,322", context: "public ClawHub listing, 2026-12-16 (youtube-creator-ops)" },
       { label: "Published versions", value: "13", context: "public ClawHub listing, 2026-12-16 (youtube-creator-ops)" },
       { label: "Public release", value: "v1.1.3", context: "GitHub + ClawHub" },
       { label: "Platform", value: "YouTube Studio", context: "browser-based publish flow" },
@@ -2848,7 +2848,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "Privacy", "Redaction", "OpenClaw Skills", "Release Engineering"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,213", context: "public ClawHub listing, 2026-12-16 (artifact-redactor)" },
+      { label: "ClawHub downloads", value: "1,214", context: "public ClawHub listing, 2026-12-16 (artifact-redactor)" },
       { label: "Published versions", value: "8", context: "public ClawHub listing, 2026-12-16 (artifact-redactor)" },
       { label: "Public release", value: "v1.0.5", context: "GitHub + ClawHub" },
       { label: "Bundled scripts", value: "4", context: "scan, redact, check, report" },
@@ -2883,7 +2883,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "python-pptx", "OpenClaw Skills", "PPTX", "Release Engineering"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,267", context: "public ClawHub listing, 2026-12-16 (artifact-deck)" },
+      { label: "ClawHub downloads", value: "1,269", context: "public ClawHub listing, 2026-12-16 (artifact-deck)" },
       { label: "Published versions", value: "7", context: "public ClawHub listing, 2026-12-16 (artifact-deck)" },
       { label: "Public release", value: "v1.0.3", context: "GitHub + ClawHub" },
       { label: "Bundled scripts", value: "4", context: "init, check, build, render" },
@@ -2920,10 +2920,10 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["Python", "CLI", "GitHub API", "ClawHub Convex", "JSON Snapshots", "Markdown Reports", "Open-source Analytics"],
     benchmarks: [
-      { label: "Tracked ClawHub downloads", value: "59,819", context: "public ClawHub owner profile, 2026-12-16 across 53 skills" },
+      { label: "Tracked ClawHub downloads", value: "59,949", context: "public ClawHub owner profile, 2026-12-16 across 53 skills" },
       { label: "Tracked public skills", value: "53", context: "53 rows from live ClawHub publisher profile and paginated published-skill query, 2026-12-16" },
-      { label: "CV Repro Lab downloads", value: "3,220 total", context: "1,767 data-science-cv-repro-lab + 1,453 sota-agent, 2026-12-16" },
-      { label: "Strongest skill", value: "3,632 downloads", context: "gstack-review-stack public listing, 2026-12-16" },
+      { label: "CV Repro Lab downloads", value: "3,228 total", context: "1,772 data-science-cv-repro-lab + 1,456 sota-agent, 2026-12-16" },
+      { label: "Strongest skill", value: "3,634 downloads", context: "gstack-review-stack public listing, 2026-12-16" },
       { label: "Report outputs", value: "3", context: "text, JSON, Markdown" },
       { label: "Projection horizon", value: "30 days", context: "pace and peer-conversion upside scenarios" }
     ],
@@ -3052,7 +3052,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["OpenClaw", "ClawHub", "Google Drive", "Language Learning", "Markdown", "Release Engineering"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,176", context: "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)" },
+      { label: "ClawHub downloads", value: "1,177", context: "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)" },
       { label: "Published versions", value: "7", context: "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)" },
       { label: "ClawHub stars", value: "1", context: "public ClawHub listing, 2026-12-16 (openclaw-agent-chinese-laoshi)" },
       { label: "Clean release", value: "1.0.9", context: "public README release marker" },
@@ -3237,7 +3237,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "Chrome Web Store", "Playwright", "Release Engineering", "Security Review"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,523", context: "public ClawHub listing, 2026-12-16 (openclaw-cws-publisher)" },
+      { label: "ClawHub downloads", value: "1,524", context: "public ClawHub listing, 2026-12-16 (openclaw-cws-publisher)" },
       { label: "Published versions", value: "14", context: "public ClawHub listing, 2026-12-16 (openclaw-cws-publisher)" },
       { label: "Release checks", value: "7", context: "ZIP, listing, leaks, E2E, design, Chrome Stable, competitors" }
     ],
@@ -3565,7 +3565,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     techStack: ["Chrome Extension", "Manifest V3", "React", "TypeScript", "SourcePack", "Playwright", "Chrome Web Store"],
     benchmarks: [
       { label: "Observed publisher listings", value: "10", context: "public publisher search page, 2026-12-16" },
-      { label: "Reported snapshot users", value: "504", context: "8 detail pages with visible counts from the observed publisher search, 2026-12-16" },
+      { label: "Reported snapshot users", value: "502", context: "8 detail pages with visible counts from the observed publisher search, 2026-12-16" },
       { label: "Average rating", value: "4.40", context: "5 reported Chrome Web Store ratings, 2026-12-16" },
       { label: "Visible SourcePack products", value: "4", context: "Web2CSV, Video2Source, SourcePack Hub, ChatArchive in public publisher results, 2026-06-15" }
     ],
@@ -4049,7 +4049,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Codex Skills", "Research QA", "Citation Review", "Markdown", "Release Engineering"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,045", context: "public ClawHub listing, 2026-12-16 (research-claim-ledger)" },
+      { label: "ClawHub downloads", value: "1,048", context: "public ClawHub listing, 2026-12-16 (research-claim-ledger)" },
       { label: "Published versions", value: "1", context: "public ClawHub listing, 2026-12-16 (research-claim-ledger)" },
       { label: "Verdict labels", value: "9", context: "supported, weakly-supported, overclaimed, wrong-source, missing-locator, stale-source, inaccessible, unsupported, needs-human-review" },
       { label: "Release posture", value: "instruction-only", context: "SKILL.md and agent config first release; scripts deferred until example ledgers validate the workflow" }
@@ -4082,7 +4082,7 @@ Operations Layer (Console, Alerts, Runbooks)`
     ],
     techStack: ["ClawHub", "Python", "OpenClaw Skills"],
     benchmarks: [
-      { label: "ClawHub downloads", value: "1,263", context: "public ClawHub listing, 2026-12-16 (hh-openclaw-agent)" },
+      { label: "ClawHub downloads", value: "1,266", context: "public ClawHub listing, 2026-12-16 (hh-openclaw-agent)" },
       { label: "Published versions", value: "8", context: "public ClawHub listing, 2026-12-16 (hh-openclaw-agent)" },
       { label: "Public release", value: "v1.0.5", context: "GitHub + ClawHub" },
       { label: "Public posture", value: "name-only", context: "portfolio copy intentionally keeps only the skill name" }

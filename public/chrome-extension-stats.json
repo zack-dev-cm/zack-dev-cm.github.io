@@ -5,13 +5,13 @@
   "sourceName": "Chrome Web Store public publisher search and detail pages",
   "sourceUrl": "https://chromewebstore.google.com/search/kaisenaiko?hl=en",
   "totalPublished": 10,
-  "totalUsers": 504,
-  "averageUsersPerExtension": 63,
+  "totalUsers": 502,
+  "averageUsersPerExtension": 62.8,
   "averageRating": 4.4,
   "ratingCount": 5,
   "notes": [
     "The public publisher search showed 10 listings on 2026-12-16; this is the observed search page, not a complete developer-dashboard total. 8 detail pages exposed visible user counts.",
-    "Chrome Web Store detail pages showed 504 explicitly reported users across 8 measured rows, 63.0 reported users per measured row, and 4.40 average rating from 5 reported ratings on 2026-12-16.",
+    "Chrome Web Store detail pages showed 502 explicitly reported users across 8 measured rows, 62.8 reported users per measured row, and 4.40 average rating from 5 reported ratings on 2026-12-16.",
     "Only listings observed in the current publisher search with a visible detail-page count appear in this snapshot. Missing counts and unavailable pages are omitted; cached numbers are not added to current totals. Chrome-Stats links are secondary references."
   ],
   "extensions": [
@@ -19,7 +19,7 @@
       "description": "Seamlessly jump, refine, and sync prompts across AI chat tools.",
       "id": "jnoonpeekddinkiecaonhocaflcgbhap",
       "name": "AI Chat Navigator",
-      "users": 133,
+      "users": 129,
       "usersSource": "Chrome Web Store detail page",
       "createdAt": "2025-07-20",
       "permissions": [
@@ -39,7 +39,7 @@
       "description": "Applies reversible web-era visual filters and optional Internet Archive shortcuts to the current tab.",
       "id": "dejokbjghdjlhhlddflgolheejdmbgea",
       "name": "Tab Time Machine",
-      "users": 150,
+      "users": 153,
       "usersSource": "Chrome Web Store detail page",
       "createdAt": "2026-05-30",
       "chromeStatsUrl": "https://chrome-stats.com/d/dejokbjghdjlhhlddflgolheejdmbgea",
@@ -101,18 +101,18 @@
       "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/web2csv-table-list-extrac/egjcdmlfdnkpgkmffkhfdooacmglnjbc?hl=en",
       "users": 4,
       "usersSource": "Chrome Web Store detail page",
+      "dataIngestedAt": "2026-12-16",
       "rating": 0,
       "version": "0.1.0",
-      "lastUpdated": "2026-05-02",
+      "lastUpdated": "2026-05-03",
       "category": "Tools",
-      "sizeKb": 65.47,
-      "dataIngestedAt": "2026-12-16"
+      "sizeKb": 65.47
     },
     {
       "description": "Summarizes GitHub repository structure and README context for faster code review.",
       "id": "ccikgbjalcbokaalidnfcjhhbhjoljfm",
       "name": "GitHub Repo Summarizer",
-      "users": 202,
+      "users": 201,
       "usersSource": "Chrome Web Store detail page",
       "createdAt": "2025-06-21",
       "permissions": [
@@ -142,7 +142,7 @@
       "dataIngestedAt": "2026-12-16",
       "rating": 0,
       "version": "0.1.0",
-      "lastUpdated": "2026-05-02",
+      "lastUpdated": "2026-05-03",
       "category": "Workflow & Planning",
       "sizeKb": 65.36
     }

@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "lastSyncedAt": "2026-12-16T03:02:07.212Z",
+  "lastSyncedAt": "2026-12-16T18:09:39.694Z",
   "review": {
     "status": "PASS",
     "checkedAt": "2026-12-16",
-    "syncedAt": "2026-12-16T03:02:07.212Z",
+    "syncedAt": "2026-12-16T18:09:39.694Z",
     "gateVersion": 2,
     "gates": [
       "public-github-api-only",
@@ -634,7 +634,7 @@
         },
         {
           "label": "ClawHub downloads",
-          "value": "961",
+          "value": "963",
           "context": "public ClawHub listing, 2026-12-16"
         },
         {
