@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2026-09-05",
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-27",
   "entity": {
     "name": "Zakhar Pashkin",
     "role": "Senior ML Engineer",
@@ -4763,29 +4763,25 @@
     },
     {
       "id": 30,
-      "title": "Olfactory Ultrasound Coach (Web + Telegram Mini App)",
-      "url": "https://zack-dev-cm.github.io/projects/olfactory-ultrasound-coach-web-telegram-mini-app/",
-      "markdownUrl": "https://zack-dev-cm.github.io/projects/olfactory-ultrasound-coach-web-telegram-mini-app.md",
-      "summary": "Mini app + Web Audio coach that mirrors the olfactory tFUS presets with placement guide and safety rails.",
+      "title": "Olfactory Web Audio",
+      "url": "https://zack-dev-cm.github.io/projects/olfactory-web-audio/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/olfactory-web-audio.md",
+      "summary": "A Web Audio prototype with four presets, adjustable pulse timing and stereo pan.",
       "kind": "case-study",
       "tags": [],
       "aliases": [],
       "techStack": [
         "React",
+        "TypeScript",
         "Vite",
         "Web Audio API",
-        "Telegram Bot API",
-        "Cloud Run"
+        "Telegram Bot API"
       ],
       "benchmarks": [],
       "links": [
         {
-          "label": "Open Telegram Mini App",
-          "url": "https://t.me/olfacto_bot/app"
-        },
-        {
-          "label": "Reference writeup",
-          "url": "https://writetobrain.com/olfactory"
+          "label": "Source on GitHub",
+          "url": "https://github.com/zack-dev-cm/olfactory-web"
         }
       ]
     },

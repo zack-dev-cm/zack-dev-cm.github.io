@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olfactory Web Audio | Zakhar Pashkin Case Study</title>
+    <meta name="description" content="A Web Audio prototype with four presets, adjustable pulse timing and stereo pan. Zakhar Pashkin case study." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://zack-dev-cm.github.io/projects/olfactory-web-audio/" />
+    <link rel="alternate" type="text/markdown" href="https://zack-dev-cm.github.io/projects/olfactory-web-audio.md" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Olfactory Web Audio" />
+    <meta property="og:description" content="A Web Audio prototype with four presets, adjustable pulse timing and stereo pan." />
+    <meta property="og:url" content="https://zack-dev-cm.github.io/projects/olfactory-web-audio/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Olfactory Web Audio" />
+    <meta name="twitter:description" content="A Web Audio prototype with four presets, adjustable pulse timing and stereo pan." />
+    <meta property="og:image" content="https://zack-dev-cm.github.io/docs/images/olfactory-web-audio.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:alt" content="Web Audio presets, six adjustment sliders and a diagram of the gain over six pulses" />
+    <meta name="twitter:image" content="https://zack-dev-cm.github.io/docs/images/olfactory-web-audio.jpg" />
+    <meta name="twitter:image:alt" content="Web Audio presets, six adjustment sliders and a diagram of the gain over six pulses" />
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "@id": "https://zack-dev-cm.github.io/projects/olfactory-web-audio/#case-study",
+      "headline": "Olfactory Web Audio",
+      "name": "Olfactory Web Audio",
+      "description": "A Web Audio prototype with four presets, adjustable pulse timing and stereo pan.",
+      "url": "https://zack-dev-cm.github.io/projects/olfactory-web-audio/",
+      "mainEntityOfPage": "https://zack-dev-cm.github.io/projects/olfactory-web-audio/",
+      "author": {
+            "@type": "Person",
+            "name": "Zakhar Pashkin",
+            "url": "https://zack-dev-cm.github.io"
+      },
+      "creator": {
+            "@type": "Person",
+            "name": "Zakhar Pashkin",
+            "url": "https://zack-dev-cm.github.io"
+      },
+      "genre": "case-study",
+      "keywords": "React, TypeScript, Vite, Web Audio API, Telegram Bot API",
+      "image": "https://zack-dev-cm.github.io/docs/images/olfactory-web-audio.jpg",
+      "isAccessibleForFree": true,
+      "about": [
+            {
+                  "@type": "Thing",
+                  "name": "React"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "TypeScript"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Vite"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Web Audio API"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Telegram Bot API"
+            }
+      ],
+      "workExample": [
+            {
+                  "@type": "CreativeWork",
+                  "name": "Source on GitHub",
+                  "url": "https://github.com/zack-dev-cm/olfactory-web"
+            }
+      ]
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/docs/case-studies.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#case-content">Skip to case study</a>
+    <div class="case-header-wrap">
+      <header class="case-header">
+        <a class="case-brand" href="https://zack-dev-cm.github.io/" aria-label="Zakhar Pashkin portfolio"><strong>zp<span>.</span></strong><span>Zakhar Pashkin</span></a>
+        <nav aria-label="Portfolio navigation"><a href="https://zack-dev-cm.github.io/#featured">Work</a><a href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf">Resume</a><a href="mailto:kaisenaiko@gmail.com">Contact ↗</a></nav>
+      </header>
+    </div>
+    <main id="case-content">
+      <a class="back" href="https://zack-dev-cm.github.io/#featured">← Selected work</a>
+      <article>
+        <header class="hero">
+          <p class="eyebrow">Portfolio project</p>
+          <h1>Olfactory Web Audio</h1>
+          <p class="lede">A Web Audio prototype with four presets, adjustable pulse timing and stereo pan.</p>
+          <figure><a class="figure-link" href="/docs/images/olfactory-web-audio.jpg" aria-label="Open full-size figure 1: Web Audio presets, six adjustment sliders and a diagram of the gain over six pulses"><img class="visual" src="/docs/images/olfactory-web-audio.jpg" alt="Web Audio presets, six adjustment sliders and a diagram of the gain over six pulses" loading="eager" decoding="async" /><span class="image-action" aria-hidden="true">Open full size ↗</span></a></figure>
+        </header>
+        <section>
+          <h2>Overview</h2>
+          <p>I built a browser interface for comparing audio settings. The diagram shows how gain rises and resets over six pulses, so you can inspect a setting before starting audio. I also fixed a race where a delayed browser response could start a tone after Stop. The prototype does not measure acoustic exposure or establish a sensory effect.</p>
+        </section>
+
+
+        <section>
+          <h2>What It Covers</h2>
+          <ul>
+        <li>Four presets with a gain diagram that follows the controls</li>
+        <li>Stop cancels pending starts as well as active sessions</li>
+        <li>An in-memory log keeps the latest eight feedback entries until reload</li>
+        <li>An optional Telegram bot opens the web interface</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Stack And Topics</h2>
+          <ul class="stack">
+        <li>React</li>
+        <li>TypeScript</li>
+        <li>Vite</li>
+        <li>Web Audio API</li>
+        <li>Telegram Bot API</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>References</h2>
+          <ul>
+        <li><a href="https://github.com/zack-dev-cm/olfactory-web">Source on GitHub</a></li>
+            <li><a href="https://zack-dev-cm.github.io/projects/olfactory-web-audio.md">Plain-text case study</a></li>
+          </ul>
+        </section>
+        <p class="footer"><a href="https://zack-dev-cm.github.io/#featured">More selected work</a><a href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf">Download resume</a><a href="mailto:kaisenaiko@gmail.com">Contact Zakhar ↗</a></p>
+      </article>
+    </main>
+  </body>
+</html>

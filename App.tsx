@@ -717,12 +717,14 @@ const App: React.FC = () => {
       setSelectedProject(null);
     }
 
-    if (latestSlug && latestBySlug.has(latestSlug)) {
-      setActiveLatestSlug(latestSlug);
-    } else {
-      setActiveLatestSlug(null);
-    }
-  }, [projectBySlug, latestBySlug]);
+    // An update shared under its former project title should still expand.
+    const linkedProject = latestSlug ? projectBySlug.get(latestSlug) : undefined;
+    const update = latestSlug && (latestBySlug.get(latestSlug) ??
+      (linkedProject?.legacySlugs?.includes(latestSlug)
+        ? mergedLatestUpdates.find((item) => item.projectId === linkedProject.id)
+        : undefined));
+    setActiveLatestSlug(update ? getLatestSlug(update) : null);
+  }, [projectBySlug, latestBySlug, mergedLatestUpdates]);
 
   useEffect(() => {
     syncFromUrl();

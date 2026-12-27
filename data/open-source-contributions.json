@@ -363,7 +363,7 @@
       "project": "Nempy",
       "logo": "images/contributions/unsw.png",
       "logoSource": "https://github.com/UNSW-CEEM.png?size=96",
-      "benefit": "Proposed corrections to battery dispatch inputs and Linux solver compatibility.",
+      "benefit": "Proposed a battery ramp fix and four tests for Basslink loss sharing. Tested the upstream Linux solver fix on Python 3.9 and 3.12.",
       "account": "zack-dev-cm",
       "pullRequests": [
         {
@@ -377,6 +377,13 @@
           "url": "https://github.com/UNSW-CEEM/nempy/pull/44",
           "number": 44,
           "title": "Prevent bundled CBC crashes with CFFI 2.x on Linux",
+          "status": "closed",
+          "mergedAt": null
+        },
+        {
+          "url": "https://github.com/UNSW-CEEM/nempy/pull/50",
+          "number": 50,
+          "title": "Test Basslink loss sharing for market and regulated links",
           "status": "open",
           "mergedAt": null
         }

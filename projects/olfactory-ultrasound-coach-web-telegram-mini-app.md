@@ -1,31 +1,31 @@
-# Olfactory Ultrasound Coach (Web + Telegram Mini App)
+# Olfactory Web Audio
 
-> Mini app + Web Audio coach that mirrors the olfactory tFUS presets with placement guide and safety rails.
+> Legacy project URL kept for compatibility. Use the canonical project link below.
+
+> A Web Audio prototype with four presets, adjustable pulse timing and stereo pan.
 
 ## Summary
-Telegram mini app plus web placement coach for the olfactory tFUS pilot. Ships the doc's 1200 Hz pulse trains on an 18 - 20 kHz carrier, placement walk-through (50 - 55 deg tilt, +/-2 - 4 mm steer), gain/duty/session caps, logging, and the reference illustration for quick setup.
+I built a browser interface for comparing audio settings. The diagram shows how gain rises and resets over six pulses, so you can inspect a setting before starting audio. I also fixed a race where a delayed browser response could start a tone after Stop. The prototype does not measure acoustic exposure or establish a sensory effect.
 
 ## Project Figures
 
-![Olfactory placement guide](https://zack-dev-cm.github.io/docs/images/olfactory-guide.jpg)
-
-![Olfactory ultrasound web app](https://zack-dev-cm.github.io/docs/images/olfactory.png)
+![Web Audio presets, six adjustment sliders and a diagram of the gain over six pulses](https://zack-dev-cm.github.io/docs/images/olfactory-web-audio.jpg)
 
 ## Project Link
-https://zack-dev-cm.github.io/projects/olfactory-ultrasound-coach-web-telegram-mini-app.md
+https://zack-dev-cm.github.io/projects/olfactory-web-audio.md
 
 ## Key Features
-- Preset pulse trains for the four reported scent sensations
-- Placement guide with tilt/steer coaching and safety caps
-- Telegram bot that opens the mini app + reference guide
+- Four presets with a gain diagram that follows the controls
+- Stop cancels pending starts as well as active sessions
+- An in-memory log keeps the latest eight feedback entries until reload
+- An optional Telegram bot opens the web interface
 
 ## Tech Stack
 - React
+- TypeScript
 - Vite
 - Web Audio API
 - Telegram Bot API
-- Cloud Run
 
 ## Links
-- [Open Telegram Mini App](https://t.me/olfacto_bot/app)
-- [Reference writeup](https://writetobrain.com/olfactory)
+- [Source on GitHub](https://github.com/zack-dev-cm/olfactory-web)

@@ -1279,6 +1279,44 @@ test('project dialog contains keyboard focus and restores its opener', async ({ 
   await expect(opener).toBeFocused();
 });
 
+test('Web Audio bookmarks stay separate from the device console', async ({ page }) => {
+  const legacy = 'olfactory-ultrasound-coach-web-telegram-mini-app';
+  const audio = 'olfactory-web-audio';
+  const device = 'zack-dev-cm-olfactory-web';
+  // The project is durable, but its update can age out of the rolling feed.
+  await page.route('**/portfolio-updates.json', async (route) => {
+    const response = await route.fetch();
+    const feed = await response.json();
+    const item = feed.projects.find((project: { id: number }) => project.id === 1110077218);
+    expect(item).toBeTruthy();
+    await route.fulfill({ response, json: { ...feed, latestUpdates: [item] } });
+  });
+  for (const [bookmark, slug, title, detail] of [
+    [legacy, audio, 'Olfactory Web Audio', 'six pulses'],
+    [audio, audio, 'Olfactory Web Audio', 'six pulses'],
+    [device, device, 'Olfactory Web', 'Codex Device'],
+  ]) {
+    await page.goto(`/?latest=${bookmark}`, { waitUntil: 'domcontentloaded' });
+    // Wait for the distinct synced device record before checking a curated card.
+    await page.getByRole('button', { name: 'Browse all updates' }).click();
+    await expect(page.locator(`[data-latest-slug="${device}"] .latest-card__title`)).toHaveText('Olfactory Web');
+    await expect(page.locator(`[data-latest-slug="${audio}"]`)).toHaveCount(1);
+    const active = page.locator('.latest-card.is-active');
+    await expect(active).toHaveAttribute('data-latest-slug', slug);
+    await expect(active.locator('.latest-card__title')).toHaveText(title);
+    await expect(active.locator('.latest-card__detail')).toBeVisible();
+    await expect(active.locator('.latest-card__detail')).toContainText(detail);
+  }
+  await page.goto(`/?project=${legacy}`, { waitUntil: 'domcontentloaded' });
+  await expect(page).toHaveURL(/\/projects\/olfactory-web-audio\/$/);
+  const modal = page.getByRole('dialog');
+  await expect(modal.getByRole('heading', { name: 'Olfactory Web Audio', exact: true })).toBeVisible();
+  await expect(modal.locator('a[href="https://github.com/zack-dev-cm/olfactory-web"]').first()).toBeVisible();
+  await page.goto('/?project=zack-dev-cm-olfactory-web', { waitUntil: 'domcontentloaded' });
+  await expect(page).toHaveURL(/\/projects\/olfactory-web\/$/);
+  await expect(modal.getByRole('heading', { name: 'Olfactory Web', exact: true })).toBeVisible();
+});
+
 test('project deep links open and close cleanly', async ({ page }) => {
   test.setTimeout(60_000);
   await page.goto('/?project=session-rescue', { waitUntil: 'domcontentloaded' });

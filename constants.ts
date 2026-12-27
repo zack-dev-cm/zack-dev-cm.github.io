@@ -1309,9 +1309,9 @@ export const LATEST_UPDATES: LatestUpdate[] = [
     projectId: 32
   },
   {
-    title: "Olfactory Ultrasound Coach (web + Telegram mini app)",
-    description: "Telegram mini app and Web Audio placement coach mirroring the 1200 Hz pulse trains, placement guide, and safety caps from the olfactory tFUS writeup.",
-    links: [{ text: "Open Mini App", url: "https://t.me/olfacto_bot/app" }],
+    title: "Olfactory Web Audio",
+    description: "A browser prototype for comparing pulse timing and stereo pan. The gain diagram updates without playing audio.",
+    links: [{ text: "View project", url: "https://zack-dev-cm.github.io/projects/olfactory-web-audio/" }],
     projectId: 30
   },
   {
@@ -2237,24 +2237,25 @@ Operations Layer (Console, Alerts, Runbooks)`
   },
   {
     id: 30,
-    title: "Olfactory Ultrasound Coach (Web + Telegram Mini App)",
-    description: "Mini app + Web Audio coach that mirrors the olfactory tFUS presets with placement guide and safety rails.",
-    longDescription: "Telegram mini app plus web placement coach for the olfactory tFUS pilot. Ships the doc’s 1200 Hz pulse trains on an 18–20 kHz carrier, placement walk-through (50–55° tilt, ±2–4 mm steer), gain/duty/session caps, logging, and the reference illustration for quick setup.",
+    title: "Olfactory Web Audio",
+    routeSlug: "olfactory-web-audio",
+    legacySlugs: ["olfactory-ultrasound-coach-web-telegram-mini-app"],
+    description: "A Web Audio prototype with four presets, adjustable pulse timing and stereo pan.",
+    longDescription: "I built a browser interface for comparing audio settings. The diagram shows how gain rises and resets over six pulses, so you can inspect a setting before starting audio. I also fixed a race where a delayed browser response could start a tone after Stop. The prototype does not measure acoustic exposure or establish a sensory effect.",
     keyFeatures: [
-      "Preset pulse trains for the four reported scent sensations",
-      "Placement guide with tilt/steer coaching and safety caps",
-      "Telegram bot that opens the mini app + reference guide"
+      "Four presets with a gain diagram that follows the controls",
+      "Stop cancels pending starts as well as active sessions",
+      "An in-memory log keeps the latest eight feedback entries until reload",
+      "An optional Telegram bot opens the web interface"
     ],
-    techStack: ["React", "Vite", "Web Audio API", "Telegram Bot API", "Cloud Run"],
+    techStack: ["React", "TypeScript", "Vite", "Web Audio API", "Telegram Bot API"],
     links: [
-      { text: "Open Telegram Mini App", url: "https://t.me/olfacto_bot/app" },
-      { text: "Reference writeup", url: "https://writetobrain.com/olfactory" }
+      { text: "Source on GitHub", url: "https://github.com/zack-dev-cm/olfactory-web" }
     ],
     images: [
-      { url: `${LOCAL_IMG_BASE}/olfactory-guide.jpg`, alt: "Olfactory placement guide" },
-      { url: `${LOCAL_IMG_BASE}/olfactory.png`, alt: "Olfactory ultrasound web app" }
+      { url: `${LOCAL_IMG_BASE}/olfactory-web-audio.jpg`, alt: "Web Audio presets, six adjustment sliders and a diagram of the gain over six pulses" }
     ],
-    thumbnail: `${LOCAL_IMG_BASE}/olfactory-guide.jpg`
+    thumbnail: `${LOCAL_IMG_BASE}/olfactory-web-audio.jpg`
   },
   {
     id: 31,
