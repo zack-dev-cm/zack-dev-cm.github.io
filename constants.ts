@@ -1344,15 +1344,15 @@ export const PROJECTS: Project[] = [
     title: "WatchLens",
     projectKind: "research",
     createdAt: "2026-12-28",
-    aliases: ["Watch Lens", "attention research", "attention study", "visual attention", "auditory attention", "viewer attention", "visual and audio cues", "emotion recognition research"],
+    aliases: ["Watch Lens", "attention research", "attention study", "visual attention", "auditory attention", "crossmodal attention", "visual and audio cues", "emotion recognition research"],
     surfaceTags: ["mobile", "computer-vision"],
     searchProfile: { evidence: "implementation", capabilities: ["attention research", "visual cues", "audio cues", "gaze estimation", "facial expression analysis", "breathing cues", "multimodal analysis"] },
     description: "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
-    longDescription: "A price changes on screen just as a voice announces a discount. Which cue did the participant notice first? WatchLens puts both events and the participant's reactions on one timeline. A researcher can revisit that moment with them and ask whether it influenced their interest in buying.",
+    longDescription: "Does a warning tone change how soon people look toward a flash of light? In one study design, participants look at a central cross. A dot flashes to the left or right. On half the trials, a tone sounds just before the flash. WatchLens places the cues and gaze estimates on one timeline so researchers can compare gaze shifts with and without the tone.",
     caseStudySections: [
       {
         title: "Breathing and emotion recognition",
-        body: "WatchLens flags movements such as a blink, a raised brow or a lift at the corner of the mouth. Researchers can listen for possible breathing sounds on a separate microphone track and check for background noise. In emotion recognition studies, participants describe what they felt so researchers can compare those accounts with the observed cues."
+        body: "In a second study design, participants hear a series of identical tones with an occasional change in pitch. WatchLens flags blinks and brow movements. Researchers can listen for possible breathing sounds on a separate microphone track. To study emotion recognition, they compare responses to familiar and unexpected tones with participants' own ratings of surprise."
       },
       {
         title: "WatchLens 0.7 on Android and Mac",
@@ -1368,8 +1368,8 @@ export const PROJECTS: Project[] = [
     links: [],
     images: [{
       url: `${LOCAL_IMG_BASE}/watchlens-preview.png`,
-      alt: "WatchLens study example with a price change, a spoken offer and a shift in gaze",
-      caption: "An example attention study pairs a visual price change with a spoken offer and asks which cue the participant noticed first."
+      alt: "WatchLens attention study showing a warning tone, a flash of light and a shift in gaze",
+      caption: "Researchers can compare the time from the flash to the first observed gaze shift on trials with and without a warning tone."
     }],
     thumbnail: `${LOCAL_IMG_BASE}/watchlens-preview.png`
   },

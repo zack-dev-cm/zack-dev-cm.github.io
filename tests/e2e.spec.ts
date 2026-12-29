@@ -656,6 +656,11 @@ test('attention research and vehicle diagnostics open from search and recent wor
     await expect(dialog.getByRole('heading', { name: title, exact: true })).toBeVisible();
     const sections = await dialog.locator('.case-study-section h3').allTextContents();
     expect(sections.slice(0, 2)).toEqual([introduction, release]);
+    if (title === 'WatchLens') {
+      await expect(dialog).toContainText('with and without the tone');
+      await expect(dialog).toContainText('change in pitch');
+      await expect(dialog).toContainText('ratings of surprise');
+    }
     await expect(dialog.locator('a[href*="github.com/"], a[href*=".apk"], a[href*="drive.google.com/"]')).toHaveCount(0);
     await dialog.getByRole('button', { name: 'Close project details' }).click();
     await expect(dialog).toBeHidden();

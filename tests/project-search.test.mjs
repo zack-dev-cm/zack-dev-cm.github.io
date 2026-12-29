@@ -24,6 +24,7 @@ test('specific names and aliases remain precise across case, spacing and punctua
     ['Fast OCR', 70], ['FastOCR', 70],
     ['AutoToloka', 12], ['Auto Toloka', 12],
     ['WatchLens', 87], ['watch lens', 87], ['attention study', 87], ['visual attention', 87],
+    ['crossmodal attention', 87], ['warning tone', 87], ['gaze shifts', 87],
     ['IdleLens', 86], ['idle lens', 86], ['car diagnostics', 86], ['vehicle diagnostics', 86],
     ['engine noise', 86], ['exhaust sound', 86], ['OBD2', 86],
   ]) {
