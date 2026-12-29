@@ -1,38 +1,37 @@
 # WatchLens
 
-> WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.
+> WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.
 
 ## Summary
-WatchLens puts the screen recording, playback audio and the viewer's notes on one timeline. A researcher can revisit a moment with the viewer and ask what they noticed in the picture, speech or music.
+A price changes on screen just as a voice announces a discount. Which cue did the participant notice first? WatchLens puts both events and the participant's reactions on one timeline. A researcher can revisit that moment with them and ask whether it influenced their interest in buying.
 
-## What caught the viewer's attention?
-Imagine a product demo where the price appears just as a voice mentions a discount. The viewer replays the clip. A researcher can ask which cue stood out and whether it affected their interest in buying. A replay alone cannot answer either question.
+## Breathing and emotion recognition
+WatchLens flags movements such as a blink, a raised brow or a lift at the corner of the mouth. Researchers can listen for possible breathing sounds on a separate microphone track and check for background noise. In emotion recognition studies, participants describe what they felt so researchers can compare those accounts with the observed cues.
 
 ## WatchLens 0.7 on Android and Mac
-I built this version for YouTube Shorts. The viewer starts a one- to three-minute session on Android and can include the front camera, microphone or phone motion. They review the recording on the phone and choose which tracks to share with a paired Mac.
+Participants choose which signals to record on their phone. A short calibration helps estimate where they look. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes.
 
-## Finding a swipe
-The Mac player flags vertical movement between frames. A camera pan can look like a swipe, so the reviewer can step through the surrounding frames and mark where the next clip actually starts.
+## What the participant shares
+The participant reviews the session on the phone and chooses which tracks to share. They can export an encrypted file or send the selected tracks to a paired Mac.
 
 ## Project Figures
 
-![WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check](https://zack-dev-cm.github.io/docs/images/watchlens-preview.png)
+![WatchLens study example with a price change, a spoken offer and a shift in gaze](https://zack-dev-cm.github.io/docs/images/watchlens-preview.png)
 
-The Android setup screen lets the viewer choose a session length and recording inputs before capture starts.
+An example attention study pairs a visual price change with a spoken offer and asks which cue the participant noticed first.
 
 ## Project Link
 https://zack-dev-cm.github.io/projects/watchlens.md
 
 ## Key Features
 - Visual and audio cues on a shared timeline
-- Viewer notes tied to playback
-- Viewer control over recording and sharing
+- Gaze estimates and changes in facial expression
+- Review of possible breathing sounds alongside participant notes
 
 ## Tech Stack
 - Android
-- Java
+- MediaPipe
 - OpenCV
 - Python
-- MediaPipe
-- FFmpeg
-- MediaProjection
+- Java
+- NumPy

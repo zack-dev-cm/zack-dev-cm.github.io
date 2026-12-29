@@ -636,20 +636,20 @@ test('docs route bootstraps without duplicate manifest probe', async ({ page }) 
   expect(duplicateManifestFailures).toEqual([]);
 });
 
-test('Android case studies open from search and recent work without private downloads', async ({ page }) => {
+test('attention research and vehicle diagnostics open from search and recent work', async ({ page }) => {
   await gotoPortfolio(page);
   await page.locator('#latest').getByRole('button', { name: 'Browse all updates' }).click();
   await openArchive(page);
-  for (const [query, title, introduction, release] of [
-    ['attention study', 'WatchLens', "What caught the viewer's attention?", 'WatchLens 0.7 on Android and Mac'],
-    ['car diagnostics', 'IdleLens', 'Adapting IdleLens to another car', 'IdleLens 1.17 on Android'],
+  for (const [query, title, focus, introduction, release] of [
+    ['attention study', 'WatchLens', 'visual and audio cues', 'Breathing and emotion recognition', 'WatchLens 0.7 on Android and Mac'],
+    ['exhaust sound', 'IdleLens', 'OBD-II', 'Listening to the engine and exhaust', 'IdleLens 1.17 on Android and Mac'],
   ]) {
     const route = `/projects/${title.toLowerCase()}/`;
     const update = page.locator('#latest').getByRole('link', { name: `Explore ${title}` });
     await expect(update).toHaveAttribute('href', `https://zack-dev-cm.github.io${route}`);
     await page.getByRole('searchbox', { name: 'Search projects', exact: true }).fill(query);
     const card = page.getByRole('link', { name: `Open project: ${title}`, exact: true });
-    await expect(card).toBeVisible();
+    await expect(card).toContainText(focus);
     expect(new URL((await card.getAttribute('href'))!).pathname).toBe(route);
     await card.click();
     const dialog = page.getByRole('dialog');

@@ -23,10 +23,17 @@ test('specific names and aliases remain precise across case, spacing and punctua
     ['calorio', 11], ['kalorio', 11], ['yourfit', 11],
     ['Fast OCR', 70], ['FastOCR', 70],
     ['AutoToloka', 12], ['Auto Toloka', 12],
-    ['WatchLens', 87], ['watch lens', 87], ['attention study', 87], ['viewer attention', 87],
+    ['WatchLens', 87], ['watch lens', 87], ['attention study', 87], ['visual attention', 87],
     ['IdleLens', 86], ['idle lens', 86], ['car diagnostics', 86], ['vehicle diagnostics', 86],
+    ['engine noise', 86], ['exhaust sound', 86], ['OBD2', 86],
   ]) {
     assert.deepEqual(ids(search(query)), [id], query);
+  }
+});
+
+test('engine sound searches lead with the diagnostic project', () => {
+  for (const query of ['engine sound', 'engine audio']) {
+    assert.equal(search(query)[0]?.id, 86, query);
   }
 });
 

@@ -853,14 +853,14 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
 export const LATEST_UPDATES: LatestUpdate[] = [
   {
     title: "WatchLens",
-    description: "Study which visual and audio cues catch a viewer's attention, from a scene change to a spoken offer.",
+    description: "Study how visual and audio cues draw attention by comparing gaze, facial expressions and what participants say they noticed.",
     links: [{ text: "Explore WatchLens", url: "https://zack-dev-cm.github.io/projects/watchlens/" }],
     projectId: 87,
     createdAt: "2026-12-28"
   },
   {
     title: "IdleLens",
-    description: "Match a symptom to readings from the car and review the saved report later.",
+    description: "Listen for changes in engine and exhaust sounds, then compare them with OBD-II readings.",
     links: [{ text: "Explore IdleLens", url: "https://zack-dev-cm.github.io/projects/idlelens/" }],
     projectId: 86,
     createdAt: "2026-12-21"
@@ -1344,32 +1344,32 @@ export const PROJECTS: Project[] = [
     title: "WatchLens",
     projectKind: "research",
     createdAt: "2026-12-28",
-    aliases: ["Watch Lens", "attention research", "attention study", "viewer attention", "Shorts viewing study", "video session recorder"],
+    aliases: ["Watch Lens", "attention research", "attention study", "visual attention", "auditory attention", "viewer attention", "visual and audio cues", "emotion recognition research"],
     surfaceTags: ["mobile", "computer-vision"],
-    searchProfile: { evidence: "implementation", capabilities: ["attention research", "visual cues", "audio cues", "Android screen recording", "video analysis", "swipe detection", "multimodal capture", "synchronized playback"] },
-    description: "WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.",
-    longDescription: "WatchLens puts the screen recording, playback audio and the viewer's notes on one timeline. A researcher can revisit a moment with the viewer and ask what they noticed in the picture, speech or music.",
+    searchProfile: { evidence: "implementation", capabilities: ["attention research", "visual cues", "audio cues", "gaze estimation", "facial expression analysis", "breathing cues", "multimodal analysis"] },
+    description: "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
+    longDescription: "A price changes on screen just as a voice announces a discount. Which cue did the participant notice first? WatchLens puts both events and the participant's reactions on one timeline. A researcher can revisit that moment with them and ask whether it influenced their interest in buying.",
     caseStudySections: [
       {
-        title: "What caught the viewer's attention?",
-        body: "Imagine a product demo where the price appears just as a voice mentions a discount. The viewer replays the clip. A researcher can ask which cue stood out and whether it affected their interest in buying. A replay alone cannot answer either question."
+        title: "Breathing and emotion recognition",
+        body: "WatchLens flags movements such as a blink, a raised brow or a lift at the corner of the mouth. Researchers can listen for possible breathing sounds on a separate microphone track and check for background noise. In emotion recognition studies, participants describe what they felt so researchers can compare those accounts with the observed cues."
       },
       {
         title: "WatchLens 0.7 on Android and Mac",
-        body: "I built this version for YouTube Shorts. The viewer starts a one- to three-minute session on Android and can include the front camera, microphone or phone motion. They review the recording on the phone and choose which tracks to share with a paired Mac."
+        body: "Participants choose which signals to record on their phone. A short calibration helps estimate where they look. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes."
       },
       {
-        title: "Finding a swipe",
-        body: "The Mac player flags vertical movement between frames. A camera pan can look like a swipe, so the reviewer can step through the surrounding frames and mark where the next clip actually starts."
+        title: "What the participant shares",
+        body: "The participant reviews the session on the phone and chooses which tracks to share. They can export an encrypted file or send the selected tracks to a paired Mac."
       }
     ],
-    keyFeatures: ["Visual and audio cues on a shared timeline", "Viewer notes tied to playback", "Viewer control over recording and sharing"],
-    techStack: ["Android", "Java", "OpenCV", "Python", "MediaPipe", "FFmpeg", "MediaProjection"],
+    keyFeatures: ["Visual and audio cues on a shared timeline", "Gaze estimates and changes in facial expression", "Review of possible breathing sounds alongside participant notes"],
+    techStack: ["Android", "MediaPipe", "OpenCV", "Python", "Java", "NumPy"],
     links: [],
     images: [{
       url: `${LOCAL_IMG_BASE}/watchlens-preview.png`,
-      alt: "WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check",
-      caption: "The Android setup screen lets the viewer choose a session length and recording inputs before capture starts."
+      alt: "WatchLens study example with a price change, a spoken offer and a shift in gaze",
+      caption: "An example attention study pairs a visual price change with a spoken offer and asks which cue the participant noticed first."
     }],
     thumbnail: `${LOCAL_IMG_BASE}/watchlens-preview.png`
   },
@@ -1378,32 +1378,32 @@ export const PROJECTS: Project[] = [
     title: "IdleLens",
     projectKind: "case-study",
     createdAt: "2026-12-21",
-    aliases: ["Idle Lens", "car diagnostics", "vehicle diagnostics", "car diagnostic app", "engine diagnostics", "OBD2", "OBD II"],
+    aliases: ["Idle Lens", "car diagnostics", "vehicle diagnostics", "car diagnostic app", "engine diagnostics", "engine sound", "exhaust sound", "engine noise", "OBD2", "OBD II"],
     surfaceTags: ["mobile"],
-    searchProfile: { evidence: "implementation", capabilities: ["vehicle diagnostics", "Bluetooth Low Energy", "OBD-II diagnostics", "engine telemetry", "offline analysis"] },
-    description: "IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.",
-    longDescription: "A symptom may disappear before anyone can inspect the car. During a parked check, the driver can mark the moment it happens. IdleLens saves the observation alongside the readings so the driver can review them later, even offline.",
+    searchProfile: { evidence: "implementation", capabilities: ["vehicle diagnostics", "engine and exhaust audio analysis", "sound analysis", "OBD-II diagnostics", "engine telemetry", "offline analysis"] },
+    description: "IdleLens combines engine and exhaust sound analysis with OBD-II diagnostics to investigate intermittent car problems.",
+    longDescription: "Sometimes you can hear the exhaust skip a beat while the rev counter barely moves. Did the engine actually slow down? I built IdleLens to compare what a driver hears and feels with what the car reports.",
     caseStudySections: [
       {
+        title: "Listening to the engine and exhaust",
+        body: "I listen to separate recordings from the engine bay and the tailpipe. The audio tools track the rhythm of repeated pulses and flag short bursts of sound. A change in rhythm gives me a reason to check engine speed, fuel corrections and cylinder readings in the diagnostic report."
+      },
+      {
+        title: "IdleLens 1.17 on Android and Mac",
+        body: "I built this version to investigate a rough idle. During a parked scan, the Android app reads data through an OBD-II adapter. The driver taps a button when the engine stumbles. The phone saves that time with the readings for offline review. On the Mac, I can estimate engine speed from the recording and compare it with the RPM reported by the car."
+      },
+      {
         title: "Adapting IdleLens to another car",
-        body: "The way drivers mark symptoms, save reports and review past sessions can stay the same. For each car, I would check which readings its controllers support and adapt the diagnostic requests and engine map."
-      },
-      {
-        title: "IdleLens 1.17 on Android",
-        body: "I built this version to investigate an intermittent rough idle. The phone reads engine data through an OBD-II adapter. When the driver marks a stumble, they can compare cylinder readings, fuel corrections and charging voltage around that time."
-      },
-      {
-        title: "Reviewing a saved report",
-        body: "The engine map shows where each cylinder sits. The driver can review readings on the phone or send the report to a paired Mac. If the connection drops, the phone can resend the report without running the scan again."
+        body: "Each engine has its own firing rhythm and cylinder layout. For another car, I would adjust the audio analysis and engine map, then check which readings its controllers support. The driver can keep the same process for marking symptoms and reviewing reports."
       }
     ],
-    keyFeatures: ["Timestamped symptom markers", "Offline report history", "Cylinder map and readings from the engine and gearbox"],
-    techStack: ["Android", "Java", "Bluetooth LE", "OBD-II", "CAN bus", "Python"],
+    keyFeatures: ["Engine and exhaust recordings alongside OBD-II reports", "Engine speed estimates from sound", "Timestamped symptom markers and offline report history"],
+    techStack: ["Android", "OBD-II", "Python", "SciPy", "Java", "Bluetooth LE", "CAN bus"],
     links: [],
     images: [{
       url: `${LOCAL_IMG_BASE}/idlelens-preview.png`,
       alt: "IdleLens shows cylinder three highlighted on an example engine map",
-      caption: "The example map shows the engine from the front. The highlight marks the selected cylinder."
+      caption: "The Android app shows the selected cylinder on an example engine map."
     }],
     thumbnail: `${LOCAL_IMG_BASE}/idlelens-preview.png`
   },

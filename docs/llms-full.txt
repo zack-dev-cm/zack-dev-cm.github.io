@@ -31,39 +31,39 @@ The ML Papers, Read for Builders feed has 23 automated abstract triage notes wit
 
 ## Projects (Full Details)
 ### WatchLens
-Summary: WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.
-Details: WatchLens puts the screen recording, playback audio and the viewer's notes on one timeline. A researcher can revisit a moment with the viewer and ask what they noticed in the picture, speech or music.
+Summary: WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.
+Details: A price changes on screen just as a voice announces a discount. Which cue did the participant notice first? WatchLens puts both events and the participant's reactions on one timeline. A researcher can revisit that moment with them and ask whether it influenced their interest in buying.
 Project URL: https://zack-dev-cm.github.io/projects/watchlens/
 Markdown URL: https://zack-dev-cm.github.io/projects/watchlens.md
 Key Features:
 - Visual and audio cues on a shared timeline
-- Viewer notes tied to playback
-- Viewer control over recording and sharing
+- Gaze estimates and changes in facial expression
+- Review of possible breathing sounds alongside participant notes
 Tech Stack:
 - Android
-- Java
+- MediaPipe
 - OpenCV
 - Python
-- MediaPipe
-- FFmpeg
-- MediaProjection
+- Java
+- NumPy
 
 ### IdleLens
-Summary: IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.
-Details: A symptom may disappear before anyone can inspect the car. During a parked check, the driver can mark the moment it happens. IdleLens saves the observation alongside the readings so the driver can review them later, even offline.
+Summary: IdleLens combines engine and exhaust sound analysis with OBD-II diagnostics to investigate intermittent car problems.
+Details: Sometimes you can hear the exhaust skip a beat while the rev counter barely moves. Did the engine actually slow down? I built IdleLens to compare what a driver hears and feels with what the car reports.
 Project URL: https://zack-dev-cm.github.io/projects/idlelens/
 Markdown URL: https://zack-dev-cm.github.io/projects/idlelens.md
 Key Features:
-- Timestamped symptom markers
-- Offline report history
-- Cylinder map and readings from the engine and gearbox
+- Engine and exhaust recordings alongside OBD-II reports
+- Engine speed estimates from sound
+- Timestamped symptom markers and offline report history
 Tech Stack:
 - Android
+- OBD-II
+- Python
+- SciPy
 - Java
 - Bluetooth LE
-- OBD-II
 - CAN bus
-- Python
 
 ### Qwen3 Tts Russian Reading Lora
 Summary: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.

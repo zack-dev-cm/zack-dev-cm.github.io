@@ -238,7 +238,7 @@
           "title": "WatchLens",
           "url": "https://zack-dev-cm.github.io/projects/watchlens/",
           "markdownUrl": "https://zack-dev-cm.github.io/projects/watchlens.md",
-          "summary": "WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.",
+          "summary": "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
           "kind": "research",
           "tags": [
             "mobile",
@@ -248,18 +248,19 @@
             "Watch Lens",
             "attention research",
             "attention study",
+            "visual attention",
+            "auditory attention",
             "viewer attention",
-            "Shorts viewing study",
-            "video session recorder"
+            "visual and audio cues",
+            "emotion recognition research"
           ],
           "techStack": [
             "Android",
-            "Java",
+            "MediaPipe",
             "OpenCV",
             "Python",
-            "MediaPipe",
-            "FFmpeg",
-            "MediaProjection"
+            "Java",
+            "NumPy"
           ],
           "benchmarks": [],
           "links": []
@@ -1476,7 +1477,7 @@
       "title": "WatchLens",
       "url": "https://zack-dev-cm.github.io/projects/watchlens/",
       "markdownUrl": "https://zack-dev-cm.github.io/projects/watchlens.md",
-      "summary": "WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.",
+      "summary": "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
       "kind": "research",
       "tags": [
         "mobile",
@@ -1486,18 +1487,19 @@
         "Watch Lens",
         "attention research",
         "attention study",
+        "visual attention",
+        "auditory attention",
         "viewer attention",
-        "Shorts viewing study",
-        "video session recorder"
+        "visual and audio cues",
+        "emotion recognition research"
       ],
       "techStack": [
         "Android",
-        "Java",
+        "MediaPipe",
         "OpenCV",
         "Python",
-        "MediaPipe",
-        "FFmpeg",
-        "MediaProjection"
+        "Java",
+        "NumPy"
       ],
       "benchmarks": [],
       "links": []
@@ -1507,7 +1509,7 @@
       "title": "IdleLens",
       "url": "https://zack-dev-cm.github.io/projects/idlelens/",
       "markdownUrl": "https://zack-dev-cm.github.io/projects/idlelens.md",
-      "summary": "IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.",
+      "summary": "IdleLens combines engine and exhaust sound analysis with OBD-II diagnostics to investigate intermittent car problems.",
       "kind": "case-study",
       "tags": [
         "mobile"
@@ -1518,16 +1520,20 @@
         "vehicle diagnostics",
         "car diagnostic app",
         "engine diagnostics",
+        "engine sound",
+        "exhaust sound",
+        "engine noise",
         "OBD2",
         "OBD II"
       ],
       "techStack": [
         "Android",
+        "OBD-II",
+        "Python",
+        "SciPy",
         "Java",
         "Bluetooth LE",
-        "OBD-II",
-        "CAN bus",
-        "Python"
+        "CAN bus"
       ],
       "benchmarks": [],
       "links": []
