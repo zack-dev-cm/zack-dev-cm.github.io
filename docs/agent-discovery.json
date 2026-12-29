@@ -238,7 +238,7 @@
           "title": "WatchLens",
           "url": "https://zack-dev-cm.github.io/projects/watchlens/",
           "markdownUrl": "https://zack-dev-cm.github.io/projects/watchlens.md",
-          "summary": "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
+          "summary": "WatchLens helps researchers study attention and microexpressions. It aligns visual and audio cues with gaze shifts and subtle movements of the brows, eyelids and mouth.",
           "kind": "research",
           "tags": [
             "mobile",
@@ -252,6 +252,9 @@
             "auditory attention",
             "crossmodal attention",
             "visual and audio cues",
+            "microexpressions",
+            "micro expressions",
+            "microexpression research",
             "emotion recognition research"
           ],
           "techStack": [
@@ -1477,7 +1480,7 @@
       "title": "WatchLens",
       "url": "https://zack-dev-cm.github.io/projects/watchlens/",
       "markdownUrl": "https://zack-dev-cm.github.io/projects/watchlens.md",
-      "summary": "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
+      "summary": "WatchLens helps researchers study attention and microexpressions. It aligns visual and audio cues with gaze shifts and subtle movements of the brows, eyelids and mouth.",
       "kind": "research",
       "tags": [
         "mobile",
@@ -1491,6 +1494,9 @@
         "auditory attention",
         "crossmodal attention",
         "visual and audio cues",
+        "microexpressions",
+        "micro expressions",
+        "microexpression research",
         "emotion recognition research"
       ],
       "techStack": [

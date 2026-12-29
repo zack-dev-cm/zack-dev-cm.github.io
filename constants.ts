@@ -853,7 +853,7 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
 export const LATEST_UPDATES: LatestUpdate[] = [
   {
     title: "WatchLens",
-    description: "Study how visual and audio cues draw attention by comparing gaze, facial expressions and what participants say they noticed.",
+    description: "Study how visual and audio cues draw attention. Follow shifts in gaze and review brief facial movements for possible microexpressions.",
     links: [{ text: "Explore WatchLens", url: "https://zack-dev-cm.github.io/projects/watchlens/" }],
     projectId: 87,
     createdAt: "2026-12-28"
@@ -1344,32 +1344,36 @@ export const PROJECTS: Project[] = [
     title: "WatchLens",
     projectKind: "research",
     createdAt: "2026-12-28",
-    aliases: ["Watch Lens", "attention research", "attention study", "visual attention", "auditory attention", "crossmodal attention", "visual and audio cues", "emotion recognition research"],
+    aliases: ["Watch Lens", "attention research", "attention study", "visual attention", "auditory attention", "crossmodal attention", "visual and audio cues", "microexpressions", "micro expressions", "microexpression research", "emotion recognition research"],
     surfaceTags: ["mobile", "computer-vision"],
     searchProfile: { evidence: "implementation", capabilities: ["attention research", "visual cues", "audio cues", "gaze estimation", "facial expression analysis", "breathing cues", "multimodal analysis"] },
-    description: "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
-    longDescription: "Does a warning tone change how soon people look toward a flash of light? In one study design, participants look at a central cross. A dot flashes to the left or right. On half the trials, a tone sounds just before the flash. WatchLens places the cues and gaze estimates on one timeline so researchers can compare gaze shifts with and without the tone.",
+    description: "WatchLens helps researchers study attention and microexpressions. It aligns visual and audio cues with gaze shifts and subtle movements of the brows, eyelids and mouth.",
+    longDescription: "Is a brief brow lift more common after an unexpected change in pitch? In one study design, participants hear a sequence of tones. Most have the same pitch, but occasionally one is higher. WatchLens places the sounds and facial movements on one timeline so researchers can compare the same interval after each tone.",
     caseStudySections: [
       {
-        title: "Breathing and emotion recognition",
-        body: "In a second study design, participants hear a series of identical tones with an occasional change in pitch. WatchLens flags blinks and brow movements. Researchers can listen for possible breathing sounds on a separate microphone track. To study emotion recognition, they compare responses to familiar and unexpected tones with participants' own ratings of surprise."
+        title: "Reviewing possible microexpressions",
+        body: "A researcher can follow a brief brow lift from the first visible change until the brows settle. Nearby frames help them check for a blink or a head turn. They can also listen for possible breathing sounds on a separate microphone track. In emotion recognition studies, researchers compare these observations with participants' own ratings of surprise."
+      },
+      {
+        title: "How sound guides visual attention",
+        body: "Does a warning tone change how soon someone looks toward a flash of light? Participants look at a central cross while a dot flashes to the left or right. On half the trials, a tone sounds just before the flash. Researchers can compare the timing of gaze shifts with and without the tone."
       },
       {
         title: "WatchLens 0.7 on Android and Mac",
-        body: "Participants choose which signals to record on their phone. For gaze tracking, they follow a series of dots on the screen to calibrate WatchLens. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes."
+        body: "Participants choose what to record on their phone and follow a series of dots to calibrate gaze tracking. On the Mac, WatchLens flags moments when the brows move, the eyelids widen or narrow, or the corners of the mouth lift. Researchers can inspect nearby frames, though very fast movements can fall between them."
       },
       {
         title: "What the participant shares",
         body: "The participant reviews the session on the phone and chooses which tracks to share. They can export an encrypted file or send the selected tracks to a paired Mac."
       }
     ],
-    keyFeatures: ["Visual and audio cues on a shared timeline", "Gaze estimates and changes in facial expression", "Review of possible breathing sounds alongside participant notes"],
+    keyFeatures: ["Visual and audio cues alongside gaze estimates", "Review of possible microexpressions before and after a cue", "Possible breathing sounds and participant notes"],
     techStack: ["Android", "MediaPipe", "OpenCV", "Python", "Java", "NumPy"],
     links: [],
     images: [{
       url: `${LOCAL_IMG_BASE}/watchlens-preview.png`,
-      alt: "WatchLens attention study showing a warning tone, a flash of light and a shift in gaze",
-      caption: "Researchers can compare the time from the flash to the first observed gaze shift on trials with and without a warning tone."
+      alt: "WatchLens study example showing a brow at rest, a brief lift after a tone and a return to rest",
+      caption: "A brief brow lift after a change in pitch is a candidate for review. Researchers can check whether the same movement follows familiar tones."
     }],
     thumbnail: `${LOCAL_IMG_BASE}/watchlens-preview.png`
   },

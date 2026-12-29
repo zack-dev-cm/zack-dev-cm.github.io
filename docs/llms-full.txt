@@ -31,14 +31,14 @@ The ML Papers, Read for Builders feed has 23 automated abstract triage notes wit
 
 ## Projects (Full Details)
 ### WatchLens
-Summary: WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.
-Details: Does a warning tone change how soon people look toward a flash of light? In one study design, participants look at a central cross. A dot flashes to the left or right. On half the trials, a tone sounds just before the flash. WatchLens places the cues and gaze estimates on one timeline so researchers can compare gaze shifts with and without the tone.
+Summary: WatchLens helps researchers study attention and microexpressions. It aligns visual and audio cues with gaze shifts and subtle movements of the brows, eyelids and mouth.
+Details: Is a brief brow lift more common after an unexpected change in pitch? In one study design, participants hear a sequence of tones. Most have the same pitch, but occasionally one is higher. WatchLens places the sounds and facial movements on one timeline so researchers can compare the same interval after each tone.
 Project URL: https://zack-dev-cm.github.io/projects/watchlens/
 Markdown URL: https://zack-dev-cm.github.io/projects/watchlens.md
 Key Features:
-- Visual and audio cues on a shared timeline
-- Gaze estimates and changes in facial expression
-- Review of possible breathing sounds alongside participant notes
+- Visual and audio cues alongside gaze estimates
+- Review of possible microexpressions before and after a cue
+- Possible breathing sounds and participant notes
 Tech Stack:
 - Android
 - MediaPipe

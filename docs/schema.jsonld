@@ -184,7 +184,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "WatchLens",
-            "description": "WatchLens is a research tool for studying how visual and audio cues draw attention. It connects what people see and hear with changes in gaze and facial expression.",
+            "description": "WatchLens helps researchers study attention and microexpressions. It aligns visual and audio cues with gaze shifts and subtle movements of the brows, eyelids and mouth.",
             "url": "https://zack-dev-cm.github.io/projects/watchlens/",
             "encoding": [
               {

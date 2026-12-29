@@ -641,7 +641,7 @@ test('attention research and vehicle diagnostics open from search and recent wor
   await page.locator('#latest').getByRole('button', { name: 'Browse all updates' }).click();
   await openArchive(page);
   for (const [query, title, focus, introduction, release] of [
-    ['attention study', 'WatchLens', 'visual and audio cues', 'Breathing and emotion recognition', 'WatchLens 0.7 on Android and Mac'],
+    ['microexpressions', 'WatchLens', 'visual and audio cues', 'Reviewing possible microexpressions', 'WatchLens 0.7 on Android and Mac'],
     ['exhaust sound', 'IdleLens', 'OBD-II', 'Listening to the engine and exhaust', 'IdleLens 1.17 on Android and Mac'],
   ]) {
     const route = `/projects/${title.toLowerCase()}/`;
@@ -650,13 +650,16 @@ test('attention research and vehicle diagnostics open from search and recent wor
     await page.getByRole('searchbox', { name: 'Search projects', exact: true }).fill(query);
     const card = page.getByRole('link', { name: `Open project: ${title}`, exact: true });
     await expect(card).toContainText(focus);
+    if (title === 'WatchLens') await expect(card).toContainText('attention and microexpressions');
     expect(new URL((await card.getAttribute('href'))!).pathname).toBe(route);
     await card.click();
     const dialog = page.getByRole('dialog');
     await expect(dialog.getByRole('heading', { name: title, exact: true })).toBeVisible();
     const sections = await dialog.locator('.case-study-section h3').allTextContents();
-    expect(sections.slice(0, 2)).toEqual([introduction, release]);
+    const expected = title === 'WatchLens' ? [introduction, 'How sound guides visual attention', release] : [introduction, release];
+    expect(sections.slice(0, expected.length)).toEqual(expected);
     if (title === 'WatchLens') {
+      await expect(dialog).toContainText('brief brow lift');
       await expect(dialog).toContainText('with and without the tone');
       await expect(dialog).toContainText('change in pitch');
       await expect(dialog).toContainText('ratings of surprise');
