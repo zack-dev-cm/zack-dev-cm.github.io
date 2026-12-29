@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IdleLens | Zakhar Pashkin Case Study</title>
+    <meta name="description" content="IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test. Zakhar Pashkin case study." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://zack-dev-cm.github.io/projects/idlelens/" />
+    <link rel="alternate" type="text/markdown" href="https://zack-dev-cm.github.io/projects/idlelens.md" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="IdleLens" />
+    <meta property="og:description" content="IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test." />
+    <meta property="og:url" content="https://zack-dev-cm.github.io/projects/idlelens/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="IdleLens" />
+    <meta name="twitter:description" content="IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test." />
+    <meta property="og:image" content="https://zack-dev-cm.github.io/docs/images/idlelens-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map" />
+    <meta name="twitter:image" content="https://zack-dev-cm.github.io/docs/images/idlelens-preview.png" />
+    <meta name="twitter:image:alt" content="IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map" />
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "@id": "https://zack-dev-cm.github.io/projects/idlelens/#case-study",
+      "headline": "IdleLens",
+      "name": "IdleLens",
+      "description": "IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.",
+      "url": "https://zack-dev-cm.github.io/projects/idlelens/",
+      "mainEntityOfPage": "https://zack-dev-cm.github.io/projects/idlelens/",
+      "author": {
+            "@type": "Person",
+            "name": "Zakhar Pashkin",
+            "url": "https://zack-dev-cm.github.io"
+      },
+      "creator": {
+            "@type": "Person",
+            "name": "Zakhar Pashkin",
+            "url": "https://zack-dev-cm.github.io"
+      },
+      "genre": "case-study",
+      "keywords": "mobile, Android, Java, Bluetooth LE, OBD-II, CAN bus, Python",
+      "image": "https://zack-dev-cm.github.io/docs/images/idlelens-preview.png",
+      "isAccessibleForFree": true,
+      "about": [
+            {
+                  "@type": "Thing",
+                  "name": "mobile"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Android"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Java"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Bluetooth LE"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "OBD-II"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "CAN bus"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Python"
+            }
+      ],
+      "workExample": []
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/docs/case-studies.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#case-content">Skip to case study</a>
+    <div class="case-header-wrap">
+      <header class="case-header">
+        <a class="case-brand" href="https://zack-dev-cm.github.io/" aria-label="Zakhar Pashkin portfolio"><strong>zp<span>.</span></strong><span>Zakhar Pashkin</span></a>
+        <nav aria-label="Portfolio navigation"><a href="https://zack-dev-cm.github.io/#featured">Work</a><a href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf">Resume</a><a href="mailto:kaisenaiko@gmail.com">Contact ↗</a></nav>
+      </header>
+    </div>
+    <main id="case-content">
+      <a class="back" href="https://zack-dev-cm.github.io/#featured">← Selected work</a>
+      <article>
+        <header class="hero">
+          <p class="eyebrow">Case study</p>
+          <h1>IdleLens</h1>
+          <p class="lede">IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.</p>
+          <figure><a class="figure-link" href="/docs/images/idlelens-preview.png" aria-label="Open full-size figure 1: IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map"><img class="visual" src="/docs/images/idlelens-preview.png" alt="IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map" loading="eager" decoding="async" /><span class="image-action" aria-hidden="true">Open full size ↗</span></a><figcaption>The cylinder map uses the driver&#39;s view from the front of the parked car. The highlight shows a position on the map.</figcaption></figure>
+        </header>
+        <section>
+          <h2>Overview</h2>
+          <p>I built IdleLens to investigate an intermittent rough idle. A driver can mark the instant the engine stumbles. The app saves that time with cylinder readings, fuel corrections and charging voltage so the driver can compare them later, away from the car.</p>
+        </section>
+        <section><h2>From a symptom to a cylinder</h2><p>The phone shows the eight cylinders as seen from the front of the engine. It compares counters before and after an idle sample and keeps the driver&#39;s observation separate. A change in a counter can narrow the next check without proving which part failed.</p></section>
+<section><h2>Keeping a useful report when the link drops</h2><p>The phone saves each report before sending it to a paired Mac. If a receipt goes missing, the app can retry delivery without repeating a vehicle request. The Mac checks for duplicate reports. A timed lighting test requires separate approval on the phone.</p></section>
+<section><h2>Checking the diagnostic software</h2><p>For version 1.17, I tested the parser with 5,000 malformed or random frames and ran six Android framework tests. Simulated scans covered missing replies, interrupted reads and mismatched vehicle identities. The source and vehicle records stay private.</p></section>
+
+        <section>
+          <h2>What It Covers</h2>
+          <ul>
+        <li>Bluetooth scans with offline report history</li>
+        <li>Eight-cylinder map and timestamped symptom markers</li>
+        <li>Separate engine and gearbox replies</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Stack And Topics</h2>
+          <ul class="stack">
+        <li>Android</li>
+        <li>Java</li>
+        <li>Bluetooth LE</li>
+        <li>OBD-II</li>
+        <li>CAN bus</li>
+        <li>Python</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>References</h2>
+          <ul>
+        <li><a href="https://zack-dev-cm.github.io/">Return to the portfolio overview</a></li>
+            <li><a href="https://zack-dev-cm.github.io/projects/idlelens.md">Plain-text case study</a></li>
+          </ul>
+        </section>
+        <p class="footer"><a href="https://zack-dev-cm.github.io/#featured">More selected work</a><a href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf">Download resume</a><a href="mailto:kaisenaiko@gmail.com">Contact Zakhar ↗</a></p>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WatchLens | Zakhar Pashkin Case Study</title>
+    <meta name="description" content="WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe. Zakhar Pashkin case study." />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://zack-dev-cm.github.io/projects/watchlens/" />
+    <link rel="alternate" type="text/markdown" href="https://zack-dev-cm.github.io/projects/watchlens.md" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="WatchLens" />
+    <meta property="og:description" content="WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe." />
+    <meta property="og:url" content="https://zack-dev-cm.github.io/projects/watchlens/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WatchLens" />
+    <meta name="twitter:description" content="WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe." />
+    <meta property="og:image" content="https://zack-dev-cm.github.io/docs/images/watchlens-preview.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check" />
+    <meta name="twitter:image" content="https://zack-dev-cm.github.io/docs/images/watchlens-preview.png" />
+    <meta name="twitter:image:alt" content="WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check" />
+    <script type="application/ld+json">
+{
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "@id": "https://zack-dev-cm.github.io/projects/watchlens/#case-study",
+      "headline": "WatchLens",
+      "name": "WatchLens",
+      "description": "WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.",
+      "url": "https://zack-dev-cm.github.io/projects/watchlens/",
+      "mainEntityOfPage": "https://zack-dev-cm.github.io/projects/watchlens/",
+      "author": {
+            "@type": "Person",
+            "name": "Zakhar Pashkin",
+            "url": "https://zack-dev-cm.github.io"
+      },
+      "creator": {
+            "@type": "Person",
+            "name": "Zakhar Pashkin",
+            "url": "https://zack-dev-cm.github.io"
+      },
+      "genre": "research",
+      "keywords": "mobile, computer-vision, Android, Java, OpenCV, Python, MediaPipe, FFmpeg, MediaProjection",
+      "image": "https://zack-dev-cm.github.io/docs/images/watchlens-preview.png",
+      "isAccessibleForFree": true,
+      "about": [
+            {
+                  "@type": "Thing",
+                  "name": "mobile"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "computer-vision"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Android"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Java"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "OpenCV"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "Python"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "MediaPipe"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "FFmpeg"
+            },
+            {
+                  "@type": "Thing",
+                  "name": "MediaProjection"
+            }
+      ],
+      "workExample": []
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/docs/case-studies.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#case-content">Skip to case study</a>
+    <div class="case-header-wrap">
+      <header class="case-header">
+        <a class="case-brand" href="https://zack-dev-cm.github.io/" aria-label="Zakhar Pashkin portfolio"><strong>zp<span>.</span></strong><span>Zakhar Pashkin</span></a>
+        <nav aria-label="Portfolio navigation"><a href="https://zack-dev-cm.github.io/#featured">Work</a><a href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf">Resume</a><a href="mailto:kaisenaiko@gmail.com">Contact ↗</a></nav>
+      </header>
+    </div>
+    <main id="case-content">
+      <a class="back" href="https://zack-dev-cm.github.io/#featured">← Selected work</a>
+      <article>
+        <header class="hero">
+          <p class="eyebrow">Research &amp; development</p>
+          <h1>WatchLens</h1>
+          <p class="lede">WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.</p>
+          <figure><a class="figure-link" href="/docs/images/watchlens-preview.png" aria-label="Open full-size figure 1: WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check"><img class="visual" src="/docs/images/watchlens-preview.png" alt="WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check" loading="eager" decoding="async" /><span class="image-action" aria-hidden="true">Open full size ↗</span></a><figcaption>The Android setup screen lets the viewer choose a session length and recording inputs before capture starts.</figcaption></figure>
+        </header>
+        <section>
+          <h2>Overview</h2>
+          <p>A long pause on a video could mean a replay, an interruption or a moment of interest. I built WatchLens to put the screen recording, playback audio and the viewer&#39;s own notes on one timeline. The viewer can jump back to a moment and explain what happened.</p>
+        </section>
+        <section><h2>The viewer chooses what to share</h2><p>Recording starts on the phone and lasts up to three minutes. The viewer can add the front camera, microphone or motion sensors, review the session locally and choose which tracks to export. The Mac can receive an encrypted file or resume a transfer over a paired connection.</p></section>
+<section><h2>Finding a swipe</h2><p>The Mac review tool looks for vertical movement between screen frames. A camera pan inside a video can look like a swipe, so the player flags the moment for review. The viewer can check the surrounding frames and mark where the next Short actually started.</p></section>
+<section><h2>What the tests cover</h2><p>For version 0.7, 144 local tests and 21 Android framework tests passed. They cover timing, transfer recovery and review controls. The source and recordings stay private.</p></section>
+
+        <section>
+          <h2>What It Covers</h2>
+          <ul>
+        <li>One clock for screen, audio, camera and motion</li>
+        <li>Notes tied to playback time</li>
+        <li>Track selection before encrypted export</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Stack And Topics</h2>
+          <ul class="stack">
+        <li>Android</li>
+        <li>Java</li>
+        <li>OpenCV</li>
+        <li>Python</li>
+        <li>MediaPipe</li>
+        <li>FFmpeg</li>
+        <li>MediaProjection</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>References</h2>
+          <ul>
+        <li><a href="https://zack-dev-cm.github.io/">Return to the portfolio overview</a></li>
+            <li><a href="https://zack-dev-cm.github.io/projects/watchlens.md">Plain-text case study</a></li>
+          </ul>
+        </section>
+        <p class="footer"><a href="https://zack-dev-cm.github.io/#featured">More selected work</a><a href="https://zack-dev-cm.github.io/resume/zakhar-pashkin-senior-ml-engineer.pdf">Download resume</a><a href="mailto:kaisenaiko@gmail.com">Contact Zakhar ↗</a></p>
+      </article>
+    </main>
+  </body>
+</html>

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2026-09-05",
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-29",
   "entity": {
     "name": "Zakhar Pashkin",
     "role": "Senior ML Engineer",
@@ -233,6 +233,34 @@
         "deep-learning"
       ],
       "canonicalProjects": [
+        {
+          "id": 87,
+          "title": "WatchLens",
+          "url": "https://zack-dev-cm.github.io/projects/watchlens/",
+          "markdownUrl": "https://zack-dev-cm.github.io/projects/watchlens.md",
+          "summary": "WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.",
+          "kind": "research",
+          "tags": [
+            "mobile",
+            "computer-vision"
+          ],
+          "aliases": [
+            "Watch Lens",
+            "Shorts viewing study",
+            "video session recorder"
+          ],
+          "techStack": [
+            "Android",
+            "Java",
+            "OpenCV",
+            "Python",
+            "MediaPipe",
+            "FFmpeg",
+            "MediaProjection"
+          ],
+          "benchmarks": [],
+          "links": []
+        },
         {
           "id": 102,
           "title": "Engineering Drawing & CAD Analysis",
@@ -592,52 +620,6 @@
             "Cloud Run"
           ],
           "benchmarks": [],
-          "links": []
-        },
-        {
-          "id": 71,
-          "title": "Full-Face Wrinkle and Skin Texture Segmentation Lab",
-          "url": "https://zack-dev-cm.github.io/projects/full-face-wrinkle-and-skin-texture-segmentation-lab/",
-          "markdownUrl": "https://zack-dev-cm.github.io/projects/full-face-wrinkle-and-skin-texture-segmentation-lab.md",
-          "summary": "Cosmetic face-texture pipeline with region masks, YOLO segmentation, skeletonized wrinkle traces, overlays, and visual quality gates.",
-          "kind": "case-study",
-          "tags": [
-            "computer-vision",
-            "segmentation",
-            "deep-learning",
-            "health-ai"
-          ],
-          "aliases": [
-            "wrinkle segmentation lab",
-            "skin texture segmentation",
-            "cosmetic face analysis"
-          ],
-          "techStack": [
-            "Python",
-            "YOLO",
-            "MediaPipe",
-            "OpenCV",
-            "ONNX",
-            "Segmentation",
-            "Visual QA"
-          ],
-          "benchmarks": [
-            {
-              "label": "Face regions",
-              "value": "9",
-              "context": "forehead, t-area, nose, eyes, nasolabial, cheeks, mouth, mental, neck"
-            },
-            {
-              "label": "Artifact families",
-              "value": "6",
-              "context": "overlays, masks, skeletons, CSV, events, QA panels"
-            },
-            {
-              "label": "Gate posture",
-              "value": "advisory",
-              "context": "review signal, not automatic deployment claim"
-            }
-          ],
           "links": []
         }
       ]
@@ -1486,6 +1468,63 @@
     }
   ],
   "allProjects": [
+    {
+      "id": 87,
+      "title": "WatchLens",
+      "url": "https://zack-dev-cm.github.io/projects/watchlens/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/watchlens.md",
+      "summary": "WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.",
+      "kind": "research",
+      "tags": [
+        "mobile",
+        "computer-vision"
+      ],
+      "aliases": [
+        "Watch Lens",
+        "Shorts viewing study",
+        "video session recorder"
+      ],
+      "techStack": [
+        "Android",
+        "Java",
+        "OpenCV",
+        "Python",
+        "MediaPipe",
+        "FFmpeg",
+        "MediaProjection"
+      ],
+      "benchmarks": [],
+      "links": []
+    },
+    {
+      "id": 86,
+      "title": "IdleLens",
+      "url": "https://zack-dev-cm.github.io/projects/idlelens/",
+      "markdownUrl": "https://zack-dev-cm.github.io/projects/idlelens.md",
+      "summary": "IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.",
+      "kind": "case-study",
+      "tags": [
+        "mobile"
+      ],
+      "aliases": [
+        "Idle Lens",
+        "car diagnostics",
+        "car diagnostic app",
+        "BMW diagnostics",
+        "OBD2",
+        "OBD II"
+      ],
+      "techStack": [
+        "Android",
+        "Java",
+        "Bluetooth LE",
+        "OBD-II",
+        "CAN bus",
+        "Python"
+      ],
+      "benchmarks": [],
+      "links": []
+    },
     {
       "id": 1495056877,
       "title": "Qwen3 Tts Russian Reading Lora",

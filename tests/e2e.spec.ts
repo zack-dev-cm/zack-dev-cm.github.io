@@ -127,7 +127,7 @@ test('new case studies expose loaded, inspectable figures on mobile and desktop'
     'calorio-ai-nutrition-service', 'ligninqc-reproducible-scientific-research-workflows',
     'dermaself-flutter-skin-analysis-app', 'multimodal-video-search-platform',
     'sectioncheck-image-registration-review',
-    'aac-search-visibility-diagnostic'
+    'aac-search-visibility-diagnostic', 'watchlens', 'idlelens'
   ];
   for (const width of [390, 1440]) {
     await page.setViewportSize({ width, height: 900 });
@@ -634,6 +634,27 @@ test('docs route bootstraps without duplicate manifest probe', async ({ page }) 
   await page.goto('/docs/', { waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('heading', { name: 'Systems, tools, and products' })).toBeVisible({ timeout: 15000 });
   expect(duplicateManifestFailures).toEqual([]);
+});
+
+test('Android case studies open from search and recent work without private downloads', async ({ page }) => {
+  await gotoPortfolio(page);
+  await page.locator('#latest').getByRole('button', { name: 'Browse all updates' }).click();
+  await openArchive(page);
+  for (const [query, title] of [['Watch Lens', 'WatchLens'], ['car diagnostics', 'IdleLens']]) {
+    const route = `/projects/${title.toLowerCase()}/`;
+    const update = page.locator('#latest').getByRole('link', { name: `Explore ${title}` });
+    await expect(update).toHaveAttribute('href', `https://zack-dev-cm.github.io${route}`);
+    await page.getByRole('searchbox', { name: 'Search projects', exact: true }).fill(query);
+    const card = page.getByRole('link', { name: `Open project: ${title}`, exact: true });
+    await expect(card).toBeVisible();
+    expect(new URL((await card.getAttribute('href'))!).pathname).toBe(route);
+    await card.click();
+    const dialog = page.getByRole('dialog');
+    await expect(dialog.getByRole('heading', { name: title, exact: true })).toBeVisible();
+    await expect(dialog.locator('a[href*="github.com/"], a[href*=".apk"], a[href*="drive.google.com/"]')).toHaveCount(0);
+    await dialog.getByRole('button', { name: 'Close project details' }).click();
+    await expect(dialog).toBeHidden();
+  }
 });
 
 test('hero search reveals relevant work and recovers from empty results', async ({ page }) => {

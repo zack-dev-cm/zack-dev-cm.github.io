@@ -30,6 +30,41 @@ The ML Papers, Read for Builders feed has 23 automated abstract triage notes wit
 - [Vehicle Lab: A Reusable Engineering Notebook](https://zack-dev-cm.github.io/projects/vehicle-lab-a-reusable-engineering-notebook/): Built and released an engineering notebook connecting CAD inspection, digital prototyping, revision decisions and recorded simulation, with a reusable Python CLI and interactive 3D viewer.
 
 ## Projects (Full Details)
+### WatchLens
+Summary: WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.
+Details: A long pause on a video could mean a replay, an interruption or a moment of interest. I built WatchLens to put the screen recording, playback audio and the viewer's own notes on one timeline. The viewer can jump back to a moment and explain what happened.
+Project URL: https://zack-dev-cm.github.io/projects/watchlens/
+Markdown URL: https://zack-dev-cm.github.io/projects/watchlens.md
+Key Features:
+- One clock for screen, audio, camera and motion
+- Notes tied to playback time
+- Track selection before encrypted export
+Tech Stack:
+- Android
+- Java
+- OpenCV
+- Python
+- MediaPipe
+- FFmpeg
+- MediaProjection
+
+### IdleLens
+Summary: IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.
+Details: I built IdleLens to investigate an intermittent rough idle. A driver can mark the instant the engine stumbles. The app saves that time with cylinder readings, fuel corrections and charging voltage so the driver can compare them later, away from the car.
+Project URL: https://zack-dev-cm.github.io/projects/idlelens/
+Markdown URL: https://zack-dev-cm.github.io/projects/idlelens.md
+Key Features:
+- Bluetooth scans with offline report history
+- Eight-cylinder map and timestamped symptom markers
+- Separate engine and gearbox replies
+Tech Stack:
+- Android
+- Java
+- Bluetooth LE
+- OBD-II
+- CAN bus
+- Python
+
 ### Qwen3 Tts Russian Reading Lora
 Summary: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples.
 Details: A synthetic Russian narrator for short game prompts, with a Qwen3-TTS LoRA, inference code and 16 paired listening examples. This synced portfolio card is limited to public GitHub metadata, public README text, repository topics, language, stars, forks, timestamps checked on 2026-12-16.

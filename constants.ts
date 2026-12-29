@@ -852,6 +852,20 @@ export const CHROME_EXTENSION_STATS: ChromeExtensionStatsSnapshot ={
 
 export const LATEST_UPDATES: LatestUpdate[] = [
   {
+    title: "WatchLens",
+    description: "Replay a short viewing session and see what was on screen just before a swipe.",
+    links: [{ text: "Explore WatchLens", url: "https://zack-dev-cm.github.io/projects/watchlens/" }],
+    projectId: 87,
+    createdAt: "2026-12-28"
+  },
+  {
+    title: "IdleLens",
+    description: "An Android diagnostic app that puts a driver's report of a rough idle alongside readings from all eight cylinders.",
+    links: [{ text: "Explore IdleLens", url: "https://zack-dev-cm.github.io/projects/idlelens/" }],
+    projectId: 86,
+    createdAt: "2026-12-21"
+  },
+  {
     title: "SectionCheck: inspect a proposed image transform",
     description: "A released synthetic prototype for affine and ROI review, explicit decisions and verified annotation export. Explore the actual authored fixture and self-contained report.",
     links: [
@@ -1325,6 +1339,74 @@ export const LATEST_UPDATES: LatestUpdate[] = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: 87,
+    title: "WatchLens",
+    projectKind: "research",
+    createdAt: "2026-12-28",
+    aliases: ["Watch Lens", "Shorts viewing study", "video session recorder"],
+    surfaceTags: ["mobile", "computer-vision"],
+    searchProfile: { evidence: "implementation", capabilities: ["Android screen recording", "video analysis", "swipe detection", "multimodal capture", "synchronized playback"] },
+    description: "WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.",
+    longDescription: "A long pause on a video could mean a replay, an interruption or a moment of interest. I built WatchLens to put the screen recording, playback audio and the viewer's own notes on one timeline. The viewer can jump back to a moment and explain what happened.",
+    caseStudySections: [
+      {
+        title: "The viewer chooses what to share",
+        body: "Recording starts on the phone and lasts up to three minutes. The viewer can add the front camera, microphone or motion sensors, review the session locally and choose which tracks to export. The Mac can receive an encrypted file or resume a transfer over a paired connection."
+      },
+      {
+        title: "Finding a swipe",
+        body: "The Mac review tool looks for vertical movement between screen frames. A camera pan inside a video can look like a swipe, so the player flags the moment for review. The viewer can check the surrounding frames and mark where the next Short actually started."
+      },
+      {
+        title: "What the tests cover",
+        body: "For version 0.7, 144 local tests and 21 Android framework tests passed. They cover timing, transfer recovery and review controls. The source and recordings stay private."
+      }
+    ],
+    keyFeatures: ["One clock for screen, audio, camera and motion", "Notes tied to playback time", "Track selection before encrypted export"],
+    techStack: ["Android", "Java", "OpenCV", "Python", "MediaPipe", "FFmpeg", "MediaProjection"],
+    links: [],
+    images: [{
+      url: `${LOCAL_IMG_BASE}/watchlens-preview.png`,
+      alt: "WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check",
+      caption: "The Android setup screen lets the viewer choose a session length and recording inputs before capture starts."
+    }],
+    thumbnail: `${LOCAL_IMG_BASE}/watchlens-preview.png`
+  },
+  {
+    id: 86,
+    title: "IdleLens",
+    projectKind: "case-study",
+    createdAt: "2026-12-21",
+    aliases: ["Idle Lens", "car diagnostics", "car diagnostic app", "BMW diagnostics", "OBD2", "OBD II"],
+    surfaceTags: ["mobile"],
+    searchProfile: { evidence: "implementation", capabilities: ["vehicle diagnostics", "Bluetooth Low Energy", "OBD-II diagnostics", "engine telemetry", "offline analysis"] },
+    description: "IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.",
+    longDescription: "I built IdleLens to investigate an intermittent rough idle. A driver can mark the instant the engine stumbles. The app saves that time with cylinder readings, fuel corrections and charging voltage so the driver can compare them later, away from the car.",
+    caseStudySections: [
+      {
+        title: "From a symptom to a cylinder",
+        body: "The phone shows the eight cylinders as seen from the front of the engine. It compares counters before and after an idle sample and keeps the driver's observation separate. A change in a counter can narrow the next check without proving which part failed."
+      },
+      {
+        title: "Keeping a useful report when the link drops",
+        body: "The phone saves each report before sending it to a paired Mac. If a receipt goes missing, the app can retry delivery without repeating a vehicle request. The Mac checks for duplicate reports. A timed lighting test requires separate approval on the phone."
+      },
+      {
+        title: "Checking the diagnostic software",
+        body: "For version 1.17, I tested the parser with 5,000 malformed or random frames and ran six Android framework tests. Simulated scans covered missing replies, interrupted reads and mismatched vehicle identities. The source and vehicle records stay private."
+      }
+    ],
+    keyFeatures: ["Bluetooth scans with offline report history", "Eight-cylinder map and timestamped symptom markers", "Separate engine and gearbox replies"],
+    techStack: ["Android", "Java", "Bluetooth LE", "OBD-II", "CAN bus", "Python"],
+    links: [],
+    images: [{
+      url: `${LOCAL_IMG_BASE}/idlelens-preview.png`,
+      alt: "IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map",
+      caption: "The cylinder map uses the driver's view from the front of the parked car. The highlight shows a position on the map."
+    }],
+    thumbnail: `${LOCAL_IMG_BASE}/idlelens-preview.png`
+  },
   {
     id: 84,
     title: "SectionCheck - Image Registration Review",

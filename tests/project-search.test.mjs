@@ -23,6 +23,8 @@ test('specific names and aliases remain precise across case, spacing and punctua
     ['calorio', 11], ['kalorio', 11], ['yourfit', 11],
     ['Fast OCR', 70], ['FastOCR', 70],
     ['AutoToloka', 12], ['Auto Toloka', 12],
+    ['WatchLens', 87], ['watch lens', 87],
+    ['IdleLens', 86], ['idle lens', 86], ['car diagnostics', 86],
   ]) {
     assert.deepEqual(ids(search(query)), [id], query);
   }
