@@ -1,32 +1,32 @@
 # IdleLens
 
-> IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.
+> IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.
 
 ## Summary
-I built IdleLens to investigate an intermittent rough idle. A driver can mark the instant the engine stumbles. The app saves that time with cylinder readings, fuel corrections and charging voltage so the driver can compare them later, away from the car.
+A symptom may disappear before anyone can inspect the car. During a parked check, the driver can mark the moment it happens. IdleLens saves the observation alongside the readings so the driver can review them later, even offline.
 
-## From a symptom to a cylinder
-The phone shows the eight cylinders as seen from the front of the engine. It compares counters before and after an idle sample and keeps the driver's observation separate. A change in a counter can narrow the next check without proving which part failed.
+## Adapting IdleLens to another car
+The way drivers mark symptoms, save reports and review past sessions can stay the same. For each car, I would check which readings its controllers support and adapt the diagnostic requests and engine map.
 
-## Keeping a useful report when the link drops
-The phone saves each report before sending it to a paired Mac. If a receipt goes missing, the app can retry delivery without repeating a vehicle request. The Mac checks for duplicate reports. A timed lighting test requires separate approval on the phone.
+## IdleLens 1.17 on Android
+I built this version to investigate an intermittent rough idle. The phone reads engine data through an OBD-II adapter. When the driver marks a stumble, they can compare cylinder readings, fuel corrections and charging voltage around that time.
 
-## Checking the diagnostic software
-For version 1.17, I tested the parser with 5,000 malformed or random frames and ran six Android framework tests. Simulated scans covered missing replies, interrupted reads and mismatched vehicle identities. The source and vehicle records stay private.
+## Reviewing a saved report
+The engine map shows where each cylinder sits. The driver can review readings on the phone or send the report to a paired Mac. If the connection drops, the phone can resend the report without running the scan again.
 
 ## Project Figures
 
-![IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map](https://zack-dev-cm.github.io/docs/images/idlelens-preview.png)
+![IdleLens shows cylinder three highlighted on an example engine map](https://zack-dev-cm.github.io/docs/images/idlelens-preview.png)
 
-The cylinder map uses the driver's view from the front of the parked car. The highlight shows a position on the map.
+The example map shows the engine from the front. The highlight marks the selected cylinder.
 
 ## Project Link
 https://zack-dev-cm.github.io/projects/idlelens.md
 
 ## Key Features
-- Bluetooth scans with offline report history
-- Eight-cylinder map and timestamped symptom markers
-- Separate engine and gearbox replies
+- Timestamped symptom markers
+- Offline report history
+- Cylinder map and readings from the engine and gearbox
 
 ## Tech Stack
 - Android

@@ -1,18 +1,18 @@
 # WatchLens
 
-> WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.
+> WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.
 
 ## Summary
-A long pause on a video could mean a replay, an interruption or a moment of interest. I built WatchLens to put the screen recording, playback audio and the viewer's own notes on one timeline. The viewer can jump back to a moment and explain what happened.
+WatchLens puts the screen recording, playback audio and the viewer's notes on one timeline. A researcher can revisit a moment with the viewer and ask what they noticed in the picture, speech or music.
 
-## The viewer chooses what to share
-Recording starts on the phone and lasts up to three minutes. The viewer can add the front camera, microphone or motion sensors, review the session locally and choose which tracks to export. The Mac can receive an encrypted file or resume a transfer over a paired connection.
+## What caught the viewer's attention?
+Imagine a product demo where the price appears just as a voice mentions a discount. The viewer replays the clip. A researcher can ask which cue stood out and whether it affected their interest in buying. A replay alone cannot answer either question.
+
+## WatchLens 0.7 on Android and Mac
+I built this version for YouTube Shorts. The viewer starts a one- to three-minute session on Android and can include the front camera, microphone or phone motion. They review the recording on the phone and choose which tracks to share with a paired Mac.
 
 ## Finding a swipe
-The Mac review tool looks for vertical movement between screen frames. A camera pan inside a video can look like a swipe, so the player flags the moment for review. The viewer can check the surrounding frames and mark where the next Short actually started.
-
-## What the tests cover
-For version 0.7, 144 local tests and 21 Android framework tests passed. They cover timing, transfer recovery and review controls. The source and recordings stay private.
+The Mac player flags vertical movement between frames. A camera pan can look like a swipe, so the reviewer can step through the surrounding frames and mark where the next clip actually starts.
 
 ## Project Figures
 
@@ -24,9 +24,9 @@ The Android setup screen lets the viewer choose a session length and recording i
 https://zack-dev-cm.github.io/projects/watchlens.md
 
 ## Key Features
-- One clock for screen, audio, camera and motion
-- Notes tied to playback time
-- Track selection before encrypted export
+- Visual and audio cues on a shared timeline
+- Viewer notes tied to playback
+- Viewer control over recording and sharing
 
 ## Tech Stack
 - Android

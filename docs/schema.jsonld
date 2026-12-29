@@ -184,7 +184,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "WatchLens",
-            "description": "WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.",
+            "description": "WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.",
             "url": "https://zack-dev-cm.github.io/projects/watchlens/",
             "encoding": [
               {
@@ -211,7 +211,7 @@
           "item": {
             "@type": "CreativeWork",
             "name": "IdleLens",
-            "description": "IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.",
+            "description": "IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.",
             "url": "https://zack-dev-cm.github.io/projects/idlelens/",
             "encoding": [
               {

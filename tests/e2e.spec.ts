@@ -640,7 +640,10 @@ test('Android case studies open from search and recent work without private down
   await gotoPortfolio(page);
   await page.locator('#latest').getByRole('button', { name: 'Browse all updates' }).click();
   await openArchive(page);
-  for (const [query, title] of [['Watch Lens', 'WatchLens'], ['car diagnostics', 'IdleLens']]) {
+  for (const [query, title, introduction, release] of [
+    ['attention study', 'WatchLens', "What caught the viewer's attention?", 'WatchLens 0.7 on Android and Mac'],
+    ['car diagnostics', 'IdleLens', 'Adapting IdleLens to another car', 'IdleLens 1.17 on Android'],
+  ]) {
     const route = `/projects/${title.toLowerCase()}/`;
     const update = page.locator('#latest').getByRole('link', { name: `Explore ${title}` });
     await expect(update).toHaveAttribute('href', `https://zack-dev-cm.github.io${route}`);
@@ -651,6 +654,8 @@ test('Android case studies open from search and recent work without private down
     await card.click();
     const dialog = page.getByRole('dialog');
     await expect(dialog.getByRole('heading', { name: title, exact: true })).toBeVisible();
+    const sections = await dialog.locator('.case-study-section h3').allTextContents();
+    expect(sections.slice(0, 2)).toEqual([introduction, release]);
     await expect(dialog.locator('a[href*="github.com/"], a[href*=".apk"], a[href*="drive.google.com/"]')).toHaveCount(0);
     await dialog.getByRole('button', { name: 'Close project details' }).click();
     await expect(dialog).toBeHidden();

@@ -4,17 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>WatchLens | Zakhar Pashkin Case Study</title>
-    <meta name="description" content="WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe. Zakhar Pashkin case study." />
+    <meta name="description" content="WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe." />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://zack-dev-cm.github.io/projects/watchlens/" />
     <link rel="alternate" type="text/markdown" href="https://zack-dev-cm.github.io/projects/watchlens.md" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="WatchLens" />
-    <meta property="og:description" content="WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe." />
+    <meta property="og:description" content="WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away." />
     <meta property="og:url" content="https://zack-dev-cm.github.io/projects/watchlens/" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="WatchLens" />
-    <meta name="twitter:description" content="WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe." />
+    <meta name="twitter:description" content="WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away." />
     <meta property="og:image" content="https://zack-dev-cm.github.io/docs/images/watchlens-preview.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:alt" content="WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check" />
@@ -27,7 +27,7 @@
       "@id": "https://zack-dev-cm.github.io/projects/watchlens/#case-study",
       "headline": "WatchLens",
       "name": "WatchLens",
-      "description": "WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.",
+      "description": "WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.",
       "url": "https://zack-dev-cm.github.io/projects/watchlens/",
       "mainEntityOfPage": "https://zack-dev-cm.github.io/projects/watchlens/",
       "author": {
@@ -104,23 +104,23 @@
         <header class="hero">
           <p class="eyebrow">Research &amp; development</p>
           <h1>WatchLens</h1>
-          <p class="lede">WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.</p>
+          <p class="lede">WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.</p>
           <figure><a class="figure-link" href="/docs/images/watchlens-preview.png" aria-label="Open full-size figure 1: WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check"><img class="visual" src="/docs/images/watchlens-preview.png" alt="WatchLens setup screen with a two-minute session selected and switches for the front camera and gaze check" loading="eager" decoding="async" /><span class="image-action" aria-hidden="true">Open full size ↗</span></a><figcaption>The Android setup screen lets the viewer choose a session length and recording inputs before capture starts.</figcaption></figure>
         </header>
         <section>
           <h2>Overview</h2>
-          <p>A long pause on a video could mean a replay, an interruption or a moment of interest. I built WatchLens to put the screen recording, playback audio and the viewer&#39;s own notes on one timeline. The viewer can jump back to a moment and explain what happened.</p>
+          <p>WatchLens puts the screen recording, playback audio and the viewer&#39;s notes on one timeline. A researcher can revisit a moment with the viewer and ask what they noticed in the picture, speech or music.</p>
         </section>
-        <section><h2>The viewer chooses what to share</h2><p>Recording starts on the phone and lasts up to three minutes. The viewer can add the front camera, microphone or motion sensors, review the session locally and choose which tracks to export. The Mac can receive an encrypted file or resume a transfer over a paired connection.</p></section>
-<section><h2>Finding a swipe</h2><p>The Mac review tool looks for vertical movement between screen frames. A camera pan inside a video can look like a swipe, so the player flags the moment for review. The viewer can check the surrounding frames and mark where the next Short actually started.</p></section>
-<section><h2>What the tests cover</h2><p>For version 0.7, 144 local tests and 21 Android framework tests passed. They cover timing, transfer recovery and review controls. The source and recordings stay private.</p></section>
+        <section><h2>What caught the viewer&#39;s attention?</h2><p>Imagine a product demo where the price appears just as a voice mentions a discount. The viewer replays the clip. A researcher can ask which cue stood out and whether it affected their interest in buying. A replay alone cannot answer either question.</p></section>
+<section><h2>WatchLens 0.7 on Android and Mac</h2><p>I built this version for YouTube Shorts. The viewer starts a one- to three-minute session on Android and can include the front camera, microphone or phone motion. They review the recording on the phone and choose which tracks to share with a paired Mac.</p></section>
+<section><h2>Finding a swipe</h2><p>The Mac player flags vertical movement between frames. A camera pan can look like a swipe, so the reviewer can step through the surrounding frames and mark where the next clip actually starts.</p></section>
 
         <section>
           <h2>What It Covers</h2>
           <ul>
-        <li>One clock for screen, audio, camera and motion</li>
-        <li>Notes tied to playback time</li>
-        <li>Track selection before encrypted export</li>
+        <li>Visual and audio cues on a shared timeline</li>
+        <li>Viewer notes tied to playback</li>
+        <li>Viewer control over recording and sharing</li>
           </ul>
         </section>
         <section>

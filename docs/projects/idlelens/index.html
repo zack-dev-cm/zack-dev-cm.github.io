@@ -4,22 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>IdleLens | Zakhar Pashkin Case Study</title>
-    <meta name="description" content="IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test. Zakhar Pashkin case study." />
+    <meta name="description" content="IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the." />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href="https://zack-dev-cm.github.io/projects/idlelens/" />
     <link rel="alternate" type="text/markdown" href="https://zack-dev-cm.github.io/projects/idlelens.md" />
     <meta property="og:type" content="article" />
     <meta property="og:title" content="IdleLens" />
-    <meta property="og:description" content="IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test." />
+    <meta property="og:description" content="IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car." />
     <meta property="og:url" content="https://zack-dev-cm.github.io/projects/idlelens/" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="IdleLens" />
-    <meta name="twitter:description" content="IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test." />
+    <meta name="twitter:description" content="IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car." />
     <meta property="og:image" content="https://zack-dev-cm.github.io/docs/images/idlelens-preview.png" />
     <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:alt" content="IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map" />
+    <meta property="og:image:alt" content="IdleLens shows cylinder three highlighted on an example engine map" />
     <meta name="twitter:image" content="https://zack-dev-cm.github.io/docs/images/idlelens-preview.png" />
-    <meta name="twitter:image:alt" content="IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map" />
+    <meta name="twitter:image:alt" content="IdleLens shows cylinder three highlighted on an example engine map" />
     <script type="application/ld+json">
 {
       "@context": "https://schema.org",
@@ -27,7 +27,7 @@
       "@id": "https://zack-dev-cm.github.io/projects/idlelens/#case-study",
       "headline": "IdleLens",
       "name": "IdleLens",
-      "description": "IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.",
+      "description": "IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.",
       "url": "https://zack-dev-cm.github.io/projects/idlelens/",
       "mainEntityOfPage": "https://zack-dev-cm.github.io/projects/idlelens/",
       "author": {
@@ -96,23 +96,23 @@
         <header class="hero">
           <p class="eyebrow">Case study</p>
           <h1>IdleLens</h1>
-          <p class="lede">IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.</p>
-          <figure><a class="figure-link" href="/docs/images/idlelens-preview.png" aria-label="Open full-size figure 1: IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map"><img class="visual" src="/docs/images/idlelens-preview.png" alt="IdleLens shows two banks of four cylinders with cylinder three highlighted on the engine map" loading="eager" decoding="async" /><span class="image-action" aria-hidden="true">Open full size ↗</span></a><figcaption>The cylinder map uses the driver&#39;s view from the front of the parked car. The highlight shows a position on the map.</figcaption></figure>
+          <p class="lede">IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.</p>
+          <figure><a class="figure-link" href="/docs/images/idlelens-preview.png" aria-label="Open full-size figure 1: IdleLens shows cylinder three highlighted on an example engine map"><img class="visual" src="/docs/images/idlelens-preview.png" alt="IdleLens shows cylinder three highlighted on an example engine map" loading="eager" decoding="async" /><span class="image-action" aria-hidden="true">Open full size ↗</span></a><figcaption>The example map shows the engine from the front. The highlight marks the selected cylinder.</figcaption></figure>
         </header>
         <section>
           <h2>Overview</h2>
-          <p>I built IdleLens to investigate an intermittent rough idle. A driver can mark the instant the engine stumbles. The app saves that time with cylinder readings, fuel corrections and charging voltage so the driver can compare them later, away from the car.</p>
+          <p>A symptom may disappear before anyone can inspect the car. During a parked check, the driver can mark the moment it happens. IdleLens saves the observation alongside the readings so the driver can review them later, even offline.</p>
         </section>
-        <section><h2>From a symptom to a cylinder</h2><p>The phone shows the eight cylinders as seen from the front of the engine. It compares counters before and after an idle sample and keeps the driver&#39;s observation separate. A change in a counter can narrow the next check without proving which part failed.</p></section>
-<section><h2>Keeping a useful report when the link drops</h2><p>The phone saves each report before sending it to a paired Mac. If a receipt goes missing, the app can retry delivery without repeating a vehicle request. The Mac checks for duplicate reports. A timed lighting test requires separate approval on the phone.</p></section>
-<section><h2>Checking the diagnostic software</h2><p>For version 1.17, I tested the parser with 5,000 malformed or random frames and ran six Android framework tests. Simulated scans covered missing replies, interrupted reads and mismatched vehicle identities. The source and vehicle records stay private.</p></section>
+        <section><h2>Adapting IdleLens to another car</h2><p>The way drivers mark symptoms, save reports and review past sessions can stay the same. For each car, I would check which readings its controllers support and adapt the diagnostic requests and engine map.</p></section>
+<section><h2>IdleLens 1.17 on Android</h2><p>I built this version to investigate an intermittent rough idle. The phone reads engine data through an OBD-II adapter. When the driver marks a stumble, they can compare cylinder readings, fuel corrections and charging voltage around that time.</p></section>
+<section><h2>Reviewing a saved report</h2><p>The engine map shows where each cylinder sits. The driver can review readings on the phone or send the report to a paired Mac. If the connection drops, the phone can resend the report without running the scan again.</p></section>
 
         <section>
           <h2>What It Covers</h2>
           <ul>
-        <li>Bluetooth scans with offline report history</li>
-        <li>Eight-cylinder map and timestamped symptom markers</li>
-        <li>Separate engine and gearbox replies</li>
+        <li>Timestamped symptom markers</li>
+        <li>Offline report history</li>
+        <li>Cylinder map and readings from the engine and gearbox</li>
           </ul>
         </section>
         <section>

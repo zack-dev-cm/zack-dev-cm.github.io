@@ -31,14 +31,14 @@ The ML Papers, Read for Builders feed has 23 automated abstract triage notes wit
 
 ## Projects (Full Details)
 ### WatchLens
-Summary: WatchLens records short YouTube sessions on Android so viewers can replay what they saw and heard just before a swipe.
-Details: A long pause on a video could mean a replay, an interruption or a moment of interest. I built WatchLens to put the screen recording, playback audio and the viewer's own notes on one timeline. The viewer can jump back to a moment and explain what happened.
+Summary: WatchLens is a tool for studying viewer attention. Researchers can compare visual and audio cues with the moments people pause, replay a scene or swipe away.
+Details: WatchLens puts the screen recording, playback audio and the viewer's notes on one timeline. A researcher can revisit a moment with the viewer and ask what they noticed in the picture, speech or music.
 Project URL: https://zack-dev-cm.github.io/projects/watchlens/
 Markdown URL: https://zack-dev-cm.github.io/projects/watchlens.md
 Key Features:
-- One clock for screen, audio, camera and motion
-- Notes tied to playback time
-- Track selection before encrypted export
+- Visual and audio cues on a shared timeline
+- Viewer notes tied to playback
+- Viewer control over recording and sharing
 Tech Stack:
 - Android
 - Java
@@ -49,14 +49,14 @@ Tech Stack:
 - MediaProjection
 
 ### IdleLens
-Summary: IdleLens connects an Android phone to a BMW X6 over Bluetooth and saves diagnostic readings for review after a parked test.
-Details: I built IdleLens to investigate an intermittent rough idle. A driver can mark the instant the engine stumbles. The app saves that time with cylinder readings, fuel corrections and charging voltage so the driver can compare them later, away from the car.
+Summary: IdleLens is a vehicle diagnostics app. It helps drivers investigate intermittent problems by matching symptoms to readings from the car.
+Details: A symptom may disappear before anyone can inspect the car. During a parked check, the driver can mark the moment it happens. IdleLens saves the observation alongside the readings so the driver can review them later, even offline.
 Project URL: https://zack-dev-cm.github.io/projects/idlelens/
 Markdown URL: https://zack-dev-cm.github.io/projects/idlelens.md
 Key Features:
-- Bluetooth scans with offline report history
-- Eight-cylinder map and timestamped symptom markers
-- Separate engine and gearbox replies
+- Timestamped symptom markers
+- Offline report history
+- Cylinder map and readings from the engine and gearbox
 Tech Stack:
 - Android
 - Java
