@@ -9,7 +9,7 @@ A price changes on screen just as a voice announces a discount. Which cue did th
 WatchLens flags movements such as a blink, a raised brow or a lift at the corner of the mouth. Researchers can listen for possible breathing sounds on a separate microphone track and check for background noise. In emotion recognition studies, participants describe what they felt so researchers can compare those accounts with the observed cues.
 
 ## WatchLens 0.7 on Android and Mac
-Participants choose which signals to record on their phone. A short calibration helps estimate where they look. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes.
+Participants choose which signals to record on their phone. For gaze tracking, they follow a series of dots on the screen to calibrate WatchLens. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes.
 
 ## What the participant shares
 The participant reviews the session on the phone and chooses which tracks to share. They can export an encrypted file or send the selected tracks to a paired Mac.

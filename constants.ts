@@ -1356,7 +1356,7 @@ export const PROJECTS: Project[] = [
       },
       {
         title: "WatchLens 0.7 on Android and Mac",
-        body: "Participants choose which signals to record on their phone. A short calibration helps estimate where they look. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes."
+        body: "Participants choose which signals to record on their phone. For gaze tracking, they follow a series of dots on the screen to calibrate WatchLens. On the Mac, a researcher can jump to a visual change or a sound, inspect the estimated gaze area and compare facial movements with the participant's notes."
       },
       {
         title: "What the participant shares",
@@ -1386,7 +1386,7 @@ export const PROJECTS: Project[] = [
     caseStudySections: [
       {
         title: "Listening to the engine and exhaust",
-        body: "I listen to separate recordings from the engine bay and the tailpipe. The audio tools track the rhythm of repeated pulses and flag short bursts of sound. A change in rhythm gives me a reason to check engine speed, fuel corrections and cylinder readings in the diagnostic report."
+        body: "I listen to separate recordings from the engine bay and the tailpipe. The audio tools track the rhythm of repeated pulses and flag brief bursts of sound. A change in rhythm gives me a reason to check engine speed, fuel corrections and cylinder readings in the diagnostic report."
       },
       {
         title: "IdleLens 1.17 on Android and Mac",

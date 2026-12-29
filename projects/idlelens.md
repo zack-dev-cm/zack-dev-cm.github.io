@@ -6,7 +6,7 @@
 Sometimes you can hear the exhaust skip a beat while the rev counter barely moves. Did the engine actually slow down? I built IdleLens to compare what a driver hears and feels with what the car reports.
 
 ## Listening to the engine and exhaust
-I listen to separate recordings from the engine bay and the tailpipe. The audio tools track the rhythm of repeated pulses and flag short bursts of sound. A change in rhythm gives me a reason to check engine speed, fuel corrections and cylinder readings in the diagnostic report.
+I listen to separate recordings from the engine bay and the tailpipe. The audio tools track the rhythm of repeated pulses and flag brief bursts of sound. A change in rhythm gives me a reason to check engine speed, fuel corrections and cylinder readings in the diagnostic report.
 
 ## IdleLens 1.17 on Android and Mac
 I built this version to investigate a rough idle. During a parked scan, the Android app reads data through an OBD-II adapter. The driver taps a button when the engine stumbles. The phone saves that time with the readings for offline review. On the Mac, I can estimate engine speed from the recording and compare it with the RPM reported by the car.
